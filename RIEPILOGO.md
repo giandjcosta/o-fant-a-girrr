@@ -1,6 +1,6 @@
 # Riepilogo giornata 13 di Serie A
 
-Lega O FANT A GIRRR. Dati aggiornati al 2026-11-28.
+Lega O FANT A GIRRR. Dati aggiornati al 2026-11-29.
 
 ## Partite della giornata
 
