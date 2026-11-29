@@ -82,14 +82,16 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
 | Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
-| Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
+| Bartesaghi | Milan | Infortunio | Da valutare | In dubbio |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
-| Modric | Milan | Risentimento muscolare alla coscia e a forte | Da valutare | In dubbio |
+| Modric | Milan | Risentimento muscolare alla coscia e assente lunedì | Prossimo turno | In dubbio |
+| Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
+| Pavlovic | Milan | Noie fisiche e assente anche lunedì a | Prossimo turno | In dubbio |
 | Badiashile | Napoli | Lesione distrattiva di medio grado del retto | Fine novembre | Salta |
 | Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
+| Di Lorenzo | Napoli | Lesione distrattiva del muscolo adduttore lungo della | Fine novembre | Salta |
 | De Bruyne | Napoli | Affaticamento muscolare alla gamba e verso il | Prossimo turno | Salta |
 | Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Metà dicembre | Salta |
-| Di Lorenzo | Napoli | Lesione distrattiva del muscolo adduttore lungo della | Fine novembre | Salta |
 | Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
 | Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
 | Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
@@ -110,9 +112,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Perri | Torino | Titolare | Lazio (C) | 56 |
-| Tornqvist | Monza | Riserva, ballottaggio | Roma (T) | 42 |
+| Tornqvist | Monza | Panchina | Roma (T) | 42 |
 | Daffara | Parma | Titolare | Frosinone (T) | 28 |
-| Thiam | Monza | Titolare, ballottaggio | Roma (T) | 21 |
+| Thiam | Monza | Titolare | Roma (T) | 21 |
 | Happonen | Bologna | Fuori | Venezia (T) | 15 |
 
 ### Difensori
@@ -122,7 +124,7 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Hainaut | Venezia | Titolare | Bologna (C) | 84 |
 | Veiga D. | Lecce | Titolare | Atalanta (C) | 73 |
 | Zè Pedro | Cagliari | Titolare | Milan (C) | 73 |
-| Abankwah | Udinese | Titolare | Fiorentina (C) | 71 |
+| Abankwah | Udinese | Titolare | Fiorentina (C) | 72 |
 | Troilo | Parma | Titolare | Frosinone (T) | 70 |
 
 ### Centrocampisti
