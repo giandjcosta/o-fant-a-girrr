@@ -285,6 +285,19 @@ def main():
             if i:
                 d.update(re=f"mercato:{sc['k']}:0", re_h=post_[0][0], re_body=post_[0][1])
             out.append(d)
+    # Feste delle skin (Gianluca, 30 novembre 2026): post dei personaggi scritti a mano in feste-manuale.json, come il Mercato.
+    # Il primo è il post, gli altri commenti sotto; «quando» nel futuro: il post aspetta e compare a quell'ora. Escono una volta sola.
+    ff = QUI / "feste-manuale.json"
+    for fe in (json.loads(ff.read_text(encoding="utf-8")).get("feste") or [] if ff.exists() else []):
+        post_ = fe.get("post") or []
+        for i, (h, body) in enumerate(post_):
+            assert len(body) <= 280, (fe["k"], len(body))
+            d = dict(chiave=f"feste:{fe['k']}:{i}", h=h, body=body)
+            if fe.get("quando"):
+                d["quando"] = fe["quando"]
+            if i:
+                d.update(re=f"feste:{fe['k']}:0", re_h=post_[0][0], re_body=post_[0][1])
+            out.append(d)
     USCITA.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print("post_curva.json scritto:", len(out), "post")
 

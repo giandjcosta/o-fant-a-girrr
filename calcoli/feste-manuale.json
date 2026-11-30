@@ -1,0 +1,32 @@
+{
+ "_come_si_usa": "Post delle feste per le skin (Gianluca, 28 e 30 novembre 2026: ogni skin anche in Curva, «poco poco»). Una voce per occasione: k unico, quando (ora UTC: in futuro il post aspetta e compare a quell'ora), e i post: il primo è il post, gli altri commenti sotto. Escono una volta sola (calcoli/post_curva.py). Massimo 280 caratteri, niente scommesse.",
+ "feste": [
+  {
+   "k": "2026-inverno",
+   "quando": "2026-12-01T08:30:00+00:00",
+   "post": [
+    ["nonno_cesare", "È arrivato l'inverno al Girrr. Io la sciarpa ce l'ho da quarant'anni; qualche squadra invece trema già, e non per il freddo. #WinterEdition"],
+    ["gufo_professionista", "Freddo, neve, stadio bianco: il clima perfetto per le mie previsioni. Chi sta in alto si copra bene."],
+    ["ing_stadi", "Campo innevato? Serve il terreno riscaldato. Lo dico da anni e nessuno mi ascolta."]
+   ]
+  },
+  {
+   "k": "2026-natale",
+   "quando": "2026-12-25T09:00:00+00:00",
+   "post": [
+    ["gufo_professionista", "Buon Natale a tutto il Girrr. A chi è primo auguro di passare le feste lassù: tanto a gennaio ci penso io. #ChristmasEdition"],
+    ["nonno_cesare", "Panettone, partita a carte e classifica sul tavolo. Buon Natale, ragazzi: il Girrr è una famiglia, anche quando si litiga."],
+    ["ciro_trattativa", "Sotto l'albero qualcuno troverà un attaccante nuovo? Qualche voce ce l'ho, ma a Natale non si parla di lavoro. Buone feste!"]
+   ]
+  },
+  {
+   "k": "2026-capodanno",
+   "quando": "2026-12-31T23:05:00+00:00",
+   "post": [
+    ["ciro_trattativa", "Mezzanotte: ultima trattativa chiusa, brindisi firmato. Buon 2027 al Girrr! #NewYear2027"],
+    ["ing_stadi", "Fuochi sopra lo stadio, tutto a norma: ho controllato io. Buon anno a tutti."],
+    ["nonno_cesare", "Ho visto tanti Capodanni, questo lo festeggio con voi. Buon anno, e il 2 gennaio si torna in campo."]
+   ]
+  }
+ ]
+}
