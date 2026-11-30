@@ -439,10 +439,10 @@ function vista(){document.body.classList.add('vista-c');setTimeout(schede,0);set
 var CALMO=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function tendine(){if(CALMO||!Element.prototype.animate)return;
  document.addEventListener('click',function(e){var s=e.target.closest&&e.target.closest('summary');if(!s||e.defaultPrevented)return;var d=s.parentElement;if(!d||d.tagName!=='DETAILS'||d.dataset.anima==='1')return;
-  e.preventDefault();d.dataset.anima='1';var cs=getComputedStyle(d),chiusa=s.offsetHeight+parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth),h0=d.offsetHeight,opz={duration:300,easing:'cubic-bezier(.22,.61,.36,1)'};
+  e.preventDefault();d.dataset.anima='1';var cs=getComputedStyle(d),chiusa=s.offsetHeight+parseFloat(cs.paddingTop)+parseFloat(cs.paddingBottom)+parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth),h0=d.offsetHeight,opz={duration:(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--girrr-tendina-ms'))||480),easing:'cubic-bezier(.22,.61,.36,1)'};   /* 6.8 (Gianluca, 29/11): tutte le tendine alla stessa velocità, --girrr-tendina-ms (evento-loader.js) */
   d.style.overflow='hidden';
   if(d.open){var a=d.animate({height:[h0+'px',chiusa+'px']},{duration:opz.duration,easing:opz.easing,fill:'forwards'});a.onfinish=function(){d.open=false;a.cancel();d.style.overflow='';d.dataset.anima=''}}
-  else{d.open=true;var h1=d.offsetHeight,b=d.animate({height:[h0+'px',h1+'px']},opz);[].forEach.call(d.children,function(c){if(c!==s)c.animate({opacity:[0,1]},{duration:320,easing:'ease-out'})});b.onfinish=function(){d.style.overflow='';d.dataset.anima=''}}
+  else{d.open=true;var h1=d.offsetHeight,b=d.animate({height:[h0+'px',h1+'px']},opz);[].forEach.call(d.children,function(c){if(c!==s)c.animate({opacity:[0,1]},{duration:opz.duration,easing:'ease-out'})});b.onfinish=function(){d.style.overflow='';d.dataset.anima=''}}
  },true)}
 function passaggi(){if(CALMO||'startViewTransition' in document)return;
  document.documentElement.classList.add('v55-entra');

@@ -181,7 +181,7 @@ body[data-v53=board] #v53board{margin-top:22px}
 }
 
 /* Claude, 1° novembre: freccia «Apri riepilogo» disegnata e centrata, ruota piano */
-.v55-chevron{display:inline-grid!important;place-items:center;width:32px;height:32px;flex:none;border-radius:50%;border:1.5px solid rgba(255,209,102,.55);color:var(--v53-caption);font-size:0!important;line-height:0;align-self:center;transition:transform .3s cubic-bezier(.22,.61,.36,1)!important}
+.v55-chevron{display:inline-grid!important;place-items:center;width:32px;height:32px;flex:none;border-radius:50%;border:1.5px solid rgba(255,209,102,.55);color:var(--v53-caption);font-size:0!important;line-height:0;align-self:center;transition:transform var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1))!important}
 .v55-chevron svg{width:16px;height:16px;display:block}
 @media (prefers-reduced-motion: reduce){.v55-chevron{transition:none!important}}
 /* Claude, 1° novembre — versione C del Tabellone: schede Classifica · Risultati · Campo e striscia dei risultati in cima alla classifica */

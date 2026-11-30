@@ -31,7 +31,35 @@ TEMI = {
     # rosa neon sotto la testata, fascia turchese, striscia del tramonto rosa-arancio in fondo, linee arancio, un tocco di viola nei titoletti.
     # Niente bagliori né ombre: alcuni lettori PDF li mostrano come blocchi pieni sopra la testata. Si sceglie con --tema tropicale.
     "tropicale": ("linear-gradient(180deg,#ffd0e2 0%,#ffd9cc 50%,#ffe2c2 100%)", "#2a1030", "#d42a74", "#6f5480", "#d42a74", "#ffffff", "'Inter Display','Inter',sans-serif", 900, "'DejaVu Serif',serif", 700, "35pt", "43pt"),
+    # Prova Inverno (Claude, 30/11): Winter, Christmas, New Year
+    "inverno": ("linear-gradient(180deg,#f2f7fc 0%,#e3eef8 60%,#d6e6f4 100%)", "#111b38", "#1d4f91", "#5b6b85", "#111b38", "#ffffff", "'Inter Display','Inter',sans-serif", 900, "'DejaVu Serif',serif", 700, "35pt", "43pt"),
+    "natale": ("linear-gradient(180deg,#fbf6ea 0%,#f5eedc 100%)", "#14281f", "#b5162b", "#5f6b5f", "#1f654d", "#ffffff", "'Inter Display','Inter',sans-serif", 900, "'DejaVu Serif',serif", 700, "35pt", "43pt"),
+    "capodanno": ("linear-gradient(180deg,#f8f3e8 0%,#efe8f4 100%)", "#1a1633", "#5b4bb0", "#6b6480", "#302d59", "#f3e9d5", "'Inter Display','Inter',sans-serif", 900, "'DejaVu Serif',serif", 700, "35pt", "43pt"),
 }
+SPECIALI = {
+    "inverno": (".pg:before{background:radial-gradient(rgba(29,79,145,.07) .5mm,transparent .55mm) 0 0/5mm 5mm}"
+                ".pg:after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:3mm;background:linear-gradient(90deg,#9ccbea,#d6b66f,#9ccbea);pointer-events:none}"
+                ".mast{border-bottom-color:#d6b66f}.bar,.box,.tab,.som,.spb{border-color:#9ccbea}.mini,.tit em{color:#1d4f91}.txt:first-letter{color:#b08a3a}.box h3 b,.tab h2 b{color:#b08a3a}"
+                ".tag{background:linear-gradient(90deg,#111b38,#1d2d55)!important;color:#edf5fc}",
+                '<div class="neon"><b class="s1">❄ Winter</b><b class="s2">Edition</b></div>',
+                "Il settimanale sportivo della lega O Fant A Girrr · Winter Edition"),
+    "natale": (".pg:before{background:radial-gradient(rgba(181,22,43,.06) .45mm,transparent .5mm) 0 0/6mm 6mm}"
+               ".pg:after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:3mm;background:repeating-linear-gradient(90deg,#b5162b 0 8mm,#1f654d 8mm 16mm,#d5b66e 16mm 18mm);pointer-events:none}"
+               ".mast{border-bottom-color:#b5162b}.bar,.box,.tab,.som,.spb{border-color:#d5b66e}.mini,.tit em{color:#1f654d}.txt:first-letter{color:#b5162b}.box h3 b,.tab h2 b{color:#1f654d}"
+               ".tag{background:linear-gradient(90deg,#1f654d,#174f3c)!important;color:#fbf6ea}",
+               '<div class="neon nat"><b class="s1">Christmas</b><b class="s2">Edition ★</b></div>',
+               "Il settimanale sportivo della lega O Fant A Girrr · Buone feste dal Girrr"),
+    "capodanno": (".pg:before{background:radial-gradient(rgba(91,75,176,.07) .4mm,transparent .45mm) 0 0/4mm 4mm}"
+                  ".pg:after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:3mm;background:linear-gradient(90deg,#302d59,#7968b7,#d8b96e,#7968b7,#302d59);pointer-events:none}"
+                  ".mast{border-bottom-color:#d8b96e}.bar,.box,.tab,.som,.spb{border-color:#c9b2e6}.mini,.tit em{color:#5b4bb0}.txt:first-letter{color:#b08a3a}.box h3 b,.tab h2 b{color:#5b4bb0}"
+                  ".tag{background:linear-gradient(90deg,#302d59,#5b4bb0)!important;color:#f3e9d5}",
+                  '<div class="neon"><b class="s1">New Year</b><b class="s2">2027 ✦</b></div>',
+                  "Il settimanale sportivo della lega O Fant A Girrr · Benvenuto 2027"),
+}
+NEON_SERIF = (".mt .s{background:var(--band)!important;color:var(--bandink)!important}.st.s{color:var(--bandink)!important}"
+              ".neon{position:absolute;left:50%;top:-1.2mm;transform:translateX(-50%);white-space:nowrap;text-align:center;line-height:1;font-family:'DejaVu Serif',serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase}"
+              ".neon b{display:inline;font-size:7.5pt;color:var(--red)}.neon b+b{margin-left:.5em}.mast h1{margin-top:2.2mm}"
+              ".neon.nat{font-family:'Lobster','DejaVu Serif',serif;font-weight:400;letter-spacing:.02em;text-transform:none;top:-.6mm}.neon.nat b{font-size:10pt;color:#b5162b}.neon.nat b+b{color:#1f654d}")
 
 CSS_TROPICALE = (".pg:before{background:radial-gradient(rgba(90,30,90,.045) .35mm,transparent .4mm) 0 0/1.6mm 1.6mm}"
                  ".pg:after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:3.2mm;background:linear-gradient(90deg,#ff4f93,#ff8a3d);pointer-events:none}"
@@ -52,9 +80,16 @@ def css_tema(nome):
         lob = ("@font-face{font-family:'Lobster';src:url(data:font/ttf;base64," + _b64.b64encode(f.read_bytes()).decode() + ") format('truetype')}") if f.exists() else ""
         return lob + (f":root{{--paper:{c[0]};--ink:{c[1]};--rule:#ff8a3d;--red:{c[2]};--mute:{c[3]};--band:{c[4]};--bandink:{c[5]};"
                 f"--hd:{c[6]};--hw:{c[7]};--mh:{c[8]};--mhw:{c[9]};--tz:{c[10]};--mz:{c[11]};--soft:#ffc94a88}}" + CSS_TROPICALE)
+    if nome in SPECIALI:
+        f = Path(__file__).resolve().parent / "font" / "Lobster-Regular.ttf"
+        lob = ("@font-face{font-family:'Lobster';src:url(data:font/ttf;base64," + _b64.b64encode(f.read_bytes()).decode() + ") format('truetype')}") if f.exists() else ""
+        return lob + (f":root{{--paper:{c[0]};--ink:{c[1]};--rule:{c[1]};--red:{c[2]};--mute:{c[3]};--band:{c[4]};--bandink:{c[5]};"
+                f"--hd:{c[6]};--hw:{c[7]};--mh:{c[8]};--mhw:{c[9]};--tz:{c[10]};--mz:{c[11]};--soft:{c[3]}66}}" + SPECIALI[nome][0] + NEON_SERIF)
     return (f":root{{--paper:{c[0]};--ink:{c[1]};--rule:{c[1]};--red:{c[2]};--mute:{c[3]};--band:{c[4]};--bandink:{c[5]};"
             f"--hd:{c[6]};--hw:{c[7]};--mh:{c[8]};--mhw:{c[9]};--tz:{c[10]};--mz:{c[11]};--soft:{c[3]}66{";--ts:.15pt" if nome == "verde" else ""}}}")
 
+
+EDIZIONI_INVERNO = {10: "inverno", 11: "inverno", 12: "natale", 13: "capodanno"}   # stagione 2026/27
 
 RUOLO = {"P": "Portiere", "D": "Difensore", "C": "Centrocampista", "A": "Attaccante"}
 
@@ -519,8 +554,8 @@ def costruisci(t, tema="classico"):
 
     h = [f"<style>{CSS}{css_tema(tema)}</style>"]
     # ---------- prima pagina
-    h.append(f'<section class="pg">{testata(1)}<div class="mast"><img class="lg" style="left:0" src="{logo_uri("logo-lega-o-fant-a-girrr")}"><img class="lg" style="right:0" src="{logo_uri("logo-lega-o-fant-a-girrr")}"><h1>O Giornale del <span>Girrr</span></h1>{NEON if tema == "tropicale" else ""}</div>'
-             + ('<div class="tag">Il settimanale sportivo della lega O Fant A Girrr · Questa settimana da Vice City</div>' if tema == "tropicale"
+    h.append(f'<section class="pg">{testata(1)}<div class="mast"><img class="lg" style="left:0" src="{logo_uri("logo-lega-o-fant-a-girrr")}"><img class="lg" style="right:0" src="{logo_uri("logo-lega-o-fant-a-girrr")}"><h1>O Giornale del <span>Girrr</span></h1>{NEON if tema == "tropicale" else (SPECIALI[tema][1] if tema in SPECIALI else "")}</div>'
+             + (f'<div class="tag">{SPECIALI[tema][2]}</div>' if tema in SPECIALI else '<div class="tag">Il settimanale sportivo della lega O Fant A Girrr · Questa settimana da Vice City</div>' if tema == "tropicale"
                 else '<div class="tag">Il settimanale sportivo della lega O Fant A Girrr</div>'))
     h.append(f'<div class="mini occ">{esc(t.get("occhiello") or f"Campionato · {n}ª giornata")}</div>')
     h.append(f'<div class="tit">{esc(t.get("titolone") or t.get("titolo") or "Si comincia")}</div>')
@@ -733,13 +768,18 @@ def main():
     tema = "classico"
     if "--tema" in sys.argv:  # solo «tropicale» cambia l'aspetto; ogni altro valore resta il classico
         k = sys.argv.index("--tema")
-        if k + 1 < len(sys.argv) and sys.argv[k + 1] == "tropicale":
-            tema = "tropicale"
+        if k + 1 < len(sys.argv) and sys.argv[k + 1] in ("tropicale", "inverno", "natale", "capodanno"):
+            tema = sys.argv[k + 1]
         del sys.argv[k:k + 2]
     t = {}
     if len(sys.argv) > 1 and Path(sys.argv[1]).exists():
         t = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
     pagina, n = costruisci(t, tema)
+    # Skin Inverno (Gianluca, 30 novembre 2026): senza --tema, i numeri delle feste prendono da soli la carta dell'edizione.
+    # 10 e 11 Winter, 12 Christmas (ultimo prima della pausa di Natale), 13 New Year; dal 14 di nuovo il classico.
+    if tema == "classico" and n in EDIZIONI_INVERNO:
+        tema = EDIZIONI_INVERNO[n]
+        pagina, n = costruisci(t, tema)
     if tema == "tropicale" and n != 8:  # edizione specialissima: solo il n. 8 (Gianluca, 24 novembre 2026)
         print("Il tema «tropicale» vale solo per il n. 8: uso il classico.")
         tema = "classico"

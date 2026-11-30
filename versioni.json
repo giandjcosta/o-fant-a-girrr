@@ -2,6 +2,49 @@
   "nota": "Fonte unica della pagina Versioni (girrr/versioni.html e stadio/girrr/versioni.html). A ogni rilascio si aggiunge la versione in cima con rilascio/versioni/aggiungi.py. Numeri: correzione minore = terza cifra (5.6.1), aggiornamento medio = seconda cifra (5.7.0), aggiornamento grande = prima cifra (6.0). Dove manca la storia: «Dato non conservato». Le versioni 1.0-4.5 e il Mercato Scambi vengono dai messaggi recuperati da Claude chat (9 novembre 2026), date controllate con i commit del sito. Il campo «nota» e «altre_varianti» non si mostrano nella pagina.",
   "versioni": [
     {
+      "v": "6.8",
+      "data": "2026-11-30",
+      "tipo": "medio",
+      "titolo": "Il Girrr sotto la neve",
+      "messaggio": "⚽ **O Girrr 6.8 è online!** Dal 1° dicembre il Girrr si veste d'inverno: stadio innevato, riquadri di ghiaccio e schede d'oro, uguali per tutti. La grafica cambia da sola con le feste: Winter Edition fino al 24, Christmas Edition dal 25 e New Year 2027 dal 31 dicembre all'Epifania, ognuna con la sua entrata. Nella Home «Tutto il Girrr» diventa un calendario dell'Avvento. Anche il Giornale, la Radio e la Curva festeggiano con te. Buone feste a tutti! ⚽",
+      "novita": [
+        {
+          "area": "Home",
+          "voci": [
+            "Skin Inverno dal 1° dicembre al 6 gennaio, grafica unica per tutti: Winter Edition fino al 24 dicembre, Christmas Edition dal 25 al 30, New Year 2027 dal 31 dicembre al 6 gennaio.",
+            "Entrata con il logo dell'edizione, una volta per edizione; «Tutto il Girrr» a calendario dell'Avvento e partita da guardare, classifica e numeri con il carattere della skin.",
+            "La scheda Statistiche compare solo a chi è autorizzato a vederla."
+          ]
+        },
+        {
+          "area": "App",
+          "voci": [
+            "Riquadri con la cornice di ghiaccio, schede di ghiaccio, scelta rossa in Campionato, azzurra in Champions Cup e d'oro nelle altre pagine; giornate nei cerchi di ghiaccio e d'oro.",
+            "Le file di schede e di giornate scorrono solo a destra e a sinistra, in tutte le grafiche.",
+            "Tutte le tendine si aprono e si chiudono con la stessa velocità, un po' più calma: riepilogo della Home, partite, Albo d'oro, Totogirrr, Versioni, Notifiche."
+          ]
+        },
+        {
+          "area": "Giornale",
+          "voci": [
+            "Carta Winter per i numeri 10 e 11, Christmas per il 12 e New Year per il 13."
+          ]
+        },
+        {
+          "area": "Radio",
+          "voci": [
+            "Una battuta d'inverno nelle puntate della 10ª e 11ª giornata, gli auguri di Natale nella 12ª e il buon anno nella 13ª."
+          ]
+        },
+        {
+          "area": "Curva",
+          "voci": [
+            "I personaggi salutano l'arrivo dell'inverno il 1° dicembre, fanno gli auguri a Natale e brindano a Capodanno."
+          ]
+        }
+      ]
+    },
+    {
       "v": "6.7",
       "data": "2026-11-28",
       "tipo": "medio",

@@ -38,7 +38,7 @@ var _ls=document.createElement('style');_ls.textContent='#lg,#olg{cursor:pointer
 /* tendine <details> con la stessa animazione fluida delle Ere */
 (function(){
 var st=document.createElement('style');
-st.textContent='.dw{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.22,.61,.36,1)}details.ao>.dw{grid-template-rows:1fr}.dwi{min-height:0;overflow:hidden;opacity:0;transition:opacity .45s ease}details.ao>.dw>.dwi{opacity:1;transition:opacity .55s ease .08s}.sto details>summary .fr{transition:transform .55s cubic-bezier(.22,.61,.36,1)!important}.sto details.ao>summary .fr{transform:rotate(90deg)}.sto details[open]:not(.ao)>summary .fr{transform:none}';
+st.textContent='.dw{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1))}details.ao>.dw{grid-template-rows:1fr}.dwi{min-height:0;overflow:hidden;opacity:0;transition:opacity .45s ease}details.ao>.dw>.dwi{opacity:1;transition:opacity .55s ease .08s}.sto details>summary .fr{transition:transform .55s cubic-bezier(.22,.61,.36,1)!important}.sto details.ao>summary .fr{transform:rotate(90deg)}.sto details[open]:not(.ao)>summary .fr{transform:none}';
 document.head.appendChild(st);
 document.addEventListener('click',function(e){
   var sm=e.target.closest&&e.target.closest('summary');if(!sm)return;var d=sm.parentNode;if(!d||d.tagName!=='DETAILS'||!d.closest('.sto'))return;
