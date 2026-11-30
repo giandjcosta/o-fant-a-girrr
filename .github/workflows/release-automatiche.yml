@@ -1,0 +1,66 @@
+name: Claude - Release automatiche
+# 6.9 (Claude, 30 novembre 2026; Gianluca, 30 novembre: «facciamo tutto ora», release automatiche approvate).
+# Quando in cima a versioni.json di gh-pages c'è una versione senza release, crea il tag vX.Y.Z sul commit di gh-pages
+# che l'ha aggiunta e la release con titolo, messaggio e changelog di versioni.json: lo stesso testo della pagina Versioni.
+# Non scrive file, non tocca gh-pages né il database. Rieseguibile: se la release c'è già non fa niente.
+# A mano (Actions › questo workflow › Run workflow) si può indicare una versione passata, per esempio 6.8.
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      versione:
+        description: 'Versione da pubblicare come release (vuoto = l’ultima)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: release-automatiche
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          fetch-depth: 0
+      - name: Release dell'ultima versione
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          VERSIONE: ${{ github.event.inputs.versione }}
+        shell: python
+        run: |
+          import json, os, subprocess, sys
+          def gh(*a, ingresso=None):
+              p = subprocess.run(['gh', 'api', *a], input=ingresso, capture_output=True, text=True)
+              return p.returncode, p.stdout, p.stderr
+          tutte = json.load(open('versioni.json', encoding='utf-8'))['versioni']
+          scelta = (os.environ.get('VERSIONE') or '').strip().lstrip('v') or tutte[0]['v']
+          vv = [x for x in tutte if x['v'] == scelta]
+          if not vv:
+              sys.exit('Versione ' + scelta + ' non trovata in versioni.json')
+          v, tag = vv[0], 'v' + scelta
+          rc, out, _ = gh('repos/' + os.environ['REPO'] + '/releases/tags/' + tag)
+          if rc == 0:
+              print('Release', tag, 'già presente:', json.loads(out)['html_url']); sys.exit(0)
+          # Il commit del rilascio: il primo di gh-pages che ha scritto questa versione in versioni.json
+          log = subprocess.run(['git', 'log', '--format=%H', '-S', '"v": "' + scelta + '"', '--', 'versioni.json'],
+                               capture_output=True, text=True, check=True).stdout.split()
+          if not log:
+              sys.exit('Commit del rilascio ' + scelta + ' non trovato in gh-pages')
+          righe = [v['messaggio'], '', '## Novità']
+          for n in v.get('novita', []):
+              righe.append('### ' + n['area'])
+              righe += ['- ' + x for x in n['voci']]
+          tipo = {'minore': 'minore (correzione)', 'medio': 'medio', 'grande': 'grande'}.get(v.get('tipo'), v.get('tipo', ''))
+          righe += ['', 'Tipo: aggiornamento ' + tipo + ' · Data: ' + v['data']]
+          corpo = {'tag_name': tag, 'target_commitish': log[-1], 'name': 'O Girrr ' + scelta + ' · ' + v['titolo'],
+                   'body': '\n'.join(righe), 'make_latest': 'true' if scelta == tutte[0]['v'] else 'false'}
+          rc, out, err = gh('-X', 'POST', 'repos/' + os.environ['REPO'] + '/releases', '--input', '-', ingresso=json.dumps(corpo))
+          if rc != 0:
+              sys.exit('GitHub non ha creato la release: ' + err[:300])
+          print('Creata', tag, 'sul commit', log[-1][:7], json.loads(out)['html_url'])
