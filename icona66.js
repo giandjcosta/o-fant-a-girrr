@@ -23,11 +23,11 @@
   function stile() {
     var acc = stadio ? '#ffd166' : '#d62839', s = document.createElement('style');
     s.textContent = '.ic66-sc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}' +
-      '.ic66-sc button{display:grid;justify-items:center;gap:6px;padding:12px 8px;border-radius:14px;border:2px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:inherit;font:inherit;cursor:pointer;transition:border-color .25s ease,background-color .25s ease,transform .25s ease}' +
+      '.ic66-sc button{display:grid;justify-items:center;gap:6px;padding:12px 8px;border-radius:14px;border:2px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:inherit;font:inherit;cursor:pointer;transition:border-color var(--girrr-cambio) var(--girrr-curva),background-color var(--girrr-cambio) var(--girrr-curva),transform var(--girrr-cambio) var(--girrr-curva)}' +
       '.ic66-sc button[aria-pressed=true]{border-color:' + acc + ';background:rgba(255,255,255,.12)}' +
       '.ic66-sc img{width:72px;height:72px;border-radius:17px;box-shadow:0 4px 14px rgba(0,0,0,.35)}' +
       '.ic66-sc b{font-weight:800}.ic66-sc small{opacity:.75;font-size:12px;line-height:1.3;text-align:center}' +
-      '.ic66-nota{font-size:13px;line-height:1.45;opacity:.85;margin:10px 0 0}.ic66-ok{font-size:13px;font-weight:700;color:#7be495;margin-top:8px;min-height:1px;transition:opacity .3s}' +
+      '.ic66-nota{font-size:13px;line-height:1.45;opacity:.85;margin:10px 0 0}.ic66-ok{font-size:13px;font-weight:700;color:#7be495;margin-top:8px;min-height:1px;transition:opacity var(--girrr-cambio)}' +
       '@media(prefers-reduced-motion:reduce){.ic66-sc button{transition:none}}';
     document.head.appendChild(s);
   }
@@ -51,7 +51,7 @@
       var b = e.target.closest('[data-ic66]'); if (!b) return;
       try { localStorage.setItem('og_icona', b.dataset.ic66); } catch (x) {}
       applica(); d.innerHTML = scheda('Scelta salvata: ' + (b.dataset.ic66 === 'simbolo' ? 'Simbolo' : 'Scudo') + '.');
-      var im = d.querySelector('[aria-pressed=true] img'); if (im && im.animate && !calmo) im.animate({ transform: ['scale(.85)', 'scale(1)'], opacity: [.6, 1] }, { duration: 280, easing: 'cubic-bezier(.22,.61,.36,1)' });
+      var im = d.querySelector('[aria-pressed=true] img'); if (im && im.animate && !calmo) im.animate({ transform: ['scale(.85)', 'scale(1)'], opacity: [.6, 1] }, { duration: (window.girrrMs?girrrMs('cambio'):280), easing: 'cubic-bezier(.22,.61,.36,1)' });
     });
     return true;
   }

@@ -94,7 +94,7 @@
   }
   document.addEventListener('click', function (e) {
     var t = e.target, b, c = ctx(); if (!c) return;
-    if ((b = t.closest('[data-sc66-fai]'))) { bozza.conferma = true; ridisegna(); var f = document.getElementById('sc66-fai'); if (f && f.animate && !calmo) f.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: 260, easing: 'cubic-bezier(.22,.61,.36,1)' }); return; }
+    if ((b = t.closest('[data-sc66-fai]'))) { bozza.conferma = true; ridisegna(); var f = document.getElementById('sc66-fai'); if (f && f.animate && !calmo) f.animate({ opacity: [0, 1], transform: ['translateY(6px)', 'none'] }, { duration: (window.girrrMs?girrrMs('cambio'):260), easing: 'cubic-bezier(.22,.61,.36,1)' }); return; }
     if ((b = t.closest('[data-sc66-indietro]'))) { bozza.conferma = false; ridisegna(); return; }
     if ((b = t.closest('[data-sc66-vai]'))) { e.preventDefault(); evidenzia = b.dataset.sc66Vai; vai(); return; }
     if ((b = t.closest('[data-sc66-invia]'))) {

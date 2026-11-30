@@ -15,8 +15,8 @@
       '.nl-h{display:flex;align-items:center;gap:10px;width:100%;text-align:left;font:inherit;font-weight:800;font-size:14px;color:inherit;cursor:pointer;' +
       'padding:12px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);' + (stadio ? 'border-radius:12px' : 'border-radius:4px 14px 14px 4px') + '}' +
       '.nl-h span{flex:1}.nl-h small{font-weight:700;font-size:12px;opacity:.75}' +
-      '.nl-h i{font-style:normal;color:' + ACC + ';font-size:18px;line-height:1;transition:transform .35s ease}.nl-g.su .nl-h i{transform:rotate(90deg)}' +
-      '.nl-c{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1)),opacity .35s ease;opacity:0}.nl-g.su .nl-c{grid-template-rows:1fr;opacity:1}' +
+      '.nl-h i{font-style:normal;color:' + ACC + ';font-size:18px;line-height:1;transition:transform var(--girrr-cambio) var(--girrr-curva)}.nl-g.su .nl-h i{transform:rotate(90deg)}' +
+      '.nl-c{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1)),opacity var(--girrr-cambio) var(--girrr-curva);opacity:0}.nl-g.su .nl-c{grid-template-rows:1fr;opacity:1}' +
       '.nl-c>div{overflow:hidden;min-height:0}' +
       /* lette compatte: una riga, senza descrizione */
       '.nl-c .v53-notifcard{margin:6px 0 0!important;opacity:.8}' +

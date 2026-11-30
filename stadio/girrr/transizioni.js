@@ -5,7 +5,7 @@ try{var _v=localStorage.getItem('orr_gv'),_p=location.pathname,_st=_p.indexOf('/
 var _g=document.createElement('style');_g.textContent='html{scrollbar-gutter:stable}';document.head.appendChild(_g);
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 var st=document.createElement('style');
-st.textContent='@keyframes fxin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.fx-in{animation:fxin .62s cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--fxd,0)*70ms)}[role=tab],.seg button,.at button,.chips button,.sw button,.ptabs button,.tabs button{transition:background-color .1s linear,color .1s linear,border-color .1s linear,opacity .15s ease,transform .25s ease}';
+st.textContent='@keyframes fxin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}.fx-in{animation:fxin .62s cubic-bezier(.22,.61,.36,1) both;animation-delay:calc(var(--fxd,0)*70ms)}[role=tab],.seg button,.at button,.chips button,.sw button,.ptabs button,.tabs button{transition:background-color var(--girrr-tocco) linear,color var(--girrr-tocco) linear,border-color var(--girrr-tocco) linear,opacity var(--girrr-tocco) var(--girrr-curva),transform var(--girrr-cambio) var(--girrr-curva)}';
 document.head.appendChild(st);
 /* il logo della lega riporta alla Home dell'anteprima (stessa grafica) */
 document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('#lg,#olg');if(!l)return;var p=location.pathname,d=null;
@@ -38,7 +38,7 @@ var _ls=document.createElement('style');_ls.textContent='#lg,#olg{cursor:pointer
 /* tendine <details> con la stessa animazione fluida delle Ere */
 (function(){
 var st=document.createElement('style');
-st.textContent='.dw{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1))}details.ao>.dw{grid-template-rows:1fr}.dwi{min-height:0;overflow:hidden;opacity:0;transition:opacity .45s ease}details.ao>.dw>.dwi{opacity:1;transition:opacity .55s ease .08s}.sto details>summary .fr{transition:transform .55s cubic-bezier(.22,.61,.36,1)!important}.sto details.ao>summary .fr{transform:rotate(90deg)}.sto details[open]:not(.ao)>summary .fr{transform:none}';
+st.textContent='.dw{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1))}details.ao>.dw{grid-template-rows:1fr}.dwi{min-height:0;overflow:hidden;opacity:0;transition:opacity var(--girrr-cambio) var(--girrr-curva)}details.ao>.dw>.dwi{opacity:1;transition:opacity var(--girrr-lento) var(--girrr-curva) .08s}.sto details>summary .fr{transition:transform var(--girrr-lento) var(--girrr-curva)!important}.sto details.ao>summary .fr{transform:rotate(90deg)}.sto details[open]:not(.ao)>summary .fr{transform:none}';
 document.head.appendChild(st);
 document.addEventListener('click',function(e){
   var sm=e.target.closest&&e.target.closest('summary');if(!sm)return;var d=sm.parentNode;if(!d||d.tagName!=='DETAILS'||!d.closest('.sto'))return;
@@ -55,7 +55,7 @@ document.addEventListener('click',function(e){
 (function(){
 if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
 var st=document.createElement('style');
-st.textContent='@keyframes pin{from{opacity:0}to{opacity:1}}html{animation:pin .38s ease both}html.pout{opacity:0;transition:opacity .2s ease}';
+st.textContent='@keyframes pin{from{opacity:0}to{opacity:1}}html{animation:pin .38s ease both}html.pout{opacity:0;transition:opacity var(--girrr-tocco) var(--girrr-curva)}';
 document.head.appendChild(st);
 function ok(a,e){if(!a||!a.href||a.target==='_blank'||a.hasAttribute('download'))return false;if(e&&(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button>0))return false;var u=new URL(a.href,location.href);if(u.origin!==location.origin)return false;if(u.pathname===location.pathname&&u.search===location.search)return false;return /\.html$|\/$/.test(u.pathname)}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!ok(a,e)||e.defaultPrevented)return;e.preventDefault();document.documentElement.classList.add('pout');var h=a.href;setTimeout(function(){location.href=h},190)});

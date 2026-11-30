@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="it">
-<head><script src="../temi/evento-loader.js?v=68"></script><script>(function(){var h=(location.hash||"").slice(1),s="rivalita";location.replace("albo.html?sez="+s+"#derby")})()</script><script src="../tv.js?v=624"></script>
+<head><link rel="stylesheet" href="../assets/base.css?v=69"><script src="../temi/evento-loader.js?v=69"></script><script>(function(){var h=(location.hash||"").slice(1),s="rivalita";location.replace("albo.html?sez="+s+"#derby")})()</script><script src="../tv.js?v=624"></script>
 <script src="../nomi.js"></script>
-<script src="ospite.js?v=1"></script>
+<script src="ospite.js?v=69"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="O Girrr">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="apple-touch-icon" href="../assets/icone/scudo-180.png"><script src="../icona66.js?v=66"></script>
+<link rel="apple-touch-icon" href="../assets/icone/scudo-180.png"><script src="../icona66.js?v=69"></script>
 <style>
 :root{--acc:#d62839;--bg:#1d2a52;--bg2:#2c3f7c;--bg3:#141d3d;--chiaro:#fbf6ec;--hi:#ffd166;--sub:#bfe3ff;--ok:#5fd38d;--bad:#ff7d86}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -31,10 +31,10 @@ body::before{content:'';position:fixed;inset:-120px;z-index:-1;pointer-events:no
 h1{font-weight:900;font-size:clamp(26px,5vw,44px);line-height:1.05;margin-top:4px}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:14px 2px 6px;margin-bottom:6px}
 .chips::-webkit-scrollbar{display:none}
-.chips button{flex:none;border-radius:999px;border:2px solid transparent;background:rgba(255,255,255,.1);color:var(--chiaro);font:800 13px Inter;padding:9px 14px;cursor:pointer;opacity:.7;transition:all .25s}
+.chips button{flex:none;border-radius:999px;border:2px solid transparent;background:rgba(255,255,255,.1);color:var(--chiaro);font:800 13px Inter;padding:9px 14px;cursor:pointer;opacity:.7;transition:all var(--girrr-cambio)}
 .chips button.mia{border-color:rgba(255,209,102,.5)}
 .chips button.sel{background:var(--acc);opacity:1;transform:scale(1.04)}
-.swap{transition:opacity .22s ease,transform .22s ease}
+.swap{transition:opacity var(--girrr-cambio) var(--girrr-curva),transform var(--girrr-cambio) var(--girrr-curva)}
 .swap.out{opacity:0;transform:translateY(8px)}
 .card{background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px;margin-bottom:14px}
 .card h3{font-weight:900;font-size:13px;letter-spacing:.3em;color:var(--hi);margin-bottom:10px;text-transform:uppercase}
@@ -56,7 +56,7 @@ h1{font-weight:900;font-size:clamp(26px,5vw,44px);line-height:1.05;margin-top:4p
 .top5 .g:last-child{border-bottom:0}.top5 small{color:var(--sub);font-weight:600}
 .top5 b{font-weight:900;font-size:16px}
 .bar{height:10px;border-radius:6px;background:rgba(255,255,255,.14);overflow:hidden;margin-top:8px}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--hi));border-radius:6px;transition:width .6s ease}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--hi));border-radius:6px;transition:width var(--girrr-lento) var(--girrr-curva)}
 table{width:100%;border-collapse:collapse;font-size:14px;font-weight:600}
 th{font-size:10px;letter-spacing:.16em;color:var(--sub);text-align:right;padding:0 6px 6px;font-weight:800;text-transform:uppercase}
 th:first-child{text-align:left}
@@ -88,7 +88,7 @@ td small{color:var(--sub);font-weight:600;display:block;font-size:11px}
 .sto summary .y{font-weight:900;font-size:13px;letter-spacing:.12em;color:var(--hi)}
 .sto summary small{display:block;font-weight:800;font-size:10px;letter-spacing:.2em;color:var(--sub);text-transform:uppercase}
 .sto summary b{font-weight:900;font-size:17px}
-.sto summary .fr{color:var(--sub);font-weight:900;transition:transform .2s}
+.sto summary .fr{color:var(--sub);font-weight:900;transition:transform var(--girrr-tocco)}
 .sto details[open] .fr{transform:rotate(90deg)}
 .sto table{margin:0 0 6px}.sto td,.sto th{padding-left:14px;padding-right:14px}
 .sto .nota{padding:0 16px 14px;color:var(--sub);font-weight:600;font-size:12px}
@@ -97,7 +97,7 @@ td small{color:var(--sub);font-weight:600;display:block;font-size:11px}
 .sala b{color:var(--hi);font-weight:900}
 .hh{font-weight:900;font-size:13px;letter-spacing:.3em;color:var(--hi);margin:6px 0 12px;text-transform:uppercase}
 .cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-bottom:6px}
-.cb{display:flex;flex-direction:column;align-items:center;gap:6px;background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 6px;color:var(--chiaro);font-family:inherit;cursor:pointer;transition:transform .15s,background .2s}
+.cb{display:flex;flex-direction:column;align-items:center;gap:6px;background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:12px 6px;color:var(--chiaro);font-family:inherit;cursor:pointer;transition:transform var(--girrr-tocco),background var(--girrr-tocco)}
 .cb:active{transform:scale(.96)}@media (hover:hover) and (pointer:fine){.cb:hover{background:rgba(255,255,255,.16)}}
 .cb svg{filter:drop-shadow(0 6px 10px rgba(0,0,0,.4))}
 .cb b{font-weight:900;font-size:13px;text-align:center;line-height:1.1}
@@ -121,20 +121,20 @@ td small{color:var(--sub);font-weight:600;display:block;font-size:11px}
 .sh-sto{font-family:Lora,Georgia,'Times New Roman',serif;font-weight:500;font-size:16.5px;line-height:1.7;letter-spacing:.005em}
 .dsh{display:inline-block;margin:0 .45em;opacity:.7}
 .sheet h5{font-weight:900;font-size:11px;letter-spacing:.3em;color:var(--hi);text-transform:uppercase;margin:18px 0 6px}
-.rv-b{display:flex;align-items:center;gap:10px;width:100%;margin-top:18px;padding:14px 16px;border-radius:18px;font:800 15px Inter;color:var(--chiaro);cursor:pointer;text-align:left;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1.5px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 22px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform .15s,background .2s}
+.rv-b{display:flex;align-items:center;gap:10px;width:100%;margin-top:18px;padding:14px 16px;border-radius:18px;font:800 15px Inter;color:var(--chiaro);cursor:pointer;text-align:left;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));border:1.5px solid rgba(255,255,255,.38);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 22px rgba(0,0,0,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:transform var(--girrr-tocco),background var(--girrr-tocco)}
 .rv-b:active{transform:scale(.98)}
 .rv-b small{margin-left:auto;font-weight:700;color:var(--sub);font-size:12px}
-.rv-ch{transition:transform .35s;font-size:24px;line-height:1;color:var(--hi)}
+.rv-ch{transition:transform var(--girrr-cambio);font-size:24px;line-height:1;color:var(--hi)}
 .rv-b[aria-expanded=true] .rv-ch{transform:rotate(90deg)}
 .rv-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina,.48s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1))}
 .rv-p.on{grid-template-rows:1fr}
 .rv-in{overflow:hidden;min-height:0}
-.rvr{margin-top:10px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.18);opacity:0;transform:translateY(12px);transition:opacity .4s ease,transform .45s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms)}
+.rvr{margin-top:10px;padding:12px 14px;border-radius:16px;background:linear-gradient(135deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.18);opacity:0;transform:translateY(12px);transition:opacity var(--girrr-cambio) var(--girrr-curva),transform var(--girrr-cambio) var(--girrr-curva);transition-delay:calc(var(--i)*70ms)}
 .rv-p.on .rvr{opacity:1;transform:none}
 .rvt{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:800}
 .rvl{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:var(--cl);white-space:nowrap}
 .rvbar{height:10px;border-radius:99px;margin:9px 0 7px;background:rgba(255,255,255,.1);overflow:hidden;box-shadow:inset 0 1px 2px rgba(0,0,0,.45)}
-.rvbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,rgba(255,255,255,.18),var(--cl));box-shadow:0 0 14px var(--cl);transition:width 1s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--i)*70ms + .25s)}
+.rvbar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,rgba(255,255,255,.18),var(--cl));box-shadow:0 0 14px var(--cl);transition:width var(--girrr-lento) var(--girrr-curva);transition-delay:calc(var(--i)*70ms + .25s)}
 .rv-p.on .rvbar i{width:var(--w)}
 .rvr small{color:var(--sub);font-weight:600;font-size:12px}
 .rvk{display:flex;gap:14px;flex-wrap:wrap;margin:12px 2px 2px;font-size:11px;font-weight:700;color:var(--sub)}
@@ -146,9 +146,9 @@ td small{color:var(--sub);font-weight:600;display:block;font-size:11px}
 <script>window.goatcounter={path:function(){return location.pathname},no_onload:/[?&]demo/.test(location.search)}</script>
 <script data-goatcounter="https://djcosta18.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="novita-dati.js?v=1792337985"></script>
-<script src="transizioni.js?v=68"></script>
+<script src="transizioni.js?v=69"></script>
 <style>@media(min-width:1500px){.wrap{max-width:1380px}}</style>
-<script src="../offline.js" defer></script>
+<script src="../offline.js?v=69" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -158,7 +158,7 @@ td small{color:var(--sub);font-weight:600;display:block;font-size:11px}
   <div class="foot" id="foot">O Girrr · I dati arrivano dallo Spogliatoio</div>
 </div>
 <script>window.PAGINA="rivalita"</script>
-<script src="derby.js?v=68"></script>
+<script src="derby.js?v=69"></script>
 <script src="../assets/app.js"></script>
 </body>
 </html>

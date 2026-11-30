@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="it">
-<head><script src="../temi/evento-loader.js?v=68"></script><script src="../tv.js?v=624"></script>
+<head><link rel="stylesheet" href="../assets/base.css?v=69"><script src="../temi/evento-loader.js?v=69"></script><script src="../tv.js?v=624"></script>
 <script src="../nomi.js"></script>
-<script src="ospite.js?v=1"></script>
+<script src="ospite.js?v=69"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="O Girrr">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="apple-touch-icon" href="../assets/icone/scudo-180.png"><script src="../icona66.js?v=66"></script>
+<link rel="apple-touch-icon" href="../assets/icone/scudo-180.png"><script src="../icona66.js?v=69"></script>
 <style>
 :root{--acc:#d62839;--bg:#1d2a52;--bg2:#2c3f7c;--bg3:#141d3d;--chiaro:#fbf6ec;--hi:#ffd166;--sub:#bfe3ff;--ok:#5fd38d;--bad:#ff7d86}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -34,13 +34,13 @@ h1{font-weight:900;font-size:clamp(26px,5vw,44px);line-height:1.05;margin-top:4p
 .gs{display:flex;align-items:center;gap:8px}
 .gs .chips{flex:1;min-width:0;cursor:grab;-webkit-user-select:none;user-select:none}
 .gs .chips.drag{cursor:grabbing}
-.gs .ar{flex:none;width:38px;height:38px;margin-top:8px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:var(--chiaro);font:900 18px Inter;cursor:pointer;transition:background .2s}@media (hover:hover) and (pointer:fine){
+.gs .ar{flex:none;width:38px;height:38px;margin-top:8px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:var(--chiaro);font:900 18px Inter;cursor:pointer;transition:background var(--girrr-tocco)}@media (hover:hover) and (pointer:fine){
 .gs .ar:hover{background:rgba(255,255,255,.24)}}
 @media (hover:none) and (pointer:coarse){.gs .ar{display:none}}
-.chips button{flex:none;border-radius:999px;border:2px solid transparent;background:rgba(255,255,255,.1);color:var(--chiaro);font:800 13px Inter;padding:9px 14px;cursor:pointer;opacity:.7;transition:all .25s}
+.chips button{flex:none;border-radius:999px;border:2px solid transparent;background:rgba(255,255,255,.1);color:var(--chiaro);font:800 13px Inter;padding:9px 14px;cursor:pointer;opacity:.7;transition:all var(--girrr-cambio)}
 .chips button.mia{border-color:rgba(255,209,102,.5)}
 .chips button.sel{background:var(--acc);opacity:1;transform:scale(1.04)}
-.swap{transition:opacity .22s ease,transform .22s ease}
+.swap{transition:opacity var(--girrr-cambio) var(--girrr-curva),transform var(--girrr-cambio) var(--girrr-curva)}
 .swap.out{opacity:0;transform:translateY(8px)}
 .card{background:linear-gradient(150deg,rgba(255,255,255,.12),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px;margin-bottom:14px}
 .card h3{font-weight:900;font-size:13px;letter-spacing:.3em;color:var(--hi);margin-bottom:10px;text-transform:uppercase}
@@ -62,7 +62,7 @@ h1{font-weight:900;font-size:clamp(26px,5vw,44px);line-height:1.05;margin-top:4p
 .top5 .g:last-child{border-bottom:0}.top5 small{color:var(--sub);font-weight:600}
 .top5 b{font-weight:900;font-size:16px}
 .bar{height:10px;border-radius:6px;background:rgba(255,255,255,.14);overflow:hidden;margin-top:8px}
-.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--hi));border-radius:6px;transition:width .6s ease}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--hi));border-radius:6px;transition:width var(--girrr-lento) var(--girrr-curva)}
 table{width:100%;border-collapse:collapse;font-size:14px;font-weight:600}
 th{font-size:10px;letter-spacing:.16em;color:var(--sub);text-align:right;padding:0 6px 6px;font-weight:800;text-transform:uppercase}
 th:first-child{text-align:left}
@@ -78,9 +78,9 @@ td small{color:var(--sub);font-weight:600;display:block;font-size:11px}
 <script>window.goatcounter={path:function(){return location.pathname},no_onload:/[?&]demo/.test(location.search)}</script>
 <script data-goatcounter="https://djcosta18.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script src="novita-dati.js?v=1792337985"></script>
-<script src="transizioni.js?v=68"></script>
+<script src="transizioni.js?v=69"></script>
 <style>@media(min-width:1500px){.wrap{max-width:1380px}}</style>
-<script src="../offline.js" defer></script>
+<script src="../offline.js?v=69" defer></script>
 </head>
 <body>
 <div class="wrap">
@@ -234,7 +234,7 @@ function centra(liscio){
 fetch('../data.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){d=window.CVPUB?CVPUB(d):d;
   D=d;var h=decodeURIComponent((location.hash||'').replace('#',''));
   sel=D.teams.some(function(t){return t.name===h})?h:(D.teams.some(function(t){return t.name===ME})?ME:D.teams[0].name);
-  chips();render();document.getElementById('foot').textContent='Dati aggiornati al '+(D.cal.date||'');
+  window.addEventListener('hashchange',function(){var h=decodeURIComponent((location.hash||'').replace('#',''));if(D&&D.teams.some(function(t){return t.name===h})&&h!==sel){sel=h;chips();render()}});chips();render();document.getElementById('foot').textContent=(function(){/* 6.9: risultati all'ultima giornata calcolata, rose e voti ogni giorno */var M=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'],dt=function(s){var p=String(s||'').split('-');return p.length===3?(+p[2])+' '+M[p[1]-1]:''},l=0;(D.cal.lega||[]).forEach(function(g){if(g.m&&g.m.length&&g.m.every(function(m){return /^\d+-\d+$/.test(m[4])}))l=g.n});var a=(l?'Risultati aggiornati alla '+l+'ª giornata':'Risultati')+(D.cal.date?' · '+dt(D.cal.date):''),r=D.updated&&D.updated!==D.cal.date?' · Rose al '+dt(D.updated):'';return a+r})();
   /* forza-rose */fetch('dati/forza-rose.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(f){if(f&&f.classifica){FR=f;render()}}).catch(function(){});
   centra();
 }).catch(function(){document.getElementById('sch').innerHTML='<div class="err">Non riesco a leggere i dati.</div>'});

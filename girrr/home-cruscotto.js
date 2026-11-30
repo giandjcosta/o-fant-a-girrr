@@ -99,7 +99,7 @@
     var acc = stadio ? '#ffd166' : '#d62839', s = document.createElement('style');
     s.textContent = '.c67{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}.c67-match{grid-column:1/-1}' +
       '@media(max-width:700px){.c67{grid-template-columns:1fr}}' +
-      '.c67-card{display:flex;flex-direction:column;gap:6px;padding:16px 18px;color:inherit;text-decoration:none;min-width:0;transition:transform .25s ease,background-color .25s ease;' +
+      '.c67-card{display:flex;flex-direction:column;gap:6px;padding:16px 18px;color:inherit;text-decoration:none;min-width:0;transition:transform var(--girrr-cambio) var(--girrr-curva),background-color var(--girrr-cambio) var(--girrr-curva);' +
       (stadio ? 'background:linear-gradient(150deg,rgba(255,209,102,.16),rgba(255,255,255,.05) 55%);border-left:6px solid #ffd166;border-radius:18px}'
               : 'background:rgba(255,255,255,.08);border-left:8px solid #d62839;border-radius:4px 14px 14px 4px}') +
       '.c67-card:hover{transform:translateY(-2px)}.c67-card:focus-visible{outline:3px solid #89d9ff;outline-offset:3px}' +

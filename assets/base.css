@@ -1,0 +1,50 @@
+/* O Girrr · Valori comuni del sito (6.9, Claude, 30 novembre 2026; STANDARD.md approvato da Gianluca il 29 novembre).
+   Un valore si scrive una volta sola, qui, e tutte le pagine lo usano: colori, caratteri, spazi, angoli e movimento.
+   Le pagine nuove usano solo queste variabili; le vecchie si convertono quando si toccano. Questo file non cambia l'aspetto
+   di nessuna pagina: definisce soltanto le variabili (tutte con il prefisso --girrr-) e le classi dei componenti comuni.
+   Si cambia solo con una decisione di Gianluca, scritta anche in STANDARD.md. */
+:root{
+  /* Colori della lega (STANDARD.md § 4, AGENTS.md › Regole grafiche) */
+  --girrr-navy:#1d2a52;            /* fondo della Lega */
+  --girrr-navy-scuro:#141d3d;
+  --girrr-navy-chiaro:#2c3f7c;
+  --girrr-rosso:#d62839;           /* accento della Lega, Campionato, retrocessione */
+  --girrr-azzurro:#3d93d6;         /* Champions Cup nella Lega */
+  --girrr-azzurro-chiaro:#bfe3ff;  /* testo secondario */
+  --girrr-oro:#ffd166;             /* accento dello Stadio */
+  --girrr-testo:#fbf6ec;           /* testo principale */
+  --girrr-bianco:#ffffff;
+  --girrr-linea:rgba(255,255,255,.18);
+  --girrr-velo:rgba(255,255,255,.07);
+  /* Caratteri */
+  --girrr-font-testo:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --girrr-font-numeri:"Barlow Condensed",Inter,system-ui,sans-serif;
+  --girrr-font-stadio:Lobster,"Brush Script MT",cursive;
+  /* Spazi: multipli di 4 px */
+  --girrr-s1:4px;--girrr-s2:8px;--girrr-s3:12px;--girrr-s4:16px;--girrr-s5:24px;--girrr-s6:32px;
+  /* Angoli */
+  --girrr-angolo-lega:4px 14px 14px 4px; --girrr-angolo-stadio:12px; --girrr-tondo:999px;
+  /* Tocco minimo sul telefono */
+  --girrr-tocco-min:44px;
+  /* Movimento (STANDARD.md § 1): gli stessi valori di temi/evento-loader.js, che li tiene anche per le pagine senza questo file */
+  --girrr-tendina:.48s; --girrr-tendina-ms:480;
+  --girrr-cambio:.32s;  --girrr-cambio-ms:320;
+  --girrr-pagina:.32s;  --girrr-pagina-ms:320;
+  --girrr-tocco:.15s;   --girrr-tocco-ms:150;
+  --girrr-lento:.6s;    --girrr-lento-ms:600;
+  --girrr-curva:cubic-bezier(.22,.61,.36,1);
+}
+/* Componenti comuni (STANDARD.md § 4): un solo modello per tipo. Si usano solo nelle pagine nuove, con queste classi. */
+.girrr-riquadro{background:var(--girrr-velo);border:1px solid var(--girrr-linea);border-radius:var(--girrr-angolo-lega);padding:var(--girrr-s4);color:var(--girrr-testo)}
+.girrr-fila{display:flex;gap:var(--girrr-s2);overflow-x:auto;overflow-y:hidden;overflow-y:clip;scrollbar-width:none;scroll-snap-type:x proximity}
+.girrr-fila::-webkit-scrollbar{display:none}
+.girrr-scheda{min-height:var(--girrr-tocco-min);padding:0 var(--girrr-s4);border:0;border-radius:var(--girrr-tondo);background:transparent;color:inherit;font:800 14px var(--girrr-font-testo);white-space:nowrap;cursor:pointer;transition:background-color var(--girrr-cambio) var(--girrr-curva),color var(--girrr-cambio) var(--girrr-curva)}
+.girrr-scheda[aria-selected=true]{background:var(--girrr-rosso);color:var(--girrr-testo)}
+.girrr-pulsante{min-height:var(--girrr-tocco-min);padding:0 var(--girrr-s5);border:0;border-radius:var(--girrr-tondo);background:var(--girrr-rosso);color:var(--girrr-testo);font:800 14px var(--girrr-font-testo);cursor:pointer;transition:opacity var(--girrr-tocco) var(--girrr-curva);-webkit-tap-highlight-color:transparent}
+.girrr-pulsante:active{opacity:.7}
+.girrr-pulsante.secondario{background:transparent;box-shadow:inset 0 0 0 1px var(--girrr-linea)}
+.girrr-tendina{display:grid;grid-template-rows:0fr;transition:grid-template-rows var(--girrr-tendina) var(--girrr-curva)}
+.girrr-tendina[open],.girrr-tendina.aperta{grid-template-rows:1fr}
+.girrr-tendina>*{overflow:hidden}
+.girrr-avviso{padding:var(--girrr-s3) var(--girrr-s4);border-radius:var(--girrr-s3);background:rgba(255,209,102,.12);color:var(--girrr-testo);border-left:4px solid var(--girrr-oro)}
+@media (prefers-reduced-motion:reduce){.girrr-scheda,.girrr-pulsante,.girrr-tendina{transition:none}}

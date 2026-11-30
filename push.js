@@ -49,9 +49,9 @@
     var s = document.createElement('style');
     s.textContent =
       '.pt{margin-top:6px}.pt p.pt-nota{color:var(--v53-muted,#bfe3ff);font-size:13px;line-height:1.45;margin:8px 0 0}' +
-      '.pt-msg{font-size:13px;font-weight:700;margin-top:10px;min-height:1px;transition:opacity .3s}.pt-msg.ko{color:#ff8a95}.pt-msg.ok{color:#7be495}' +
+      '.pt-msg{font-size:13px;font-weight:700;margin-top:10px;min-height:1px;transition:opacity var(--girrr-cambio)}.pt-msg.ko{color:#ff8a95}.pt-msg.ok{color:#7be495}' +
       '.pt-row{display:flex;align-items:center;gap:12px;width:100%}.pt-row .pt-t{flex:1;min-width:0}.pt-row b{display:block;font-weight:800}.pt-row small{display:block;opacity:.75;font-size:12.5px;line-height:1.35;margin-top:1px}' +
-      '.pt-list{transition:opacity .35s ease}.pt-list.spento{opacity:.45;pointer-events:none}' +
+      '.pt-list{transition:opacity var(--girrr-cambio) var(--girrr-curva)}.pt-list.spento{opacity:.45;pointer-events:none}' +
       '.pt-btn{margin-top:12px;font:inherit;font-weight:800;font-size:13px;padding:10px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;cursor:pointer}' +
       '.pt-passi{margin:8px 0 0 18px;font-size:13.5px;line-height:1.5}.pt-passi li{margin:3px 0}' +
       /* iPhone: elenco a gruppi e interruttori iOS */
@@ -59,14 +59,14 @@
       '.pt-ios .pt-row{padding:11px 14px;min-height:52px;box-sizing:border-box;position:relative}' +
       '.pt-ios .pt-row+.pt-row::before{content:"";position:absolute;top:0;left:14px;right:0;height:.5px;background:rgba(255,255,255,.18)}' +
       '.pt-ios .pt-row b{font-weight:600;font-size:16px}' +
-      '.pt-ios .pt-sw{flex:none;position:relative;width:51px;height:31px;border-radius:16px;border:0;padding:0;cursor:pointer;background:rgba(120,120,128,.36);transition:background-color .25s ease}' +
-      '.pt-ios .pt-sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.15),0 3px 1px rgba(0,0,0,.06);transition:transform .25s cubic-bezier(.3,.7,.4,1)}' +
+      '.pt-ios .pt-sw{flex:none;position:relative;width:51px;height:31px;border-radius:16px;border:0;padding:0;cursor:pointer;background:rgba(120,120,128,.36);transition:background-color var(--girrr-cambio) var(--girrr-curva)}' +
+      '.pt-ios .pt-sw::after{content:"";position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 3px 8px rgba(0,0,0,.15),0 3px 1px rgba(0,0,0,.06);transition:transform var(--girrr-cambio) var(--girrr-curva)}' +
       '.pt-ios .pt-sw[aria-checked=true]{background:' + acc + '}' + '.pt-ios .pt-sw[aria-checked=true]::after{transform:translateX(20px)}' +
       /* Android: righe Material e interruttori Material 3 */
       '.pt-and .pt-group{margin-top:8px}.pt-and .pt-row{padding:12px 2px;min-height:56px;box-sizing:border-box}' +
       '.pt-and .pt-row b{font-weight:600;font-size:16px;letter-spacing:.01em}' +
-      '.pt-and .pt-sw{flex:none;position:relative;width:52px;height:32px;border-radius:16px;padding:0;cursor:pointer;box-sizing:border-box;border:2px solid #938f99;background:rgba(54,52,59,.6);transition:background-color .2s,border-color .2s}' +
-      '.pt-and .pt-sw::after{content:"";position:absolute;top:50%;left:6px;width:16px;height:16px;border-radius:50%;background:#938f99;transform:translateY(-50%);transition:left .2s cubic-bezier(.2,0,0,1),width .2s,height .2s,background-color .2s}' +
+      '.pt-and .pt-sw{flex:none;position:relative;width:52px;height:32px;border-radius:16px;padding:0;cursor:pointer;box-sizing:border-box;border:2px solid #938f99;background:rgba(54,52,59,.6);transition:background-color var(--girrr-tocco),border-color var(--girrr-tocco)}' +
+      '.pt-and .pt-sw::after{content:"";position:absolute;top:50%;left:6px;width:16px;height:16px;border-radius:50%;background:#938f99;transform:translateY(-50%);transition:left var(--girrr-tocco) var(--girrr-curva),width var(--girrr-tocco),height var(--girrr-tendina),background-color var(--girrr-tocco)}' +
       '.pt-and .pt-sw[aria-checked=true]{background:' + acc + ';border-color:' + acc + '}' +
       '.pt-and .pt-sw[aria-checked=true]::after{left:22px;width:24px;height:24px;background:' + suAcc + '}' +
       '.pt-and .pt-sw:active::after{width:28px;height:28px}.pt-and .pt-sw[aria-checked=true]:active::after{left:20px}' +

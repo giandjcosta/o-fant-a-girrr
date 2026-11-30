@@ -92,8 +92,8 @@
       /* il contenuto sotto entra con una dissolvenza */
       contenuto(c2).forEach(function (el) {
         /* 6.5 (Gianluca): fuori dal Totogirrr il contenuto entra con un rimbalzo morbido e più lungo, senza sparire */
-        try { if (_nv) el.animate([{ opacity: 0.25, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: EASE });
-          else el.animate([{ opacity: 0.6, transform: 'translateY(14px)' }, { opacity: 1, transform: 'translateY(-3px)', offset: 0.62 }, { opacity: 1, transform: 'none' }], { duration: 560, easing: 'cubic-bezier(.25,.8,.3,1)' }); } catch (e) {}
+        try { if (_nv) el.animate([{ opacity: 0.25, transform: 'translateY(6px)' }, { opacity: 1, transform: 'none' }], { duration: (window.girrrMs?girrrMs('cambio'):260), easing: EASE });
+          else el.animate([{ opacity: 0.6, transform: 'translateY(14px)' }, { opacity: 1, transform: 'translateY(-3px)', offset: 0.62 }, { opacity: 1, transform: 'none' }], { duration: (window.girrrMs?girrrMs('lento'):560), easing: 'cubic-bezier(.25,.8,.3,1)' }); } catch (e) {}
       });
       if (c2.matches && c2.matches(NOSCIVOLO)) return;
       /* il colore scivola dalla pillola di prima a quella nuova */

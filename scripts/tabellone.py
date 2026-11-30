@@ -158,6 +158,8 @@ def main():
         pg.wait_for_timeout(500)
         pg.screenshot(path=sys.argv[2])
         b.close()
+    from png_leggero import alleggerisci  # 6.9: stesso PNG, un quinto del peso
+    alleggerisci(sys.argv[2])
     tmp.unlink()
     print(sys.argv[2])
 

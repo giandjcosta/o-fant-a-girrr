@@ -10,7 +10,7 @@
 .v53-banner{position:sticky;top:0;z-index:99999;display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;min-height:32px;padding:6px 10px;text-align:center;background:#142149;border-bottom:1px solid #d9b767;font:700 11px Inter,system-ui,sans-serif;color:#ffe3a0;box-shadow:0 3px 13px #080e2766}
 .v53-banner a{color:#fbf6ec;text-decoration:underline}
 .v53-menu{display:flex;gap:5px;overflow-x:auto;scrollbar-width:thin;padding:8px 0 12px;margin:3px auto 10px;max-width:100%;font-family:Inter,system-ui,sans-serif;-webkit-overflow-scrolling:touch}
-.v53-menu a{white-space:nowrap;display:inline-flex;gap:6px;align-items:center;justify-content:center;padding:9px 12px;border-radius:10px;font-weight:800;font-size:12px;text-decoration:none;color:var(--v53-muted);background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.15);transition:background .15s}
+.v53-menu a{white-space:nowrap;display:inline-flex;gap:6px;align-items:center;justify-content:center;padding:9px 12px;border-radius:10px;font-weight:800;font-size:12px;text-decoration:none;color:var(--v53-muted);background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.15);transition:background var(--girrr-tocco)}
 .v53-menu a[aria-current="page"]{background:#ffd166;color:#18244c;border-color:var(--v53-caption)}
 .v53-menu a:hover,.v53-menu a:focus-visible{outline:2px solid #ffd166;outline-offset:1px}
 .v53-home{margin:4px 0 16px;padding:clamp(15px,2.8vw,22px);border:1px solid rgba(255,209,102,.37);border-radius:18px;background:var(--v53-surface);box-shadow:none}
@@ -157,7 +157,7 @@
 /* Le schede restano compatte sul PC; sul telefono la superficie di tocco è 44 px. */
 @media(pointer:coarse),(max-width:800px){[data-v53=albo] .seg.oro-scroll button{min-height:44px!important}}
 /* Il riepilogo può restare chiuso; gli avvisi non vengono nascosti. */
-.v55-dashboard{border:0;padding:0;margin:0}.v55-dashboard>summary{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;min-height:64px;padding:2px 0;touch-action:manipulation}.v55-dashboard>summary::-webkit-details-marker{display:none}.v55-dashboard>summary>div{flex:1;min-width:0}.v55-dashboard>summary .v53-desc{display:none}.v55-dashboard>summary h2{margin:3px 0}.v55-disclosure-label{font-size:11px;font-weight:700;color:var(--v53-muted);white-space:nowrap}.v55-chevron{font-size:24px;color:var(--v53-caption);transition:transform .18s}.v55-dashboard[open]>.v55-chevron,.v55-dashboard[open]>summary>.v55-chevron{transform:rotate(180deg)}.v55-compact{display:block;color:var(--v53-muted);font-size:12px;line-height:1.5;margin-top:5px}.v55-dashboard[open] .v55-compact{display:none}.v55-dashboard-body>.v53-homehead{justify-content:flex-end;margin:10px 0}.v55-ownteam select:disabled{opacity:1;color:var(--v53-ink)!important;appearance:none;background-image:none;cursor:default}.v55-dashboard>summary:focus-visible{outline:2px solid var(--v53-caption);outline-offset:5px;border-radius:4px}@media(max-width:420px){.v55-disclosure-label{font-size:10px;max-width:53px;white-space:normal;text-align:right}.v55-dashboard>summary{gap:8px}.v55-compact{font-size:11px}}@media(prefers-reduced-motion:reduce){.v55-chevron{transition:none}}
+.v55-dashboard{border:0;padding:0;margin:0}.v55-dashboard>summary{display:flex;align-items:center;gap:12px;list-style:none;cursor:pointer;min-height:64px;padding:2px 0;touch-action:manipulation}.v55-dashboard>summary::-webkit-details-marker{display:none}.v55-dashboard>summary>div{flex:1;min-width:0}.v55-dashboard>summary .v53-desc{display:none}.v55-dashboard>summary h2{margin:3px 0}.v55-disclosure-label{font-size:11px;font-weight:700;color:var(--v53-muted);white-space:nowrap}.v55-chevron{font-size:24px;color:var(--v53-caption);transition:transform var(--girrr-tocco)}.v55-dashboard[open]>.v55-chevron,.v55-dashboard[open]>summary>.v55-chevron{transform:rotate(180deg)}.v55-compact{display:block;color:var(--v53-muted);font-size:12px;line-height:1.5;margin-top:5px}.v55-dashboard[open] .v55-compact{display:none}.v55-dashboard-body>.v53-homehead{justify-content:flex-end;margin:10px 0}.v55-ownteam select:disabled{opacity:1;color:var(--v53-ink)!important;appearance:none;background-image:none;cursor:default}.v55-dashboard>summary:focus-visible{outline:2px solid var(--v53-caption);outline-offset:5px;border-radius:4px}@media(max-width:420px){.v55-disclosure-label{font-size:10px;max-width:53px;white-space:normal;text-align:right}.v55-dashboard>summary{gap:8px}.v55-compact{font-size:11px}}@media(prefers-reduced-motion:reduce){.v55-chevron{transition:none}}
 /* Avvisi compatti: l'intera scheda è un solo collegamento. */
 #v53notifications{max-width:880px;margin:0 auto}.v53-notifcard{display:block;padding:0;margin:6px 0;border-radius:10px}.v53-notifcard a.v55-notiflink{display:flex;align-items:center;gap:10px;min-height:60px;width:100%;padding:9px 12px;color:var(--v53-ink);text-decoration:none;border-radius:inherit}.v55-notiftext{flex:1;min-width:0}.v55-notiftext>b{display:block;line-height:1.35}.v55-notifdetail{display:block;font-size:12px;line-height:1.4;color:var(--v53-muted);margin-top:2px}.v55-notifarrow{font-size:23px;color:var(--v53-caption)}.v55-notiflink:hover{background:var(--v53-soft)}.v55-notiflink:focus-visible{outline:2px solid var(--v53-caption);outline-offset:2px}.v55-notice .v55-news-link{width:100%}.v55-destinazione{scroll-margin-top:85px}.v55-cronaca{padding:14px;border:1px solid var(--v53-line);border-radius:12px;background:var(--v53-soft);margin-bottom:18px}.v55-cronaca h3{margin:6px 0;font-size:18px;letter-spacing:0}.v55-cronaca p{font-size:14px;line-height:1.5}.v55-record{max-width:880px;margin:18px auto!important;padding:20px!important;overflow-wrap:anywhere}.v55-record-mode #view{display:none}.v55-record-nav{display:flex;gap:14px;align-items:center;margin-bottom:24px}.v55-record-nav a{min-height:44px;display:flex;align-items:center;font-weight:800}.v55-record-text{font-size:17px;line-height:1.6;margin:16px 0}.v55-record dl>div{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--v53-line);padding:12px 0;font-size:13px}.v55-record dd{margin:0;text-align:right}.v55-curva-target-mode #vista{display:none}.v55-curva-target{padding:24px 16px;line-height:1.6}.v55-curva-target a{display:inline-flex;min-height:44px;align-items:center}.v55-record [role=status]{margin:20px 0}@media(max-width:420px){.v53-notifcard a.v55-notiflink{padding:8px 10px;gap:8px}.v55-notifdetail{font-size:11px}.v55-record{margin:12px!important;padding:16px!important}.v55-record-text{font-size:15px}}
 .v55-notice-head h3{flex:1;min-width:0;flex-wrap:wrap;gap:5px}.v55-notice-head>a{min-width:40px;justify-content:center}.v55-notice-head #v53read{margin:0!important;align-self:center;max-width:70px;min-height:44px;padding:6px 9px!important;font-size:10px!important;line-height:1.25}.v55-notice{padding-bottom:10px}.v55-notice #v53news{grid-column:1/-1}@media(max-width:420px){.v55-notice-head{gap:7px}.v55-notice-head h3{font-size:11px}.v55-notice-head h3 span{font-size:9px}.v55-notice-head #v53read{max-width:54px}}
@@ -172,12 +172,12 @@ body[data-v53=board] #v53board{margin-top:22px}
 /* Claude, 1° novembre: fluidità. Cambio di pagina con le transizioni native del browser; contenuti che cambiano entrano con una dissolvenza leggera. Niente animazioni con «riduci movimento». */
 @media (prefers-reduced-motion: no-preference){
  @view-transition{navigation:auto}
- ::view-transition-old(root),::view-transition-new(root){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,.61,.36,1)}
- html.v55-entra body{animation:v55in .38s cubic-bezier(.22,.61,.36,1) both}
- html.v55-esce body{opacity:0;transition:opacity .17s ease}
+ ::view-transition-old(root),::view-transition-new(root){animation-duration:var(--girrr-pagina,.32s);animation-timing-function:var(--girrr-curva,cubic-bezier(.22,.61,.36,1))}
+ html.v55-entra body{animation:v55in var(--girrr-pagina,.32s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1)) both}
+ html.v55-esce body{opacity:0;transition:opacity var(--girrr-tocco) var(--girrr-curva)}
  @keyframes v55in{from{opacity:0}to{opacity:1}}
  @keyframes v55su{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
- .grafpos,#v53boardcontent>*,.v53-notifcard,#xi-det:not(:empty),body[data-v53=campo] #board>.card,body[data-v53=board] .panel table tbody,.v53-metric{animation:v55su .42s cubic-bezier(.22,.61,.36,1) both}
+ .grafpos,#v53boardcontent>*,.v53-notifcard,#xi-det:not(:empty),body[data-v53=campo] #board>.card,body[data-v53=board] .panel table tbody,.v53-metric{animation:v55su var(--girrr-cambio,.32s) var(--girrr-curva,cubic-bezier(.22,.61,.36,1)) both}
 }
 
 /* Claude, 1° novembre: freccia «Apri riepilogo» disegnata e centrata, ruota piano */
@@ -187,7 +187,7 @@ body[data-v53=board] #v53board{margin-top:22px}
 /* Claude, 1° novembre — versione C del Tabellone: schede Classifica · Risultati · Campo e striscia dei risultati in cima alla classifica */
 .v55-schede{display:flex!important;gap:6px;padding:4px;margin:16px 0!important;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);overflow-x:auto;scrollbar-width:none}
 .v55-schede::-webkit-scrollbar{display:none}
-.v55-schede>button,.v55-schede>a{flex:1 1 0;min-width:max-content;display:flex!important;align-items:center;justify-content:center;gap:2px;height:44px;min-height:44px;padding:8px 16px!important;border:0!important;border-radius:10px!important;background:transparent;color:inherit;font:800 14px Inter,system-ui,sans-serif;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background-color .25s ease,color .25s ease}
+.v55-schede>button,.v55-schede>a{flex:1 1 0;min-width:max-content;display:flex!important;align-items:center;justify-content:center;gap:2px;height:44px;min-height:44px;padding:8px 16px!important;border:0!important;border-radius:10px!important;background:transparent;color:inherit;font:800 14px Inter,system-ui,sans-serif;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background-color var(--girrr-cambio) var(--girrr-curva),color var(--girrr-cambio) var(--girrr-curva)}
 .v55-schede>button[aria-selected=true]{background:#d62839;color:#fbf6ec}
 .v55-schede>a::after{content:'\00a0›'}.v55-schede>button,.v55-schede>a{white-space:nowrap}
 .v55-striscia{display:flex;align-items:center;gap:8px;width:100%;margin:0 0 14px;padding:8px 10px;border:1px solid rgba(255,255,255,.14);border-radius:12px;background:rgba(255,255,255,.06);color:inherit;font:700 13px Inter,system-ui,sans-serif;overflow-x:auto;scrollbar-width:none;cursor:pointer;text-align:left}
@@ -206,8 +206,8 @@ body[data-mode=coppa] .v55-schede>button[aria-selected=true]{background:#3d93d6;
 .v55-ko{overflow:hidden;--cols:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.8fr);--h:470px;margin:0 0 14px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .v55-ko[data-fase=s]{--cols:minmax(0,0fr) minmax(0,1.35fr) minmax(0,1fr);--h:340px}
 .v55-ko[data-fase=f]{--cols:minmax(0,0fr) minmax(0,0fr) minmax(0,1fr);--h:230px}
-.v55-ko-gr{display:grid;grid-template-columns:var(--cols);height:var(--h);transition:grid-template-columns .65s cubic-bezier(.22,.61,.36,1),height .65s cubic-bezier(.22,.61,.36,1)}
-.v55-ko-col{min-width:0;display:flex;flex-direction:column;overflow:hidden;padding:0 0 0 20px;cursor:pointer;transition:opacity .45s ease}
+.v55-ko-gr{display:grid;grid-template-columns:var(--cols);height:var(--h);transition:grid-template-columns var(--girrr-lento) var(--girrr-curva),height var(--girrr-tendina) var(--girrr-curva)}
+.v55-ko-col{min-width:0;display:flex;flex-direction:column;overflow:hidden;padding:0 0 0 20px;cursor:pointer;transition:opacity var(--girrr-cambio) var(--girrr-curva)}
 .v55-ko-col[data-c=q]{padding-left:0}
 .v55-ko-col.attiva{cursor:default}
 .v55-ko-col[aria-hidden=true]{opacity:0;pointer-events:none}
@@ -219,7 +219,7 @@ body[data-mode=coppa] .v55-schede>button[aria-selected=true]{background:#3d93d6;
 /* linee del tabellone: la coppia si unisce a destra e prosegue verso la partita successiva */
 .v55-ko-coppia::after{content:'';position:absolute;right:0;top:25%;bottom:25%;width:20px;border:2px solid rgba(191,227,255,.45);border-left:0;border-radius:0 4px 4px 0}
 .v55-ko-col[data-c=s] .v55-ko-m::before,.v55-ko-col[data-c=f] .v55-ko-m::before{content:'';position:absolute;left:-20px;top:50%;width:20px;border-top:2px solid rgba(191,227,255,.45)}
-.v55-ko-m{position:relative;display:grid;gap:2px;padding:9px 12px 9px 46px;border:1px solid rgba(255,255,255,.16);border-left:8px solid #3d93d6;border-radius:4px 14px 14px 4px;background:rgba(18,48,92,.72);font:700 13px/1.25 Inter,system-ui,sans-serif;transition:padding .5s cubic-bezier(.22,.61,.36,1),font-size .5s cubic-bezier(.22,.61,.36,1),background-color .4s ease}
+.v55-ko-m{position:relative;display:grid;gap:2px;padding:9px 12px 9px 46px;border:1px solid rgba(255,255,255,.16);border-left:8px solid #3d93d6;border-radius:4px 14px 14px 4px;background:rgba(18,48,92,.72);font:700 13px/1.25 Inter,system-ui,sans-serif;transition:padding var(--girrr-lento) var(--girrr-curva),font-size var(--girrr-lento) var(--girrr-curva),background-color var(--girrr-cambio) var(--girrr-curva)}
 .v55-ko-sig{position:absolute;left:10px;top:50%;transform:translateY(-50%);font:900 12px Inter,system-ui,sans-serif;letter-spacing:.06em;color:#bfe3ff}
 .v55-ko-r{display:flex;align-items:center;justify-content:space-between;gap:10px;min-width:0}
 .v55-ko-r span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -289,7 +289,7 @@ body[data-v53-skin=stadio] .v53-pill[aria-selected=true],body[data-v53-skin=stad
 }
 /* Claude, 1° novembre: entrata morbida di Tabellone e Campo (lo sfondo resta, il contenuto arriva tutto insieme) */
 html.v55-attesa body>*{opacity:0}
-html.v55-pronto body>*{transition:opacity .5s cubic-bezier(.22,.61,.36,1)}
+html.v55-pronto body>*{transition:opacity var(--girrr-lento) var(--girrr-curva)}
 @media (prefers-reduced-motion: reduce){html.v55-pronto body>*{transition:none}}
 /* Campo: la grafica è quella della pagina da cui si arriva, niente scelta Lega/Stadio */
 body[data-v53=campo] .mast .skin{display:none!important}
@@ -385,9 +385,9 @@ body[data-v53=board][data-mode=coppa][data-v53-skin=lega] #v53board{border-left-
 body[data-v53=board][data-v53-skin=stadio] #v53board{border-left-color:#ffd166!important}
 #v53board>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:65px;cursor:pointer;list-style:none}
 #v53board>summary::-webkit-details-marker{display:none}
-#v53board>summary .v65-arrow{font-size:24px;flex:none;transition:transform .35s ease}
+#v53board>summary .v65-arrow{font-size:24px;flex:none;transition:transform var(--girrr-cambio) var(--girrr-curva)}
 #v53board[open]>summary .v65-arrow{transform:rotate(180deg)}
 #v53board .v65-last{color:#ff5d76!important;font-weight:900}
 body[data-v53=board] .panel tr.zona-last .numpos{color:#ff6578!important}
-@supports (interpolate-size:allow-keywords){#v53board{interpolate-size:allow-keywords}#v53board::details-content{block-size:0;opacity:0;overflow:hidden;transition:block-size .38s cubic-bezier(.2,.6,.35,1),opacity .3s;transition-behavior:allow-discrete}#v53board[open]::details-content{block-size:auto;opacity:1}}
+@supports (interpolate-size:allow-keywords){#v53board{interpolate-size:allow-keywords}#v53board::details-content{block-size:0;opacity:0;overflow:hidden;transition:block-size var(--girrr-cambio) var(--girrr-curva),opacity var(--girrr-cambio);transition-behavior:allow-discrete}#v53board[open]::details-content{block-size:auto;opacity:1}}
 @media(prefers-reduced-motion:reduce){#v53board::details-content,#v53board>summary .v65-arrow{transition:none!important}}

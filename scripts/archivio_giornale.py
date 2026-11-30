@@ -27,6 +27,9 @@ def main():
         if not png.exists() or png.stat().st_mtime < pdf.stat().st_mtime:
             subprocess.run(["pdftoppm", "-r", "80", "-f", "1", "-l", "1", "-png", "-singlefile", str(pdf), str(base)], check=True,
                            stderr=subprocess.DEVNULL)
+            import sys; sys.path.insert(0, str(Path(__file__).resolve().parent))  # 6.9: con python3 -I la cartella scripts/ non c'è
+            from png_leggero import alleggerisci  # 6.9: stesso PNG, meno della metà del peso
+            alleggerisci(png)
         scheda = {}
         sj = pdf.with_suffix(".json")
         if sj.exists():

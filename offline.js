@@ -41,7 +41,7 @@
     var s = document.createElement('style'); s.id = 'girrr-off-css';
     s.textContent =
       '.girrr-off{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:2147483000;' +
-      'transform:translate(-50%,12px);opacity:0;transition:opacity .35s ease,transform .35s ease,bottom .3s ease;max-width:calc(100vw - 24px);' +
+      'transform:translate(-50%,12px);opacity:0;transition:opacity var(--girrr-cambio) var(--girrr-curva),transform var(--girrr-cambio) var(--girrr-curva),bottom var(--girrr-cambio) var(--girrr-curva);max-width:calc(100vw - 24px);' +
       'display:flex;align-items:center;gap:10px;padding:9px 10px 9px 14px;border-radius:999px;background:rgba(20,29,61,.94);' +
       'color:#fbf6ec;border:1px solid rgba(255,255,255,.2);box-shadow:0 10px 26px rgba(0,0,0,.4);' +
       'font:700 12.5px/1.3 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}' +
@@ -53,7 +53,7 @@
       '.girrr-off button{flex:none;font:inherit;font-weight:900;cursor:pointer;border:0;border-radius:999px;padding:6px 11px;' +
       'background:' + acc + ';color:' + (stadio ? '#1d2a52' : '#fff') + '}' +
       '.girrr-off button.x{background:rgba(255,255,255,.12);color:#fbf6ec;padding:6px 9px}' +
-      '@media (prefers-reduced-motion: reduce){.girrr-off{transition:opacity .2s linear;transform:translate(-50%,0)}}';
+      '@media (prefers-reduced-motion: reduce){.girrr-off{transition:opacity var(--girrr-tocco) linear;transform:translate(-50%,0)}}';
     document.head.appendChild(s);
   }
 

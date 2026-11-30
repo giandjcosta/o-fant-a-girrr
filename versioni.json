@@ -2,6 +2,69 @@
   "nota": "Fonte unica della pagina Versioni (girrr/versioni.html e stadio/girrr/versioni.html). A ogni rilascio si aggiunge la versione in cima con rilascio/versioni/aggiungi.py. Numeri: correzione minore = terza cifra (5.6.1), aggiornamento medio = seconda cifra (5.7.0), aggiornamento grande = prima cifra (6.0). Dove manca la storia: «Dato non conservato». Le versioni 1.0-4.5 e il Mercato Scambi vengono dai messaggi recuperati da Claude chat (9 novembre 2026), date controllate con i commit del sito. Il campo «nota» e «altre_varianti» non si mostrano nella pagina.",
   "versioni": [
     {
+      "v": "6.9",
+      "data": "2026-11-30",
+      "tipo": "medio",
+      "titolo": "Il Girrr allo stesso passo",
+      "messaggio": "⚽ **O Girrr 6.9 è online!** Il Girrr si muove tutto allo stesso passo: schede, pagine, pulsanti e tendine ora hanno gli stessi tempi, nella grafica Lega come nello Stadio. Nei risultati del Tabellone tocchi una squadra e la trovi subito in «Le squadre». Nello Spogliatoio torna la Notte Tropicale tra le grafiche a scelta, e i video della giornata si preparano per le feste con la loro musica. Il tabellone della giornata e le copertine del Giornale si aprono prima sul telefono. Buona giornata a tutti! ⚽",
+      "novita": [
+        {
+          "area": "App",
+          "voci": [
+            "Schede, pagine, pulsanti e tendine si muovono con gli stessi tempi in tutte le pagine, nella grafica Lega e nella grafica Stadio."
+          ]
+        },
+        {
+          "area": "Tabellone",
+          "voci": [
+            "Nei Risultati il nome di una squadra apre «Le squadre» già su quella squadra."
+          ]
+        },
+        {
+          "area": "Spogliatoio",
+          "voci": [
+            "La Notte Tropicale resta tra le grafiche a scelta; le skin già usate restano qui."
+          ]
+        },
+        {
+          "area": "Girrr Sport",
+          "voci": [
+            "Il video della giornata ha grafica, musica e suoni delle feste: Winter Edition nella 10ª e 11ª giornata, Christmas Edition nella 12ª, New Year nella 13ª."
+          ]
+        },
+        {
+          "area": "Carriera",
+          "voci": [
+            "La bolla «Premio sponsor da riscuotere» compare solo per i premi degli sponsor con crediti da riscuotere."
+          ]
+        },
+        {
+          "area": "Ospite",
+          "voci": [
+            "Entrando nella Home compare per un attimo l'avviso «Guest Mode»; nelle altre pagine niente scritte."
+          ]
+        },
+        {
+          "area": "Curva",
+          "voci": [
+            "Il tabellone ufficiale della giornata si carica più in fretta, con lo stesso aspetto."
+          ]
+        },
+        {
+          "area": "Giornale",
+          "voci": [
+            "Le copertine dell'archivio si caricano più in fretta, con lo stesso aspetto."
+          ]
+        },
+        {
+          "area": "Versioni",
+          "voci": [
+            "Ogni versione ha anche la sua scheda su GitHub, con lo stesso testo di questa pagina."
+          ]
+        }
+      ]
+    },
+    {
       "v": "6.8.1",
       "data": "2026-11-30",
       "tipo": "minore",

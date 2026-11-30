@@ -30,12 +30,17 @@
      scorrono di lato (Campo, Tabellone, Totogirrr, Albo, Carriera…) scorrono SOLO a destra e a sinistra, mai in alto e in basso.
      overflow-y:clip toglie lo scorrimento verticale senza cambiare quello orizzontale; un tocco in verticale fa scorrere la pagina. */
   try {
-    var fila = document.createElement('style'); fila.setAttribute('data-evento-regola', 'schede-solo-in-orizzontale tendine-stessa-velocita');
+    var fila = document.createElement('style'); fila.setAttribute('data-evento-regola', 'schede-solo-in-orizzontale movimento-unico');
     fila.textContent = ':is(.chips,.seg,.v55-schede,.giornata-nav,[role=tablist],.nt-schede,.oro-scroll,.v53-pills,#tabs,.vv-seg,.fidg-tab,.frs,nav>.nvi,.matches,' +
       'body[data-v53=campo] nav,.v55-striscia,.lab62-bar){overflow-y:hidden!important;overflow-y:clip!important;overscroll-behavior-y:auto}' +
       /* Regola fissa di Gianluca (29 novembre 2026): una sola velocità per tutte le tendine del sito (riepilogo della Home, partite, Albo,
          Derby, Totogirrr, Versioni…). Si cambia QUI e vale ovunque: --girrr-tendina (durata) e --girrr-curva (andamento). */
-      ':root{--girrr-tendina:.48s;--girrr-tendina-ms:480;--girrr-curva:cubic-bezier(.22,.61,.36,1)}';
+      /* 6.9 (Gianluca, 30/11): tutti i valori del movimento di STANDARD.md § 1, gli stessi di assets/base.css */
+      ':root{--girrr-tendina:.48s;--girrr-tendina-ms:480;--girrr-cambio:.32s;--girrr-cambio-ms:320;--girrr-pagina:.32s;--girrr-pagina-ms:320;' +
+      '--girrr-tocco:.15s;--girrr-tocco-ms:150;--girrr-lento:.6s;--girrr-lento-ms:600;--girrr-curva:cubic-bezier(.22,.61,.36,1)}';
+    /* Le animazioni in JavaScript leggono la stessa durata: girrrMs('cambio') → 320 (o il valore cambiato in un posto solo) */
+    window.girrrMs = function (nome) { try { var v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--girrr-' + nome + '-ms')); if (v >= 0) return v; } catch (e) {}
+      return { tendina: 480, cambio: 320, pagina: 320, tocco: 150, lento: 600 }[nome] || 320; };
     (document.head || document.documentElement).appendChild(fila);
   } catch (e) {}
   try {

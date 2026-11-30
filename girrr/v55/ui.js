@@ -394,7 +394,7 @@ function schede(){var nav=document.querySelector('.giornata-nav'),panel=document
  riempi();var bd=el('board');if(bd&&window.MutationObserver)new MutationObserver(riempi).observe(bd,{childList:true});
  function mostra(s,ani){if(s==='numeri'&&!numeri)s='classifica';sez=s;nav.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-selected',String(b.dataset.sez===s))});panel.hidden=s!=='classifica';board.hidden=s!=='risultati';
   document.body.classList.toggle('v65-num-on',s==='numeri');try{document.dispatchEvent(new CustomEvent('girrr-sezione',{detail:s}))}catch(e){}
-  var v=s==='classifica'?panel:s==='numeri'?el('v65numeri'):board;if(ani&&!CALMO&&v&&v.animate)v.animate({opacity:[0,1],transform:['translateY(6px)','none']},{duration:320,easing:'cubic-bezier(.22,.61,.36,1)'});
+  var v=s==='classifica'?panel:s==='numeri'?el('v65numeri'):board;if(ani&&!CALMO&&v&&v.animate)v.animate({opacity:[0,1],transform:['translateY(6px)','none']},{duration:(window.girrrMs?girrrMs('cambio'):320),easing:'cubic-bezier(.22,.61,.36,1)'});
   try{var u=new URL(location.href);u.searchParams.set('sezione',s);history.replaceState(null,'',u)}catch(e){}}
  nav.addEventListener('click',function(e){var b=e.target.closest('button[data-sez]');if(b)mostra(b.dataset.sez,true)});
  striscia.addEventListener('click',function(){mostra('risultati',true);nav.scrollIntoView({behavior:CALMO?'auto':'smooth',block:'start'})});
