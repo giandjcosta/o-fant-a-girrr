@@ -123,9 +123,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Hainaut | Venezia | Titolare | Bologna (C) | 84 |
-| Veiga D. | Lecce | Titolare | Atalanta (C) | 73 |
 | Zè Pedro | Cagliari | Titolare | Milan (C) | 73 |
 | Abankwah | Udinese | Titolare | Fiorentina (C) | 72 |
+| Veiga D. | Lecce | Titolare | Atalanta (C) | 72 |
 | Troilo | Parma | Titolare | Frosinone (T) | 70 |
 
 ### Centrocampisti
@@ -145,8 +145,8 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Ghedjemis | Frosinone | Titolare | Parma (C) | 76 |
 | Robinson J. | Monza | Titolare | Roma (T) | 73 |
 | Lontani | Parma | Panchina | Frosinone (T) | 50 |
-| N'Dri | Lecce | Titolare | Atalanta (C) | 44 |
-| Bobcek | Frosinone | Titolare | Parma (C) | 37 |
+| N'Dri | Lecce | Panchina | Atalanta (C) | 44 |
+| Fatah | Lecce | Titolare | Atalanta (C) | 41 |
 
 ## Correzioni da controllare
 
