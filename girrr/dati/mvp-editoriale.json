@@ -114,117 +114,61 @@
     }
   ],
   "votazione": {
-    "chiude": "2026-11-26T10:24:32.319989+00:00",
-    "chiusa": "2026-11-26T10:56:14.297424+00:00",
+    "chiude": "2026-12-03T10:27:39.679012+00:00",
+    "chiusa": null,
     "classifica": [
       {
-        "away": true,
-        "gf": 7,
+        "away": false,
+        "gf": 3,
         "gs": 1,
-        "humanCount": 3,
-        "op": "stif dc",
-        "opPos": 2,
-        "personaggi": 5,
+        "humanCount": 0,
+        "op": "Apo team",
+        "opPos": 8,
+        "personaggi": 0,
         "red": 1,
-        "score": 69.8,
-        "team": "The Blue brothers",
-        "total": 64.84848484848484,
-        "umani": 1
-      },
-      {
-        "away": true,
-        "gf": 4,
-        "gs": 3,
-        "humanCount": 3,
-        "op": "Mariana Coneja",
-        "opPos": 1,
-        "personaggi": 2,
-        "red": 0,
-        "score": 16.9,
-        "team": "Oranje VC",
-        "total": 20.606060606060606,
-        "umani": 2
-      },
-      {
-        "away": true,
-        "gf": 7,
-        "gs": 2,
-        "humanCount": 3,
-        "op": "Real Madrink",
-        "opPos": 6,
-        "personaggi": 4,
-        "red": 0,
-        "score": 59.4,
+        "score": 23.2,
         "team": "Grodah",
-        "total": 14.545454545454545,
+        "total": 50.0,
+        "umani": 0
+      },
+      {
+        "away": true,
+        "gf": 2,
+        "gs": 0,
+        "humanCount": 0,
+        "op": "Atletico ma non troppo",
+        "opPos": 9,
+        "personaggi": 0,
+        "red": 0,
+        "score": 24.1,
+        "team": "Mariana Coneja",
+        "total": 0.0,
+        "umani": 0
+      },
+      {
+        "away": false,
+        "gf": 2,
+        "gs": 1,
+        "humanCount": 0,
+        "op": "Real Madrink",
+        "opPos": 7,
+        "personaggi": 0,
+        "red": 0,
+        "score": 12.3,
+        "team": "The Blue brothers",
+        "total": 0.0,
         "umani": 0
       }
     ],
-    "firma": "c3b25b66aef3590040062864dd8e84a5106c5c7da1c5dac5cd4c6b75734d2618",
-    "giornata": 8,
-    "personaggi": [
-      {
-        "autore": "Nonno Cesare",
-        "motivo": "Nonno Cesare premia la solidità del risultato: 7–1 contro stif dc.",
-        "scelta": "The Blue brothers"
-      },
-      {
-        "autore": "Statistico Folle",
-        "motivo": "Statistico Folle considera margine, trasferta e posizione dell’avversario: 7–1 contro stif dc.",
-        "scelta": "The Blue brothers"
-      },
-      {
-        "autore": "Il Romantico del Pallone",
-        "motivo": "Il Romantico del Pallone premia il ritorno alla vittoria: 7–2 contro Real Madrink.",
-        "scelta": "Grodah"
-      },
-      {
-        "autore": "Tifoso Arrabbiato",
-        "motivo": "Tifoso Arrabbiato premia una risposta dopo una sconfitta: 7–2 contro Real Madrink.",
-        "scelta": "Grodah"
-      },
-      {
-        "autore": "Telecronista Stanco",
-        "motivo": "Telecronista Stanco premia i gol della vincitrice, poi la trasferta: 7–2 contro Real Madrink.",
-        "scelta": "Grodah"
-      },
-      {
-        "autore": "Il Complottista",
-        "motivo": "Il Complottista sospetta delle vittorie di misura, più sono sofferte e più ci crede: 4–3 contro Mariana Coneja.",
-        "scelta": "Oranje VC"
-      },
-      {
-        "autore": "Gufo Professionista",
-        "motivo": "Gufo Professionista premia chi ha battuto l’avversaria più in alto in classifica: 4–3 contro Mariana Coneja.",
-        "scelta": "Oranje VC"
-      },
-      {
-        "autore": "Il Mago della Cabala",
-        "motivo": "Il Mago della Cabala segue i numeri: premia la partita con più gol: 7–2 contro Real Madrink.",
-        "scelta": "Grodah"
-      },
-      {
-        "autore": "Il Tassista",
-        "motivo": "Il Tassista premia la vittoria in trasferta, poi il margine: 7–1 contro stif dc.",
-        "scelta": "The Blue brothers"
-      },
-      {
-        "autore": "Arbitro in Pensione",
-        "motivo": "Arbitro in Pensione premia il risultato più netto, poi la porta più pulita: 7–1 contro stif dc.",
-        "scelta": "The Blue brothers"
-      },
-      {
-        "autore": "Klaus Pünktlich",
-        "motivo": "Klaus Pünktlich premia l’ordine: vittoria in casa con pochi gol subiti: 7–1 contro stif dc.",
-        "scelta": "The Blue brothers"
-      }
-    ],
+    "firma": "dda27e6b481e9ab0160324a3f82c940fd0fdcfb65b27514e81e60722f4626d0a",
+    "giornata": 9,
+    "personaggi": [],
     "personaggi_totali": 11,
     "redazione": [
       {
         "autore": "Redazione di Girrr Sport",
-        "motivo": "Vince 7–1 sul campo della stif dc, che era seconda: il successo più largo della giornata vale il sesto posto, il migliore della stagione.",
-        "scelta": "The Blue brothers"
+        "motivo": "Settimana senza sconfitte: 3-1 all'Apo team in campionato e 3-3 con l'Oranje VC in Champions Cup. La Grodah è seconda con 18 punti, a una lunghezza dalla vetta.",
+        "scelta": "Grodah"
       }
     ],
     "stagione": "2026/27"
