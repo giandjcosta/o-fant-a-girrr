@@ -40,6 +40,7 @@
  "moviola:G6:0",
  "moviola:G7:0",
  "moviola:G8:0",
+ "moviola:G9:0",
  "mvp:M2026/27-7:0",
  "mvp:M2026/27-8:0",
  "promessa:C4-Apo team:0",
@@ -56,5 +57,8 @@
  "zona_classifica:zona:2026/27:G7:uscita_podio:AFA SELECCION:2",
  "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:0",
  "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:1",
- "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:2"
+ "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:2",
+ "zona_classifica:zona:2026/27:G9:sorpresa:WOA:0",
+ "zona_classifica:zona:2026/27:G9:sorpresa:WOA:1",
+ "zona_classifica:zona:2026/27:G9:sorpresa:WOA:2"
 ]

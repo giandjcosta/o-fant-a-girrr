@@ -68,68 +68,155 @@
   "body": "DOPO LA PARTITA · Mariana Coneja - Oranje VC 3-4\nDJ Cst Brazil, allenatore di Oranje VC: «Tre punti importanti, ma resta tanto da lavorare.» @oranje_vc #ConferenzaStampa"
  },
  {
-  "chiave": "mvp:M2026/27-7:0",
+  "chiave": "mvp:M2026/27-8:0",
   "h": "girrr_sport",
-  "body": "🏆 MVP DEI TIFOSI · 7ª giornata\nStif dc @stif_dc è l'MVP dei tifosi della 7ª giornata. Vince 2–1 in trasferta sulla Grodah e sale al secondo posto: una risposta immediata alla sconfitta con l’Atletico. #GirrrSport #MVP"
+  "body": "🏆 MVP DEI TIFOSI · 8ª giornata\nThe Blues Brothers @the_blue_brothers è l'MVP dei tifosi della 8ª giornata. Vince 7–1 sul campo della stif dc, che era seconda: il successo più largo della giornata vale il sesto posto, il migliore della stagione. #GirrrSport #MVP"
  },
  {
-  "chiave": "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:0",
+  "chiave": "zona_classifica:zona:2026/27:G9:sorpresa:WOA:0",
   "h": "girrr_sport",
-  "body": "LA RIVELAZIONE\nGrodah è sul podio da 3 giornate consecutive. Partiva con una posizione attesa di 5ª: ora è 2ª.",
-  "cronaca": "zona:2026/27:G8:rivelazione:Grodah",
-  "giornata": 8,
+  "body": "CRISI IMPREVISTA\nWOA, attesa tra le prime 2, è ultima da 6 giornate consecutive. La favorita deve reagire.",
+  "cronaca": "zona:2026/27:G9:sorpresa:WOA",
+  "giornata": 9,
   "stagione": "2026/27",
-  "tema": "rivelazione",
+  "tema": "sorpresa",
   "prova": {
-   "giornata": 8,
-   "posizione_precedente": 3,
-   "posizione": 2,
-   "attesa": 5,
-   "serie": 3,
+   "giornata": 9,
+   "posizione_precedente": 10,
+   "posizione": 10,
+   "attesa": 2,
+   "serie": 6,
    "altre_squadre": []
   }
  },
  {
-  "chiave": "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:1",
+  "chiave": "zona_classifica:zona:2026/27:G9:sorpresa:WOA:1",
   "h": "giornale_girrr",
-  "body": "IL PUNTO DELLA CLASSIFICA\nGrodah è sul podio da 3 giornate consecutive. Partiva con una posizione attesa di 5ª: ora è 2ª.",
-  "cronaca": "zona:2026/27:G8:rivelazione:Grodah",
-  "giornata": 8,
+  "body": "IL PUNTO DELLA CLASSIFICA\nWOA, attesa tra le prime 2, è ultima da 6 giornate consecutive. La favorita deve reagire.",
+  "cronaca": "zona:2026/27:G9:sorpresa:WOA",
+  "giornata": 9,
   "stagione": "2026/27",
-  "tema": "rivelazione",
+  "tema": "sorpresa",
   "prova": {
-   "giornata": 8,
-   "posizione_precedente": 3,
-   "posizione": 2,
-   "attesa": 5,
-   "serie": 3,
+   "giornata": 9,
+   "posizione_precedente": 10,
+   "posizione": 10,
+   "attesa": 2,
+   "serie": 6,
    "altre_squadre": []
   }
  },
  {
-  "chiave": "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:2",
+  "chiave": "zona_classifica:zona:2026/27:G9:sorpresa:WOA:2",
   "h": "giornale_girrr",
-  "body": "Alla 8ª giornata: Grodah è 2ª. Il prossimo turno dirà se questa svolta avrà seguito.",
-  "cronaca": "zona:2026/27:G8:rivelazione:Grodah",
-  "giornata": 8,
+  "body": "Alla 9ª giornata: WOA è 10ª. Il prossimo turno dirà se questa svolta avrà seguito.",
+  "cronaca": "zona:2026/27:G9:sorpresa:WOA",
+  "giornata": 9,
   "stagione": "2026/27",
-  "tema": "rivelazione",
+  "tema": "sorpresa",
   "prova": {
-   "giornata": 8,
-   "posizione_precedente": 3,
-   "posizione": 2,
-   "attesa": 5,
-   "serie": 3,
+   "giornata": 9,
+   "posizione_precedente": 10,
+   "posizione": 10,
+   "attesa": 2,
+   "serie": 6,
    "altre_squadre": []
   },
-  "re": "zona_classifica:zona:2026/27:G8:rivelazione:Grodah:0",
+  "re": "zona_classifica:zona:2026/27:G9:sorpresa:WOA:0",
   "re_h": "girrr_sport",
-  "re_body": "LA RIVELAZIONE\nGrodah è sul podio da 3 giornate consecutive. Partiva con una posizione attesa di 5ª: ora è 2ª."
+  "re_body": "CRISI IMPREVISTA\nWOA, attesa tra le prime 2, è ultima da 6 giornate consecutive. La favorita deve reagire."
  },
  {
-  "chiave": "moviola:G8:0",
+  "chiave": "moviola:G9:0",
   "h": "girrr_sport",
-  "body": "MOVIOLA · Giornata 8\nGol decisivo. La moviola dice gol regolare, il tabellone dice AFA SELECCION–WOA 3‑2. La tripletta di Esposito F.P. vale il risultato: senza, AFA SELECCION avrebbe perso. Verdetto: Ha deciso la partita. #GirrrSport #Moviola",
-  "quando": "2026-11-24T13:40:00+00:00"
+  "body": "MOVIOLA · Giornata 9\nGol decisivo. Tutto gira intorno a Douvikas: la doppietta decide WOA–stif dc 3‑3. Nessun dubbio dalla moviola, e senza la doppietta stif dc avrebbe perso. Verdetto: Ha deciso la partita. #GirrrSport #Moviola",
+  "quando": "2026-12-01T13:40:00+00:00"
+ },
+ {
+  "chiave": "mercato:2026-11-24-blues-real:0",
+  "h": "lega_ofantagirrr",
+  "body": "MERCATO · Ufficiale\nThe Blues Brothers e Real Madrink chiudono uno scambio: Baldanzi e Kean vestono la maglia dei Blues Brothers, Colpani e Adams C. passano al Real Madrink. #Mercato",
+  "quando": "2026-11-24T15:01:27+00:00"
+ },
+ {
+  "chiave": "mercato:2026-11-24-blues-real:1",
+  "h": "ciro_trattativa",
+  "body": "L'avevo sussurrato io al bar, eh. Due per due, un centrocampista e un attaccante per parte: adesso tocca al campo dire chi ci ha guadagnato. #CiroTrattativa",
+  "quando": "2026-11-24T15:01:27+00:00",
+  "re": "mercato:2026-11-24-blues-real:0",
+  "re_h": "lega_ofantagirrr",
+  "re_body": "MERCATO · Ufficiale\nThe Blues Brothers e Real Madrink chiudono uno scambio: Baldanzi e Kean vestono la maglia dei Blues Brothers, Colpani e Adams C. passano al Real Madrink. #Mercato"
+ },
+ {
+  "chiave": "feste:2026-inverno:0",
+  "h": "nonno_cesare",
+  "body": "È arrivato l'inverno al Girrr. Io la sciarpa ce l'ho da quarant'anni; qualche squadra invece trema già, e non per il freddo. #WinterEdition",
+  "quando": "2026-12-01T08:30:00+00:00"
+ },
+ {
+  "chiave": "feste:2026-inverno:1",
+  "h": "gufo_professionista",
+  "body": "Freddo, neve, stadio bianco: il clima perfetto per le mie previsioni. Chi sta in alto si copra bene.",
+  "quando": "2026-12-01T08:30:00+00:00",
+  "re": "feste:2026-inverno:0",
+  "re_h": "nonno_cesare",
+  "re_body": "È arrivato l'inverno al Girrr. Io la sciarpa ce l'ho da quarant'anni; qualche squadra invece trema già, e non per il freddo. #WinterEdition"
+ },
+ {
+  "chiave": "feste:2026-inverno:2",
+  "h": "ing_stadi",
+  "body": "Campo innevato? Serve il terreno riscaldato. Lo dico da anni e nessuno mi ascolta.",
+  "quando": "2026-12-01T08:30:00+00:00",
+  "re": "feste:2026-inverno:0",
+  "re_h": "nonno_cesare",
+  "re_body": "È arrivato l'inverno al Girrr. Io la sciarpa ce l'ho da quarant'anni; qualche squadra invece trema già, e non per il freddo. #WinterEdition"
+ },
+ {
+  "chiave": "feste:2026-natale:0",
+  "h": "gufo_professionista",
+  "body": "Buon Natale a tutto il Girrr. A chi è primo auguro di passare le feste lassù: tanto a gennaio ci penso io. #ChristmasEdition",
+  "quando": "2026-12-25T09:00:00+00:00"
+ },
+ {
+  "chiave": "feste:2026-natale:1",
+  "h": "nonno_cesare",
+  "body": "Panettone, partita a carte e classifica sul tavolo. Buon Natale, ragazzi: il Girrr è una famiglia, anche quando si litiga.",
+  "quando": "2026-12-25T09:00:00+00:00",
+  "re": "feste:2026-natale:0",
+  "re_h": "gufo_professionista",
+  "re_body": "Buon Natale a tutto il Girrr. A chi è primo auguro di passare le feste lassù: tanto a gennaio ci penso io. #ChristmasEdition"
+ },
+ {
+  "chiave": "feste:2026-natale:2",
+  "h": "ciro_trattativa",
+  "body": "Sotto l'albero qualcuno troverà un attaccante nuovo? Qualche voce ce l'ho, ma a Natale non si parla di lavoro. Buone feste!",
+  "quando": "2026-12-25T09:00:00+00:00",
+  "re": "feste:2026-natale:0",
+  "re_h": "gufo_professionista",
+  "re_body": "Buon Natale a tutto il Girrr. A chi è primo auguro di passare le feste lassù: tanto a gennaio ci penso io. #ChristmasEdition"
+ },
+ {
+  "chiave": "feste:2026-capodanno:0",
+  "h": "ciro_trattativa",
+  "body": "Mezzanotte: ultima trattativa chiusa, brindisi firmato. Buon 2027 al Girrr! #NewYear2027",
+  "quando": "2026-12-31T23:05:00+00:00"
+ },
+ {
+  "chiave": "feste:2026-capodanno:1",
+  "h": "ing_stadi",
+  "body": "Fuochi sopra lo stadio, tutto a norma: ho controllato io. Buon anno a tutti.",
+  "quando": "2026-12-31T23:05:00+00:00",
+  "re": "feste:2026-capodanno:0",
+  "re_h": "ciro_trattativa",
+  "re_body": "Mezzanotte: ultima trattativa chiusa, brindisi firmato. Buon 2027 al Girrr! #NewYear2027"
+ },
+ {
+  "chiave": "feste:2026-capodanno:2",
+  "h": "nonno_cesare",
+  "body": "Ho visto tanti Capodanni, questo lo festeggio con voi. Buon anno, e il 2 gennaio si torna in campo.",
+  "quando": "2026-12-31T23:05:00+00:00",
+  "re": "feste:2026-capodanno:0",
+  "re_h": "ciro_trattativa",
+  "re_body": "Mezzanotte: ultima trattativa chiusa, brindisi firmato. Buon 2027 al Girrr! #NewYear2027"
  }
 ]

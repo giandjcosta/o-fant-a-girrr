@@ -7,7 +7,8 @@
   5,
   6,
   7,
-  8
+  8,
+  9
  ],
  "giornate": {
   "1": {
@@ -1261,6 +1262,225 @@
      "avversario_reale": "Milan",
      "in_casa": false,
      "data_partita": "dom 22/11 18:00"
+    }
+   ]
+  },
+  "9": {
+   "sa": 13,
+   "scritta": "2026-12-01",
+   "episodi": [
+    {
+     "tipo": "gol",
+     "titolo": "Gol decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Tutto gira intorno a Douvikas: la doppietta decide WOA–stif dc 3‑3. Nessun dubbio dalla moviola, e senza la doppietta stif dc avrebbe perso.",
+     "giocatore": "Douvikas",
+     "squadra": "stif dc",
+     "allenatori": [
+      "stifson"
+     ],
+     "id": "7017",
+     "squadra_reale": "Como",
+     "avversario_reale": "Juventus",
+     "in_casa": true,
+     "data_partita": "dom 29/11 20:45"
+    },
+    {
+     "tipo": "gol",
+     "titolo": "Gol decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Tutto gira intorno a Soulè: la doppietta decide WOA–stif dc 3‑3. Nessun dubbio dalla moviola, e senza la doppietta WOA avrebbe perso.",
+     "giocatore": "Soulè",
+     "squadra": "WOA",
+     "allenatori": [
+      "ser"
+     ],
+     "id": "5734",
+     "squadra_reale": "Roma",
+     "avversario_reale": "Monza",
+     "in_casa": true,
+     "data_partita": "dom 29/11 18:00"
+    },
+    {
+     "tipo": "sbagliato",
+     "titolo": "Rigore sbagliato",
+     "verdetto": "Regolare",
+     "testo": "Il dischetto tradisce Kessiè. Il fallo era evidente, il rigore anche, il gol no: dalle parti di AndrewTT si mastica amaro.",
+     "giocatore": "Kessiè",
+     "squadra": "Real Madrink",
+     "allenatori": [
+      "AndrewTT"
+     ],
+     "id": "1850",
+     "squadra_reale": "Atalanta",
+     "avversario_reale": "Lecce",
+     "in_casa": false,
+     "data_partita": "lun 30/11 18:30"
+    },
+    {
+     "tipo": "rosso",
+     "titolo": "Rosso diretto",
+     "verdetto": "Rosso confermato",
+     "testo": "Espulsione per Kolo Muani: la squadra di Riccardo finisce la partita con un uomo in meno. Il replay dà ragione al direttore di gara.",
+     "giocatore": "Kolo Muani",
+     "squadra": "Atletico ma non troppo",
+     "allenatori": [
+      "Riccardo"
+     ],
+     "id": "5951",
+     "squadra_reale": "Juventus",
+     "avversario_reale": "Como",
+     "in_casa": false,
+     "data_partita": "dom 29/11 20:45"
+    }
+   ],
+   "scartati": [],
+   "automatici": [
+    {
+     "tipo": "gol",
+     "titolo": "Gol decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Tutto gira intorno a Douvikas: la doppietta decide WOA–stif dc 3‑3. Nessun dubbio dalla moviola, e senza la doppietta stif dc avrebbe perso.",
+     "giocatore": "Douvikas",
+     "squadra": "stif dc",
+     "allenatori": [
+      "stifson"
+     ],
+     "id": "7017",
+     "squadra_reale": "Como",
+     "avversario_reale": "Juventus",
+     "in_casa": true,
+     "data_partita": "dom 29/11 20:45"
+    },
+    {
+     "tipo": "gol",
+     "titolo": "Gol decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Tutto gira intorno a Soulè: la doppietta decide WOA–stif dc 3‑3. Nessun dubbio dalla moviola, e senza la doppietta WOA avrebbe perso.",
+     "giocatore": "Soulè",
+     "squadra": "WOA",
+     "allenatori": [
+      "ser"
+     ],
+     "id": "5734",
+     "squadra_reale": "Roma",
+     "avversario_reale": "Monza",
+     "in_casa": true,
+     "data_partita": "dom 29/11 18:00"
+    },
+    {
+     "tipo": "gol",
+     "titolo": "Gol decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Il gol di Malen decide The Blue brothers–Real Madrink 2‑1. Rivista l'azione, nessun fallo e nessun fuorigioco: tutto regolare. Senza il gol The Blue brothers avrebbe pareggiato.",
+     "giocatore": "Malen",
+     "squadra": "The Blue brothers",
+     "allenatori": [
+      "Leanzino",
+      "Mario"
+     ],
+     "id": "5585",
+     "squadra_reale": "Roma",
+     "avversario_reale": "Monza",
+     "in_casa": true,
+     "data_partita": "dom 29/11 18:00"
+    },
+    {
+     "tipo": "gol",
+     "titolo": "Gol decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Tutto gira intorno a Martinez L.: il gol decide Oranje VC–AFA SELECCION 3‑3. Nessun dubbio dalla moviola, e senza il gol Oranje VC avrebbe perso.",
+     "giocatore": "Martinez L.",
+     "squadra": "Oranje VC",
+     "allenatori": [
+      "DJ Cst Brazil"
+     ],
+     "id": "2764",
+     "squadra_reale": "Inter",
+     "avversario_reale": "Genoa",
+     "in_casa": true,
+     "data_partita": "sab 28/11 20:45"
+    },
+    {
+     "tipo": "assist",
+     "titolo": "Assist decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Non segna, ma decide: il passaggio di Zalewski cambia Oranje VC–AFA SELECCION 3‑3. Senza quell'assist Oranje VC avrebbe perso.",
+     "giocatore": "Zalewski",
+     "squadra": "Oranje VC",
+     "allenatori": [
+      "DJ Cst Brazil"
+     ],
+     "id": "5422",
+     "squadra_reale": "Atalanta",
+     "avversario_reale": "Lecce",
+     "in_casa": false,
+     "data_partita": "lun 30/11 18:30"
+    },
+    {
+     "tipo": "assist",
+     "titolo": "Assist decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Rivista l'azione, l'assist di Konè M. è pulito ed è quello che decide Oranje VC–AFA SELECCION 3‑3. Per DJ Cst Brazil un passaggio che vale il risultato.",
+     "giocatore": "Konè M.",
+     "squadra": "Oranje VC",
+     "allenatori": [
+      "DJ Cst Brazil"
+     ],
+     "id": "5589",
+     "squadra_reale": "Roma",
+     "avversario_reale": "Monza",
+     "in_casa": true,
+     "data_partita": "dom 29/11 18:00"
+    },
+    {
+     "tipo": "assist",
+     "titolo": "Assist decisivo",
+     "verdetto": "Ha deciso la partita",
+     "testo": "Rivista l'azione, l'assist di Zaniolo è pulito ed è quello che decide The Blue brothers–Real Madrink 2‑1. Per Leanzino e Mario un passaggio che vale il risultato.",
+     "giocatore": "Zaniolo",
+     "squadra": "The Blue brothers",
+     "allenatori": [
+      "Leanzino",
+      "Mario"
+     ],
+     "id": "2766",
+     "squadra_reale": "Udinese",
+     "avversario_reale": "Fiorentina",
+     "in_casa": true,
+     "data_partita": "dom 29/11 12:30"
+    },
+    {
+     "tipo": "sbagliato",
+     "titolo": "Rigore sbagliato",
+     "verdetto": "Regolare",
+     "testo": "Il dischetto tradisce Kessiè. Il fallo era evidente, il rigore anche, il gol no: dalle parti di AndrewTT si mastica amaro.",
+     "giocatore": "Kessiè",
+     "squadra": "Real Madrink",
+     "allenatori": [
+      "AndrewTT"
+     ],
+     "id": "1850",
+     "squadra_reale": "Atalanta",
+     "avversario_reale": "Lecce",
+     "in_casa": false,
+     "data_partita": "lun 30/11 18:30"
+    },
+    {
+     "tipo": "rosso",
+     "titolo": "Rosso diretto",
+     "verdetto": "Rosso confermato",
+     "testo": "Espulsione per Kolo Muani: la squadra di Riccardo finisce la partita con un uomo in meno. Il replay dà ragione al direttore di gara.",
+     "giocatore": "Kolo Muani",
+     "squadra": "Atletico ma non troppo",
+     "allenatori": [
+      "Riccardo"
+     ],
+     "id": "5951",
+     "squadra_reale": "Juventus",
+     "avversario_reale": "Como",
+     "in_casa": false,
+     "data_partita": "dom 29/11 20:45"
     }
    ]
   }
