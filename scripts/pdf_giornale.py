@@ -271,10 +271,41 @@ def maiuscole(x):
     return x
 
 
-def voto_pagella(fp, atteso):
-    """6 = in linea con la rosa; ogni 5 fantapunti sopra/sotto l'atteso vale un voto. Passi da mezzo punto."""
+def voto_pagella(fp, atteso, esito=None, avversario=0.0, gol_vinti=None, gol_subiti=None):
+    """Voto della settimana (regola di Gianluca, 1° dicembre 2026, dal Giornale n. 10; i numeri già usciti non cambiano).
+    Base: 6 + (punti - attesi) / 5, un voto ogni 5 punti. Poi:
+    - risultato: vittoria +1, pareggio 0, sconfitta -1;
+    - avversario (da -1 a +1, vedi forza_avversario): conta fino a ±0,5 secondo la distanza in classifica prima della giornata;
+      casi speciali ±1: l'ultima che batte la prima, la prima che perde con l'ultima;
+    - chi vince ha almeno 6, tranne la vittoria «brutta» 1-0 (il minimo per segnare il primo gol), che resta al voto della base.
+    Passi da mezzo punto, tra 3 e 10. Senza esito (giornate senza partita) vale solo la base."""
     v = 6 + (fp - atteso) / 5
+    if esito is not None:
+        v += {"V": 1.0, "P": 0.0, "S": -1.0}[esito]
+        if abs(avversario) >= 1:
+            v += avversario
+        else:
+            v += 0.5 * avversario
+        if esito == "V" and not (gol_vinti == 1 and gol_subiti == 0):
+            v = max(v, 6.0)
     return max(3, min(10, round(v * 2) / 2))
+
+
+def forza_avversario(esito, mia_pos, sua_pos, n):
+    """-1..+1. Vittoria contro una squadra più in alto in classifica = positivo; sconfitta contro una più in basso = negativo.
+    ±1 solo per i casi speciali (ultima che batte la prima, prima che perde con l'ultima); altrimenti sotto 1 (poi vale la metà)."""
+    if n < 3 or mia_pos is None or sua_pos is None:
+        return 0.0
+    if esito == "V" and mia_pos == n and sua_pos == 1:
+        return 1.0
+    if esito == "S" and mia_pos == 1 and sua_pos == n:
+        return -1.0
+    gap = (mia_pos - sua_pos) / (n - 1)   # >0: l'avversario era più in alto
+    if esito == "V":
+        return max(0.0, gap)
+    if esito == "S":
+        return min(0.0, gap)
+    return 0.0
 
 
 def commento_pagella(delta):
@@ -292,21 +323,43 @@ def commento_pagella(delta):
 def pagelle(ult, gioc):
     """[(squadra, fantapunti, atteso, voto, freccia)] ordinate per voto. La freccia confronta con la giornata prima."""
     pri = _tq.prior_squadre(D)
-    def per_giornata(g):
+
+    def classifica_prima(k):
+        """Posizione di ogni squadra in classifica prima della giornata gioc[k] (punti, differenza gol, punteggio totale)."""
+        t = {}
+        for g in gioc[:k]:
+            for casa, pc, pf, fuori, ris in g["m"]:
+                gc, gf = (int(x) for x in ris.split("-"))
+                for sq, mio, suo, fp in ((casa, gc, gf, pc), (fuori, gf, gc, pf)):
+                    r = t.setdefault(sq, [0, 0, 0.0])
+                    r[0] += 3 if mio > suo else 1 if mio == suo else 0
+                    r[1] += mio - suo
+                    r[2] += fp
+        ordine = sorted(t, key=lambda q: (-t[q][0], -t[q][1], -t[q][2]))
+        return {q: i + 1 for i, q in enumerate(ordine)}
+
+    def voti_di(k):
+        """{squadra: (fantapunti, voto)} della giornata gioc[k], con risultato e avversario."""
+        pos = classifica_prima(k)
+        n = len(pos)
         out = {}
-        for casa, pc, pf, fuori, _ in g["m"]:
-            out[casa] = pc
-            out[fuori] = pf
+        for casa, pc, pf, fuori, ris in gioc[k]["m"]:
+            gc, gf = (int(x) for x in ris.split("-"))
+            for sq, avv, mio, suo, fp in ((casa, fuori, gc, gf, pc), (fuori, casa, gf, gc, pf)):
+                esito = "V" if mio > suo else "P" if mio == suo else "S"
+                forza = forza_avversario(esito, pos.get(sq), pos.get(avv), n)
+                out[sq] = (fp, voto_pagella(fp, pri.get(sq, 72.0), esito, forza, mio, suo))
         return out
-    ora = per_giornata(ult)
-    prec = per_giornata(gioc[-2]) if len(gioc) > 1 else {}
+
+    k_ora = len(gioc) - 1
+    ora = voti_di(k_ora)
+    prec = voti_di(k_ora - 1) if k_ora > 0 else {}
     righe = []
-    for sq, fp in ora.items():
+    for sq, (fp, v) in ora.items():
         att = pri.get(sq, 72.0)
-        v = voto_pagella(fp, att)
         fr = ""
         if sq in prec:
-            vp = voto_pagella(prec[sq], att)
+            vp = prec[sq][1]
             fr = "su" if v > vp else "giu" if v < vp else "uguale"
         righe.append((sq, fp, att, v, fr))
     righe.sort(key=lambda r: (-r[3], -(r[1] - r[2])))
