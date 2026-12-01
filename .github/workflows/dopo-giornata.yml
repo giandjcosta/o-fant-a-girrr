@@ -128,3 +128,47 @@ jobs:
           git diff --cached --quiet || git commit -m "Curva e Moviola: coda, post ed episodi aggiornati"
           git pull --rebase origin main
           git push origin main
+  giro-dopo-uscita:
+    # 6.9.3 (Gianluca, 1° dicembre 2026: «perché non è tutto aggiornato assieme quando escono i risultati?»): Giro di boa e
+    # bilanci contano solo le giornate già uscite (20 minuti dopo il calcolo), ma i calcoli partono prima dell'uscita e gli avvii
+    # a orario di GitHub saltano spesso. Qui si aspetta l'uscita dell'ultima giornata (al massimo 40 minuti) e si rifanno subito.
+    needs: calcola
+    if: always() && github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, path: code }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Aspetto l'uscita dell'ultima giornata
+        run: |
+          python3 - <<'PY'
+          import json, time, urllib.request, datetime
+          d = json.load(urllib.request.urlopen('https://raw.githubusercontent.com/giandjcosta/o-fant-a-girrr/gh-pages/data.json'))
+          ch = [r for r in d['cal']['lega'] if r['m'] and all(m[4] and m[4] != '-' for m in r['m'])]
+          if not ch:
+              print('Nessuna giornata giocata'); raise SystemExit
+          sa = str(ch[-1]['sa'])
+          ts = [v for v in (d.get('votiTs', {}).get(sa), d.get('calcTs', {}).get(sa)) if v]
+          if not ts:
+              print('Giornata senza orari: già uscita'); raise SystemExit
+          uscita = max(datetime.datetime.fromisoformat(v.replace('Z', '+00:00')).timestamp() for v in ts) + 1200 + 60
+          attesa = uscita - time.time()
+          print('Giornata %s · uscita tra %.0f secondi' % (ch[-1]['n'], max(0, attesa)))
+          if 0 < attesa <= 2400:
+              time.sleep(attesa)
+          PY
+      - uses: actions/checkout@v4
+        with: { ref: gh-pages, path: site }
+      - name: Giro di boa e bilanci con la giornata uscita
+        run: python3 code/calcoli/giro_di_boa.py site --leggi-pubblico
+      - name: Salvo
+        run: |
+          cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add girrr/dati/giro-di-boa.json
+          git diff --cached --quiet || git commit -m "Giro di boa e bilanci dopo l'uscita della giornata"
+          git pull --rebase origin gh-pages
+          git push origin gh-pages
