@@ -1,133 +1,133 @@
 {
- "aggiornato": "2026-11-24",
- "giornata": 8,
+ "aggiornato": "2026-12-01",
+ "giornata": 9,
  "simulazioni": 8000,
  "nota": "Percentuali dopo la giornata 1 e adesso. Le forze delle squadre sono quelle di oggi anche per le giornate passate.",
  "squadre": {
   "The Blue brothers": {
    "s": [
-    3.6,
-    2.6
+    2.7,
+    2.8
    ],
    "p": [
-    18.0,
-    17.6
+    14.8,
+    20.2
    ],
    "u": [
-    5.4,
-    2.4
+    5.9,
+    1.2
    ]
   },
   "Apo team": {
    "s": [
-    3.7,
-    0.4
+    3.0,
+    0.1
    ],
    "p": [
-    18.2,
-    4.3
+    15.9,
+    2.3
    ],
    "u": [
-    6.0,
-    12.7
+    5.5,
+    13.7
    ]
   },
   "Grodah": {
    "s": [
-    24.3,
-    36.2
+    24.4,
+    41.4
    ],
    "p": [
-    60.7,
-    77.8
+    63.1,
+    83.3
    ],
    "u": [
-    0.6,
-    0.1
+    0.4,
+    0.0
    ]
   },
   "WOA": {
    "s": [
-    5.0,
-    0.6
+    6.7,
+    0.5
    ],
    "p": [
-    23.5,
-    5.8
+    28.8,
+    5.1
    ],
    "u": [
-    4.1,
-    11.0
+    2.7,
+    7.3
    ]
   },
   "Real Madrink": {
    "s": [
-    2.9,
-    0.9
+    2.0,
+    0.3
    ],
    "p": [
-    16.0,
-    8.3
+    12.3,
+    3.8
    ],
    "u": [
-    6.4,
-    6.8
+    8.0,
+    8.4
    ]
   },
   "stif dc": {
    "s": [
-    2.9,
-    3.7
+    3.3,
+    3.4
    ],
    "p": [
-    15.6,
-    22.4
+    18.5,
+    22.8
    ],
    "u": [
-    6.8,
-    1.8
+    4.8,
+    1.0
    ]
   },
   "Mariana Coneja": {
    "s": [
-    19.5,
-    23.9
+    15.6,
+    23.2
    ],
    "p": [
-    56.5,
-    68.6
+    50.0,
+    69.3
    ],
    "u": [
-    0.7,
-    0.1
+    0.8,
+    0.0
    ]
   },
   "AFA SELECCION": {
    "s": [
-    34.9,
-    28.2
+    38.3,
+    25.1
    ],
    "p": [
-    72.7,
-    73.3
+    75.8,
+    72.0
    ],
    "u": [
     0.2,
-    0.1
+    0.0
    ]
   },
   "Oranje VC": {
    "s": [
-    3.1,
-    3.5
+    3.9,
+    3.1
    ],
    "p": [
-    18.3,
-    21.7
+    20.4,
+    21.2
    ],
    "u": [
-    5.3,
-    1.9
+    4.1,
+    1.1
    ]
   },
   "Atletico ma non troppo": {
@@ -136,12 +136,12 @@
     0.0
    ],
    "p": [
-    0.5,
-    0.2
+    0.4,
+    0.1
    ],
    "u": [
-    64.6,
-    63.2
+    67.7,
+    67.1
    ]
   }
  },
@@ -149,313 +149,352 @@
   {
    "giornata": 1,
    "s": {
-    "The Blue brothers": 3.6,
-    "Apo team": 3.7,
-    "Grodah": 24.3,
-    "WOA": 5.0,
-    "Real Madrink": 2.9,
-    "stif dc": 2.9,
-    "Mariana Coneja": 19.5,
-    "AFA SELECCION": 34.9,
-    "Oranje VC": 3.1,
+    "The Blue brothers": 2.7,
+    "Apo team": 3.0,
+    "Grodah": 24.4,
+    "WOA": 6.7,
+    "Real Madrink": 2.0,
+    "stif dc": 3.3,
+    "Mariana Coneja": 15.6,
+    "AFA SELECCION": 38.3,
+    "Oranje VC": 3.9,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 18.0,
-    "Apo team": 18.2,
-    "Grodah": 60.7,
-    "WOA": 23.5,
-    "Real Madrink": 16.0,
-    "stif dc": 15.6,
-    "Mariana Coneja": 56.5,
-    "AFA SELECCION": 72.7,
-    "Oranje VC": 18.3,
-    "Atletico ma non troppo": 0.5
+    "The Blue brothers": 14.8,
+    "Apo team": 15.9,
+    "Grodah": 63.1,
+    "WOA": 28.8,
+    "Real Madrink": 12.3,
+    "stif dc": 18.5,
+    "Mariana Coneja": 50.0,
+    "AFA SELECCION": 75.8,
+    "Oranje VC": 20.4,
+    "Atletico ma non troppo": 0.4
    },
    "u": {
-    "The Blue brothers": 5.4,
-    "Apo team": 6.0,
-    "Grodah": 0.6,
-    "WOA": 4.1,
-    "Real Madrink": 6.4,
-    "stif dc": 6.8,
-    "Mariana Coneja": 0.7,
+    "The Blue brothers": 5.9,
+    "Apo team": 5.5,
+    "Grodah": 0.4,
+    "WOA": 2.7,
+    "Real Madrink": 8.0,
+    "stif dc": 4.8,
+    "Mariana Coneja": 0.8,
     "AFA SELECCION": 0.2,
-    "Oranje VC": 5.3,
-    "Atletico ma non troppo": 64.6
+    "Oranje VC": 4.1,
+    "Atletico ma non troppo": 67.7
    }
   },
   {
    "giornata": 2,
    "s": {
-    "The Blue brothers": 3.3,
-    "Apo team": 3.1,
-    "Grodah": 28.9,
-    "WOA": 4.9,
-    "Real Madrink": 2.9,
-    "stif dc": 3.9,
-    "Mariana Coneja": 17.6,
-    "AFA SELECCION": 32.5,
-    "Oranje VC": 3.0,
+    "The Blue brothers": 2.2,
+    "Apo team": 2.9,
+    "Grodah": 28.0,
+    "WOA": 6.3,
+    "Real Madrink": 1.8,
+    "stif dc": 4.9,
+    "Mariana Coneja": 14.2,
+    "AFA SELECCION": 35.9,
+    "Oranje VC": 3.8,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 18.0,
-    "Apo team": 17.0,
-    "Grodah": 66.4,
-    "WOA": 23.0,
-    "Real Madrink": 16.1,
-    "stif dc": 20.0,
-    "Mariana Coneja": 53.6,
-    "AFA SELECCION": 70.5,
-    "Oranje VC": 15.0,
-    "Atletico ma non troppo": 0.4
+    "The Blue brothers": 14.2,
+    "Apo team": 16.1,
+    "Grodah": 67.9,
+    "WOA": 26.7,
+    "Real Madrink": 12.4,
+    "stif dc": 23.5,
+    "Mariana Coneja": 47.4,
+    "AFA SELECCION": 74.1,
+    "Oranje VC": 17.4,
+    "Atletico ma non troppo": 0.3
    },
    "u": {
-    "The Blue brothers": 5.7,
-    "Apo team": 4.8,
-    "Grodah": 0.3,
-    "WOA": 3.6,
-    "Real Madrink": 5.9,
-    "stif dc": 4.5,
+    "The Blue brothers": 5.9,
+    "Apo team": 4.9,
+    "Grodah": 0.2,
+    "WOA": 2.8,
+    "Real Madrink": 7.1,
+    "stif dc": 2.6,
     "Mariana Coneja": 0.8,
-    "AFA SELECCION": 0.3,
-    "Oranje VC": 5.9,
-    "Atletico ma non troppo": 68.2
+    "AFA SELECCION": 0.2,
+    "Oranje VC": 4.3,
+    "Atletico ma non troppo": 71.1
    }
   },
   {
    "giornata": 3,
    "s": {
-    "The Blue brothers": 3.9,
-    "Apo team": 2.2,
-    "Grodah": 20.8,
-    "WOA": 3.1,
-    "Real Madrink": 2.6,
-    "stif dc": 3.2,
-    "Mariana Coneja": 22.3,
-    "AFA SELECCION": 38.3,
-    "Oranje VC": 3.6,
+    "The Blue brothers": 3.1,
+    "Apo team": 1.9,
+    "Grodah": 21.1,
+    "WOA": 4.2,
+    "Real Madrink": 1.5,
+    "stif dc": 4.3,
+    "Mariana Coneja": 18.7,
+    "AFA SELECCION": 40.9,
+    "Oranje VC": 4.5,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 20.0,
-    "Apo team": 13.5,
-    "Grodah": 58.4,
-    "WOA": 17.6,
-    "Real Madrink": 14.9,
-    "stif dc": 18.3,
-    "Mariana Coneja": 61.6,
-    "AFA SELECCION": 76.1,
-    "Oranje VC": 19.3,
-    "Atletico ma non troppo": 0.3
+    "The Blue brothers": 16.7,
+    "Apo team": 12.6,
+    "Grodah": 59.3,
+    "WOA": 21.4,
+    "Real Madrink": 11.1,
+    "stif dc": 22.2,
+    "Mariana Coneja": 56.1,
+    "AFA SELECCION": 77.7,
+    "Oranje VC": 22.7,
+    "Atletico ma non troppo": 0.1
    },
    "u": {
-    "The Blue brothers": 3.4,
-    "Apo team": 5.7,
-    "Grodah": 0.4,
-    "WOA": 4.1,
-    "Real Madrink": 5.6,
-    "stif dc": 4.4,
-    "Mariana Coneja": 0.4,
+    "The Blue brothers": 3.5,
+    "Apo team": 5.3,
+    "Grodah": 0.3,
+    "WOA": 3.0,
+    "Real Madrink": 6.0,
+    "stif dc": 3.0,
+    "Mariana Coneja": 0.5,
     "AFA SELECCION": 0.1,
-    "Oranje VC": 3.5,
-    "Atletico ma non troppo": 72.5
+    "Oranje VC": 2.7,
+    "Atletico ma non troppo": 75.6
    }
   },
   {
    "giornata": 4,
    "s": {
-    "The Blue brothers": 2.8,
-    "Apo team": 1.5,
-    "Grodah": 24.6,
-    "WOA": 2.0,
-    "Real Madrink": 2.0,
-    "stif dc": 4.3,
-    "Mariana Coneja": 28.8,
-    "AFA SELECCION": 30.3,
-    "Oranje VC": 3.6,
-    "Atletico ma non troppo": 0.1
+    "The Blue brothers": 1.9,
+    "Apo team": 1.1,
+    "Grodah": 26.5,
+    "WOA": 2.2,
+    "Real Madrink": 1.2,
+    "stif dc": 5.6,
+    "Mariana Coneja": 24.7,
+    "AFA SELECCION": 32.8,
+    "Oranje VC": 3.8,
+    "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 16.1,
-    "Apo team": 9.9,
-    "Grodah": 64.6,
-    "WOA": 12.8,
-    "Real Madrink": 13.6,
-    "stif dc": 23.1,
-    "Mariana Coneja": 70.4,
-    "AFA SELECCION": 70.5,
-    "Oranje VC": 18.5,
-    "Atletico ma non troppo": 0.5
+    "The Blue brothers": 13.3,
+    "Apo team": 9.3,
+    "Grodah": 66.1,
+    "WOA": 15.3,
+    "Real Madrink": 10.4,
+    "stif dc": 27.2,
+    "Mariana Coneja": 65.2,
+    "AFA SELECCION": 72.8,
+    "Oranje VC": 20.2,
+    "Atletico ma non troppo": 0.3
    },
    "u": {
-    "The Blue brothers": 5.2,
-    "Apo team": 8.5,
-    "Grodah": 0.5,
-    "WOA": 7.2,
-    "Real Madrink": 6.2,
-    "stif dc": 3.2,
-    "Mariana Coneja": 0.2,
-    "AFA SELECCION": 0.2,
-    "Oranje VC": 4.7,
-    "Atletico ma non troppo": 64.2
+    "The Blue brothers": 5.5,
+    "Apo team": 8.4,
+    "Grodah": 0.3,
+    "WOA": 5.5,
+    "Real Madrink": 7.1,
+    "stif dc": 2.3,
+    "Mariana Coneja": 0.3,
+    "AFA SELECCION": 0.1,
+    "Oranje VC": 3.1,
+    "Atletico ma non troppo": 67.2
    }
   },
   {
    "giornata": 5,
    "s": {
-    "The Blue brothers": 3.3,
-    "Apo team": 1.4,
-    "Grodah": 31.2,
-    "WOA": 1.1,
-    "Real Madrink": 1.8,
-    "stif dc": 5.8,
-    "Mariana Coneja": 19.4,
-    "AFA SELECCION": 33.8,
-    "Oranje VC": 2.1,
+    "The Blue brothers": 2.8,
+    "Apo team": 0.9,
+    "Grodah": 32.3,
+    "WOA": 1.3,
+    "Real Madrink": 1.0,
+    "stif dc": 7.2,
+    "Mariana Coneja": 16.7,
+    "AFA SELECCION": 35.4,
+    "Oranje VC": 2.4,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 19.6,
-    "Apo team": 8.6,
+    "The Blue brothers": 17.6,
+    "Apo team": 7.4,
     "Grodah": 72.2,
-    "WOA": 8.2,
-    "Real Madrink": 11.6,
-    "stif dc": 30.3,
-    "Mariana Coneja": 61.5,
-    "AFA SELECCION": 74.8,
-    "Oranje VC": 13.1,
+    "WOA": 11.5,
+    "Real Madrink": 8.3,
+    "stif dc": 34.2,
+    "Mariana Coneja": 57.6,
+    "AFA SELECCION": 75.7,
+    "Oranje VC": 15.3,
     "Atletico ma non troppo": 0.2
    },
    "u": {
-    "The Blue brothers": 3.4,
+    "The Blue brothers": 3.0,
     "Apo team": 8.2,
-    "Grodah": 0.2,
-    "WOA": 8.1,
-    "Real Madrink": 6.0,
-    "stif dc": 1.4,
-    "Mariana Coneja": 0.3,
+    "Grodah": 0.1,
+    "WOA": 5.7,
+    "Real Madrink": 6.8,
+    "stif dc": 1.0,
+    "Mariana Coneja": 0.4,
     "AFA SELECCION": 0.1,
-    "Oranje VC": 5.1,
-    "Atletico ma non troppo": 67.2
+    "Oranje VC": 3.9,
+    "Atletico ma non troppo": 70.9
    }
   },
   {
    "giornata": 6,
    "s": {
-    "The Blue brothers": 2.2,
+    "The Blue brothers": 1.7,
     "Apo team": 0.8,
-    "Grodah": 38.7,
-    "WOA": 1.4,
-    "Real Madrink": 0.9,
-    "stif dc": 3.6,
-    "Mariana Coneja": 25.4,
-    "AFA SELECCION": 25.2,
-    "Oranje VC": 1.7,
+    "Grodah": 39.5,
+    "WOA": 1.9,
+    "Real Madrink": 0.7,
+    "stif dc": 4.5,
+    "Mariana Coneja": 20.9,
+    "AFA SELECCION": 27.7,
+    "Oranje VC": 2.3,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 15.1,
-    "Apo team": 7.7,
-    "Grodah": 80.6,
-    "WOA": 12.2,
-    "Real Madrink": 8.8,
-    "stif dc": 22.2,
-    "Mariana Coneja": 70.7,
-    "AFA SELECCION": 69.9,
-    "Oranje VC": 12.3,
-    "Atletico ma non troppo": 0.5
+    "The Blue brothers": 13.7,
+    "Apo team": 7.4,
+    "Grodah": 80.2,
+    "WOA": 14.9,
+    "Real Madrink": 6.7,
+    "stif dc": 25.7,
+    "Mariana Coneja": 64.9,
+    "AFA SELECCION": 72.1,
+    "Oranje VC": 14.2,
+    "Atletico ma non troppo": 0.3
    },
    "u": {
-    "The Blue brothers": 4.9,
+    "The Blue brothers": 5.2,
     "Apo team": 10.6,
     "Grodah": 0.1,
-    "WOA": 6.9,
-    "Real Madrink": 9.1,
-    "stif dc": 2.7,
-    "Mariana Coneja": 0.2,
+    "WOA": 4.4,
+    "Real Madrink": 11.1,
+    "stif dc": 1.9,
+    "Mariana Coneja": 0.1,
     "AFA SELECCION": 0.2,
-    "Oranje VC": 6.2,
-    "Atletico ma non troppo": 59.2
+    "Oranje VC": 5.2,
+    "Atletico ma non troppo": 61.2
    }
   },
   {
    "giornata": 7,
    "s": {
-    "The Blue brothers": 2.0,
+    "The Blue brothers": 1.8,
     "Apo team": 0.5,
-    "Grodah": 29.7,
-    "WOA": 0.8,
-    "Real Madrink": 1.3,
-    "stif dc": 5.7,
-    "Mariana Coneja": 34.2,
-    "AFA SELECCION": 23.1,
-    "Oranje VC": 2.6,
+    "Grodah": 31.4,
+    "WOA": 1.1,
+    "Real Madrink": 1.1,
+    "stif dc": 6.6,
+    "Mariana Coneja": 29.0,
+    "AFA SELECCION": 25.7,
+    "Oranje VC": 2.8,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 13.7,
-    "Apo team": 5.4,
-    "Grodah": 71.8,
-    "WOA": 7.8,
-    "Real Madrink": 11.2,
-    "stif dc": 30.1,
-    "Mariana Coneja": 76.2,
-    "AFA SELECCION": 66.9,
-    "Oranje VC": 16.5,
-    "Atletico ma non troppo": 0.4
+    "The Blue brothers": 12.8,
+    "Apo team": 4.6,
+    "Grodah": 73.5,
+    "WOA": 9.8,
+    "Real Madrink": 8.6,
+    "stif dc": 33.5,
+    "Mariana Coneja": 71.2,
+    "AFA SELECCION": 68.2,
+    "Oranje VC": 17.6,
+    "Atletico ma non troppo": 0.2
    },
    "u": {
     "The Blue brothers": 4.6,
     "Apo team": 12.2,
-    "Grodah": 0.2,
-    "WOA": 8.7,
-    "Real Madrink": 5.7,
-    "stif dc": 1.4,
+    "Grodah": 0.1,
+    "WOA": 6.2,
+    "Real Madrink": 6.5,
+    "stif dc": 0.9,
     "Mariana Coneja": 0.1,
-    "AFA SELECCION": 0.2,
-    "Oranje VC": 3.4,
-    "Atletico ma non troppo": 63.6
+    "AFA SELECCION": 0.1,
+    "Oranje VC": 2.8,
+    "Atletico ma non troppo": 66.4
    }
   },
   {
    "giornata": 8,
    "s": {
-    "The Blue brothers": 2.6,
+    "The Blue brothers": 2.3,
     "Apo team": 0.4,
-    "Grodah": 36.2,
-    "WOA": 0.6,
-    "Real Madrink": 0.9,
-    "stif dc": 3.7,
-    "Mariana Coneja": 23.9,
-    "AFA SELECCION": 28.2,
-    "Oranje VC": 3.5,
+    "Grodah": 37.7,
+    "WOA": 0.7,
+    "Real Madrink": 0.6,
+    "stif dc": 4.4,
+    "Mariana Coneja": 20.0,
+    "AFA SELECCION": 29.9,
+    "Oranje VC": 4.0,
     "Atletico ma non troppo": 0.0
    },
    "p": {
-    "The Blue brothers": 17.6,
-    "Apo team": 4.3,
-    "Grodah": 77.8,
-    "WOA": 5.8,
-    "Real Madrink": 8.3,
-    "stif dc": 22.4,
-    "Mariana Coneja": 68.6,
-    "AFA SELECCION": 73.3,
-    "Oranje VC": 21.7,
-    "Atletico ma non troppo": 0.2
+    "The Blue brothers": 16.2,
+    "Apo team": 3.9,
+    "Grodah": 78.5,
+    "WOA": 6.8,
+    "Real Madrink": 5.7,
+    "stif dc": 25.2,
+    "Mariana Coneja": 64.8,
+    "AFA SELECCION": 75.4,
+    "Oranje VC": 23.4,
+    "Atletico ma non troppo": 0.1
    },
    "u": {
-    "The Blue brothers": 2.4,
-    "Apo team": 12.7,
-    "Grodah": 0.1,
-    "WOA": 11.0,
-    "Real Madrink": 6.8,
-    "stif dc": 1.8,
-    "Mariana Coneja": 0.1,
-    "AFA SELECCION": 0.1,
-    "Oranje VC": 1.9,
-    "Atletico ma non troppo": 63.2
+    "The Blue brothers": 3.0,
+    "Apo team": 12.8,
+    "Grodah": 0.0,
+    "WOA": 7.4,
+    "Real Madrink": 8.6,
+    "stif dc": 1.0,
+    "Mariana Coneja": 0.2,
+    "AFA SELECCION": 0.2,
+    "Oranje VC": 1.3,
+    "Atletico ma non troppo": 65.5
+   }
+  },
+  {
+   "giornata": 9,
+   "s": {
+    "The Blue brothers": 2.8,
+    "Apo team": 0.1,
+    "Grodah": 41.4,
+    "WOA": 0.5,
+    "Real Madrink": 0.3,
+    "stif dc": 3.4,
+    "Mariana Coneja": 23.2,
+    "AFA SELECCION": 25.1,
+    "Oranje VC": 3.1,
+    "Atletico ma non troppo": 0.0
+   },
+   "p": {
+    "The Blue brothers": 20.2,
+    "Apo team": 2.3,
+    "Grodah": 83.3,
+    "WOA": 5.1,
+    "Real Madrink": 3.8,
+    "stif dc": 22.8,
+    "Mariana Coneja": 69.3,
+    "AFA SELECCION": 72.0,
+    "Oranje VC": 21.2,
+    "Atletico ma non troppo": 0.1
+   },
+   "u": {
+    "The Blue brothers": 1.2,
+    "Apo team": 13.7,
+    "Grodah": 0.0,
+    "WOA": 7.3,
+    "Real Madrink": 8.4,
+    "stif dc": 1.0,
+    "Mariana Coneja": 0.0,
+    "AFA SELECCION": 0.0,
+    "Oranje VC": 1.1,
+    "Atletico ma non troppo": 67.1
    }
   }
  ]

@@ -1,12 +1,12 @@
 {
- "aggiornato": "2026-11-24",
- "giornata": 8,
+ "aggiornato": "2026-12-01",
+ "giornata": 9,
  "squadre": {
   "The Blue brothers": {
-   "posizione": 6,
-   "giornate": 8,
-   "punti": 11,
-   "fiducia": 40,
+   "posizione": 5,
+   "giornate": 9,
+   "punti": 14,
+   "fiducia": 43,
    "aspettativa": 2,
    "obiettivo": "Chiudere tra le prime due",
    "storico": [
@@ -49,6 +49,11 @@
      "giornata": 8,
      "posizione": 6,
      "fiducia": 40
+    },
+    {
+     "giornata": 9,
+     "posizione": 5,
+     "fiducia": 43
     }
    ],
    "promesse": [],
@@ -56,9 +61,9 @@
   },
   "Apo team": {
    "posizione": 8,
-   "giornate": 8,
+   "giornate": 9,
    "punti": 7,
-   "fiducia": 30,
+   "fiducia": 28,
    "aspettativa": 3,
    "obiettivo": "Tornare sul podio dopo gli ultimi anni",
    "storico": [
@@ -101,6 +106,11 @@
      "giornata": 8,
      "posizione": 8,
      "fiducia": 30
+    },
+    {
+     "giornata": 9,
+     "posizione": 8,
+     "fiducia": 28
     }
    ],
    "promesse": [
@@ -127,9 +137,9 @@
   },
   "AFA SELECCION": {
    "posizione": 3,
-   "giornate": 8,
-   "punti": 14,
-   "fiducia": 52,
+   "giornate": 9,
+   "punti": 15,
+   "fiducia": 53,
    "aspettativa": 3,
    "obiettivo": "Chiudere sul podio",
    "storico": [
@@ -172,6 +182,11 @@
      "giornata": 8,
      "posizione": 3,
      "fiducia": 52
+    },
+    {
+     "giornata": 9,
+     "posizione": 3,
+     "fiducia": 53
     }
    ],
    "promesse": [],
@@ -179,8 +194,8 @@
   },
   "Oranje VC": {
    "posizione": 4,
-   "giornate": 8,
-   "punti": 14,
+   "giornate": 9,
+   "punti": 15,
    "fiducia": 52,
    "aspettativa": 4,
    "obiettivo": "Chiudere tra le prime 4",
@@ -224,6 +239,11 @@
      "giornata": 8,
      "posizione": 4,
      "fiducia": 52
+    },
+    {
+     "giornata": 9,
+     "posizione": 4,
+     "fiducia": 52
     }
    ],
    "promesse": [
@@ -250,9 +270,9 @@
   },
   "Real Madrink": {
    "posizione": 7,
-   "giornate": 8,
+   "giornate": 9,
    "punti": 10,
-   "fiducia": 44,
+   "fiducia": 42,
    "aspettativa": 5,
    "obiettivo": "Entrare nella metà alta",
    "storico": [
@@ -295,6 +315,11 @@
      "giornata": 8,
      "posizione": 7,
      "fiducia": 44
+    },
+    {
+     "giornata": 9,
+     "posizione": 7,
+     "fiducia": 42
     }
    ],
    "promesse": [],
@@ -302,9 +327,9 @@
   },
   "Grodah": {
    "posizione": 2,
-   "giornate": 8,
-   "punti": 15,
-   "fiducia": 60,
+   "giornate": 9,
+   "punti": 18,
+   "fiducia": 62,
    "aspettativa": 5,
    "obiettivo": "Entrare nella metà alta",
    "storico": [
@@ -347,6 +372,11 @@
      "giornata": 8,
      "posizione": 2,
      "fiducia": 60
+    },
+    {
+     "giornata": 9,
+     "posizione": 2,
+     "fiducia": 62
     }
    ],
    "promesse": [],
@@ -354,9 +384,9 @@
   },
   "WOA": {
    "posizione": 10,
-   "giornate": 8,
-   "punti": 4,
-   "fiducia": 22,
+   "giornate": 9,
+   "punti": 5,
+   "fiducia": 21,
    "aspettativa": 2,
    "obiettivo": "Ripetersi: difendere il titolo",
    "storico": [
@@ -399,6 +429,11 @@
      "giornata": 8,
      "posizione": 10,
      "fiducia": 22
+    },
+    {
+     "giornata": 9,
+     "posizione": 10,
+     "fiducia": 21
     }
    ],
    "promesse": [],
@@ -406,9 +441,9 @@
   },
   "Mariana Coneja": {
    "posizione": 1,
-   "giornate": 8,
-   "punti": 16,
-   "fiducia": 66,
+   "giornate": 9,
+   "punti": 19,
+   "fiducia": 68,
    "aspettativa": 5,
    "obiettivo": "Puntare alla parte alta",
    "storico": [
@@ -451,16 +486,21 @@
      "giornata": 8,
      "posizione": 1,
      "fiducia": 66
+    },
+    {
+     "giornata": 9,
+     "posizione": 1,
+     "fiducia": 68
     }
    ],
    "promesse": [],
    "promesse_tradite": 0
   },
   "stif dc": {
-   "posizione": 5,
-   "giornate": 8,
-   "punti": 13,
-   "fiducia": 51,
+   "posizione": 6,
+   "giornate": 9,
+   "punti": 14,
+   "fiducia": 49,
    "aspettativa": 5,
    "obiettivo": "Puntare alla parte alta",
    "storico": [
@@ -503,6 +543,11 @@
      "giornata": 8,
      "posizione": 5,
      "fiducia": 51
+    },
+    {
+     "giornata": 9,
+     "posizione": 6,
+     "fiducia": 49
     }
    ],
    "promesse": [],
@@ -510,9 +555,9 @@
   },
   "Atletico ma non troppo": {
    "posizione": 9,
-   "giornate": 8,
+   "giornate": 9,
    "punti": 7,
-   "fiducia": 39,
+   "fiducia": 36,
    "aspettativa": 6,
    "obiettivo": "Salire gradualmente verso l'alto",
    "storico": [
@@ -555,6 +600,11 @@
      "giornata": 8,
      "posizione": 9,
      "fiducia": 39
+    },
+    {
+     "giornata": 9,
+     "posizione": 9,
+     "fiducia": 36
     }
    ],
    "promesse": [],
