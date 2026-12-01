@@ -50,7 +50,7 @@ def esegui(sito,stagione,vai=False,prima_del_rilascio=False):
             if g['n']<prima:continue
             sa=str(g['sa']);ts=[raw.get(k,{}).get(sa) for k in ('votiTs','calcTs')];ts=[dt.datetime.fromisoformat(x.replace('Z','+00:00')) for x in ts if x]
             if not ts or any(m[4]=='-' for m in g['m']):continue
-            pubblicato=max(ts)+dt.timedelta(hours=1)
+            pubblicato=max(ts)+dt.timedelta(minutes=20)
             rpc('v62_finestre_prepara',{'p_stagione':stagione,'p_tipo':'dopo','p_giornata':g['n'],'p_aperto':pubblicato.isoformat(),'p_chiude':(pubblicato+dt.timedelta(hours=48)).isoformat()})
     dossier=rpc('mvp_stato',{'p_stagione':stagione});dossier.pop('server_ora',None)
     # Fonte editoriale esplicita: nessuna citazione ricostruita automaticamente.

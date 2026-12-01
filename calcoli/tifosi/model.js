@@ -29,7 +29,7 @@ function derbyClassifica(data,comp='lega'){const done=complete(data),through=don
  const rows=data.teams.map(team=>({team,g:0,v:0,n:0,p:0,pt:0,gf:0,gs:0}));matches.forEach(m=>{const s=m.score.split('-').map(Number);[0,1].forEach(i=>{const r=rows.find(r=>r.team===(i?m.b:m.a)),gf=s[i],gs=s[1-i];r.g++;r.gf+=gf;r.gs+=gs;if(gf>gs){r.v++;r.pt+=3}else if(gf===gs){r.n++;r.pt++}else r.p++})});
  const sorted=rows.filter(r=>r.g).sort((a,b)=>b.pt-a.pt||b.v-a.v||(b.gf-b.gs)-(a.gf-a.gs)||a.team.localeCompare(b.team));sorted.forEach((r,i)=>{const p=sorted[i-1];r.rank=p&&p.pt===r.pt&&p.v===r.v&&p.gf-p.gs===r.gf-r.gs?p.rank:i+1});return {rows:sorted,matches}}
 function fromSite(raw,options={}){
- const now=options.now??Date.now(),published=g=>{const ts=[raw.votiTs?.[g.sa],raw.calcTs?.[g.sa]].filter(Boolean).map(Date.parse);return !ts.length||now>=Math.max(...ts)+3600000};
+ const now=options.now??Date.now(),published=g=>{const ts=[raw.votiTs?.[g.sa],raw.calcTs?.[g.sa]].filter(Boolean).map(Date.parse);return !ts.length||now>=Math.max(...ts)+1200000};
  const teams=(raw.teams||[]).map(t=>typeof t==='string'?t:t.name),round=(g,cup)=>({n:g.n,sa:g.sa,m:g.m.map(m=>{const x=m.slice(0,cup?6:5);if(!published(g))x[cup?5:4]='-';return x})});
  return {stagione:options.stagione||'2026/27',teams,rounds:(raw.cal?.lega||[]).map(g=>round(g,false)),cupRounds:(raw.cal?.cup||[]).map(g=>round(g,true)),titoli:options.titoli||[],dossier:options.dossier||{ultima_giocata:0,squadre:{}},derby_ufficiali:options.derby||{coppie:[]}};
 }
