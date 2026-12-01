@@ -1,6 +1,6 @@
 # Riepilogo giornata 13 di Serie A
 
-Lega O FANT A GIRRR. Dati aggiornati al 2026-11-30.
+Lega O FANT A GIRRR. Dati aggiornati al 2026-12-01.
 
 ## Partite della giornata
 
@@ -15,44 +15,44 @@ Lega O FANT A GIRRR. Dati aggiornati al 2026-11-30.
 - Lecce - Atalanta (lun 30/11 18:30)
 - Cagliari - Milan (lun 30/11 20:45)
 
-## Classic League: ultima giornata (8ª, G12 di Serie A)
+## Classic League: ultima giornata (9ª, G13 di Serie A)
 
-- Mariana Coneja 3 - 4 Oranje VC (punteggi 79 - 82.5)
-- Apo team 2 - 2 Atletico ma non troppo (punteggi 75 - 72.5)
-- stif dc 1 - 7 The Blue brothers (punteggi 68.5 - 96.5)
-- AFA SELECCION 3 - 2 WOA (punteggi 76 - 73)
-- Real Madrink 2 - 7 Grodah (punteggi 73.5 - 99.5)
+- The Blue brothers 2 - 1 Real Madrink (punteggi 71.5 - 66)
+- Atletico ma non troppo 0 - 2 Mariana Coneja (punteggi 63.5 - 71)
+- Oranje VC 3 - 3 AFA SELECCION (punteggi 76 - 80.5)
+- Grodah 3 - 1 Apo team (punteggi 78.5 - 70)
+- WOA 3 - 3 stif dc (punteggi 80 - 78)
 
 ### Premi della giornata
 
-- Miglior formazione: Grodah con 99.5 punti
-- Cucchiaio di legno: stif dc con 68.5 punti
-- Vittoria più larga: The Blue brothers su stif dc (96.5 - 68.5)
-- Vittoria più sofferta: Apo team su Atletico ma non troppo (75 - 72.5)
-- Il più fortunato: Apo team ha vinto con soli 75 punti
-- Il più sfortunato: Mariana Coneja ha perso nonostante 79 punti
+- Miglior formazione: AFA SELECCION con 80.5 punti
+- Cucchiaio di legno: Atletico ma non troppo con 63.5 punti
+- Vittoria più larga: Grodah su Apo team (78.5 - 70)
+- Vittoria più sofferta: WOA su stif dc (80 - 78)
+- Il più fortunato: Mariana Coneja ha vinto con soli 71 punti
+- Il più sfortunato: stif dc ha perso nonostante 78 punti
 
-## Classic League: prossima giornata (9ª, G13 di Serie A)
+## Classic League: prossima giornata (10ª, G14 di Serie A)
 
-- The Blue brothers - Real Madrink
-- Atletico ma non troppo - Mariana Coneja
-- Oranje VC - AFA SELECCION
-- Grodah - Apo team
-- WOA - stif dc
+- Mariana Coneja - The Blue brothers
+- Atletico ma non troppo - Grodah
+- AFA SELECCION - stif dc
+- Oranje VC - WOA
+- Real Madrink - Apo team
 
-## Champions Cup: ultima giornata (4ª, G11 di Serie A)
+## Champions Cup: ultima giornata (5ª, G13 di Serie A)
 
-- Girone A: Real Madrink 1 - 1 The Blue brothers (punteggi 68 - 67)
-- Girone A: Mariana Coneja 3 - 2 Apo team (punteggi 77 - 73)
-- Girone B: Oranje VC 2 - 1 WOA (punteggi 71.5 - 66)
-- Girone B: Atletico ma non troppo 0 - 1 Grodah (punteggi 65 - 67.5)
+- Girone A: Apo team 1 - 1 Real Madrink (punteggi 70 - 66)
+- Girone A: The Blue brothers 2 - 3 stif dc (punteggi 71.5 - 78)
+- Girone B: Grodah 3 - 3 Oranje VC (punteggi 78.5 - 76)
+- Girone B: AFA SELECCION 3 - 0 Atletico ma non troppo (punteggi 80.5 - 63.5)
 
-## Champions Cup: prossima giornata (5ª, G13 di Serie A)
+## Champions Cup: prossima giornata (6ª, G15 di Serie A)
 
-- Girone A: Apo team - Real Madrink
-- Girone A: The Blue brothers - stif dc
-- Girone B: Grodah - Oranje VC
-- Girone B: AFA SELECCION - Atletico ma non troppo
+- Girone A: Real Madrink - Apo team
+- Girone A: stif dc - The Blue brothers
+- Girone B: Oranje VC - Grodah
+- Girone B: Atletico ma non troppo - AFA SELECCION
 - Girone A: riposa Mariana Coneja
 - Girone B: riposa WOA
 
