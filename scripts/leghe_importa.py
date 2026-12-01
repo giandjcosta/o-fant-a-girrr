@@ -108,13 +108,13 @@ def main():
     base = max(datetime.fromisoformat(x.replace("Z", "+00:00")) for x in
                [D["calcTs"][str(sa)]] + ([D.get("votiTs", {}).get(str(sa))] if D.get("votiTs", {}).get(str(sa)) else []))
     pub = base.astimezone(ZoneInfo("Europe/Rome"))
-    D["cal"]["date"] = (pub + __import__("datetime").timedelta(hours=1)).date().isoformat()
+    D["cal"]["date"] = (pub + __import__("datetime").timedelta(minutes=20)).date().isoformat()
     D["updated"] = D["cal"]["date"]
     D["round"] = sa
     (ROOT / "data.json").write_text(json.dumps(D, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     fp_.write_text(json.dumps(F, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"importate la {nl}a di campionato (Serie A {sa}) e {len(L.get('coppa') or [])} partite di Coppa; calcolata alle {D['calcTs'][str(sa)]}")
-    print("uscita prevista:", (base + __import__("datetime").timedelta(hours=1)).astimezone(ZoneInfo("Europe/Rome")).strftime("%d/%m %H:%M"), "(Coppa +5 minuti)")
+    print("uscita prevista:", (base + __import__("datetime").timedelta(minutes=20)).astimezone(ZoneInfo("Europe/Rome")).strftime("%d/%m %H:%M"), "(Coppa +5 minuti)")
 
 
 if __name__ == "__main__":

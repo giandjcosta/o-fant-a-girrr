@@ -23,7 +23,7 @@
   function pubblicato(g) {
     var v = (D.votiTs || {})[g.sa], c = (D.calcTs || {})[g.sa];
     if (!v && !c) return true;
-    return Date.now() >= Math.max(v ? Date.parse(v) : 0, c ? Date.parse(c) : 0) + 3600000;
+    return Date.now() >= Math.max(v ? Date.parse(v) : 0, c ? Date.parse(c) : 0) + 1200000;
   }
   function giocata(g, coppa) { return (g.m || []).length && g.m.every(function (m) { var s = m[coppa ? 5 : 4]; return /^\d+\s*-\s*\d+$/.test(s || ''); }) && pubblicato(g); }
   function classifica(fino) {

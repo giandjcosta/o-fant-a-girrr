@@ -27,7 +27,7 @@ function team(s){return teams[s]||(teams[s]={nome:s,gf:0,gs:0,pari:0,casa:[],fuo
 (d.cal[coppa?'cup':'lega']||[]).forEach(function(g){
 /* 6.5: i risultati non diventano pubblici prima dell'ora successiva a voti e calcoli. */
 var v=(d.votiTs||{})[g.sa],c=(d.calcTs||{})[g.sa];
-if((v||c)&&Date.now()<Math.max(v?Date.parse(v):0,c?Date.parse(c):0)+3600000)return;
+if((v||c)&&Date.now()<Math.max(v?Date.parse(v):0,c?Date.parse(c):0)+1200000)return;
 (g.m||[]).forEach(function(m){
 var a=coppa?m[1]:m[0],b=coppa?m[4]:m[3],score=coppa?m[5]:m[4],r=/^(\d+)-(\d+)$/.exec(String(score));
 if(!r)return;var x=+r[1],y=+r[2],px=Number(coppa?m[2]:m[1]),py=Number(coppa?m[3]:m[2]);

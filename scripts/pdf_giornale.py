@@ -314,14 +314,14 @@ def pagelle(ult, gioc):
 
 
 def ora_uscita(giornata):
-    """Quando esce il Giornale: 1 ora dopo che Leghe ha calcolato la giornata (e non prima dell'ultimo voto di Serie A).
+    """Quando esce il Giornale: 20 minuti dopo che Leghe ha calcolato la giornata (e non prima dell'ultimo voto di Serie A).
     Si legge da data.json (calcTs / votiTs, chiave = giornata di Serie A); se mancano, vale l'ora attuale."""
     adesso = datetime.now(ZoneInfo("Europe/Rome"))
     try:
         sa = str(giornata["sa"])  # giornata None -> eccezione -> ora attuale
         ts = [datetime.fromisoformat(D[k][sa].replace("Z", "+00:00")) for k in ("calcTs", "votiTs") if D.get(k, {}).get(sa)]
         if ts:
-            return (max(ts) + timedelta(hours=1)).astimezone(ZoneInfo("Europe/Rome"))
+            return (max(ts) + timedelta(minutes=20)).astimezone(ZoneInfo("Europe/Rome"))
     except Exception:  # noqa: BLE001
         pass
     return adesso

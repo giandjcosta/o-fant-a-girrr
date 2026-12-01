@@ -8,7 +8,7 @@ window.CVPUB=function(d){
   var V=d.votiTs||{},now=Date.now();
   ['lega','cup'].forEach(function(k){((d.cal&&d.cal[k])||[]).forEach(function(g){
    var v=V[g.sa],c=(d.calcTs||{})[g.sa];if(!v&&!c)return;
-   var t=Math.max(v?Date.parse(v):0,c?Date.parse(c):0)+60*60000;g._pub=t;
+   var t=Math.max(v?Date.parse(v):0,c?Date.parse(c):0)+20*60000;g._pub=t;
    if(now<t){g.m=g.m.map(function(m){m=m.slice();var n=m.length;m[n-1]='-';m[n-2]=m[n-2];if(k==='lega'){m[1]=0;m[2]=0}else{m[2]=0;m[3]=0}return m})}
   })});
  }catch(e){}
