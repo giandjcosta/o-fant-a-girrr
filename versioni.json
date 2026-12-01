@@ -2,6 +2,23 @@
   "nota": "Fonte unica della pagina Versioni (girrr/versioni.html e stadio/girrr/versioni.html). A ogni rilascio si aggiunge la versione in cima con rilascio/versioni/aggiungi.py. Numeri: correzione minore = terza cifra (5.6.1), aggiornamento medio = seconda cifra (5.7.0), aggiornamento grande = prima cifra (6.0). Dove manca la storia: «Dato non conservato». Le versioni 1.0-4.5 e il Mercato Scambi vengono dai messaggi recuperati da Claude chat (9 novembre 2026), date controllate con i commit del sito. Il campo «nota» e «altre_varianti» non si mostrano nella pagina.",
   "versioni": [
     {
+      "v": "6.9.2",
+      "data": "2026-12-01",
+      "tipo": "minore",
+      "titolo": "Pagelle più giuste nel Giornale",
+      "messaggio": "🔧 **O Girrr 6.9.2 è online!** Nel Giornale il voto della settimana ora guarda anche il risultato e l'avversario: chi vince ha sempre almeno la sufficienza, tranne nelle vittorie di misura per 1-0, e battere la prima o perdere con l'ultima pesa di più. I Giornali già usciti restano come sono. Buona giornata a tutti! ⚽",
+      "novita": [
+        {
+          "area": "Giornale",
+          "voci": [
+            "Il voto della settimana unisce i Fantapunti rispetto all'atteso, l'esito della partita (più o meno 1) e la forza dell'avversario in classifica (fino a più o meno 1).",
+            "Chi vince ha almeno 6, salvo le vittorie per 1-0; sono previsti casi speciali per chi batte la prima essendo ultimo e per chi perde con l'ultima essendo primo.",
+            "I Giornali già pubblicati non cambiano; la nuova formula vale dal n. 10."
+          ]
+        }
+      ]
+    },
+    {
       "v": "6.9.1",
       "data": "2026-12-01",
       "tipo": "minore",
