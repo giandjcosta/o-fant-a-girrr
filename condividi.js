@@ -37,7 +37,7 @@
   function pubblicato(d, g) {
     var v = (d.votiTs || {})[g.sa], c = (d.calcTs || {})[g.sa];
     if (!v && !c) return true;
-    return Date.now() >= Math.max(v ? Date.parse(v) : 0, c ? Date.parse(c) : 0) + 3600000;
+    return Date.now() >= Math.max(v ? Date.parse(v) : 0, c ? Date.parse(c) : 0) + 1200000;
   }
   function giocata(g, coppa) { return (g.m || []).length && g.m.every(function (m) { var s = m[coppa ? 5 : 4]; return s && s !== '-'; }); }
   function partite(g, coppa) {

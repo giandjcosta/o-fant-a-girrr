@@ -8,7 +8,7 @@
    risulta calcolata, UTC) e `python3 -I scripts/leghe_importa.py LETTURA.json`. Si blocca se i totali non tornano
    (somma fantavoti di chi ha giocato + modificatore difesa = totale Leghe) o se un giocatore non è in rosa.
 4. **Uscite.** `calcTs[sa]` (calcolata su Leghe) e `votiTs[sa]` (voti completi, scritto dall'Action) fissano l'ora base: la più tarda.
-   Un'ora dopo escono Giornale, post della Lega, tabellone e classifiche; la Coppa 5 minuti dopo; poi commenti e bot a catena
+   Venti minuti dopo escono Giornale, post della Lega, tabellone e classifiche; la Coppa 5 minuti dopo; poi commenti e bot a catena
    (girrr/pub.js nasconde la giornata fino a quell'ora, curva-banca.js usa la stessa ora per i post).
 5. **Giornale.** Si scrive `testi.json` (titolone, tabellini, pagelle, Coro, Bufala, panchina/Rimpianti), poi
    `python3 -I scripts/pdf_giornale.py testi.json`, `python3 -I scripts/archivio_giornale.py`,

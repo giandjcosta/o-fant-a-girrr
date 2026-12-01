@@ -54,7 +54,7 @@
   function pubblicato(sa) {
     var v = (D.votiTs || {})[sa], c = (D.calcTs || {})[sa];
     if (!v && !c) return true;
-    return Date.now() >= Math.max(v ? Date.parse(v) : 0, c ? Date.parse(c) : 0) + 3600000;
+    return Date.now() >= Math.max(v ? Date.parse(v) : 0, c ? Date.parse(c) : 0) + 1200000;
   }
   function gol(s) { var r = /^(\d+)\s*-\s*(\d+)$/.exec(s || ''); return r ? [+r[1], +r[2]] : null; }
   function giocata(g, coppa) { return (g.m || []).length && g.m.every(function (m) { return gol(m[coppa ? 5 : 4]); }) && pubblicato(g.sa); }
