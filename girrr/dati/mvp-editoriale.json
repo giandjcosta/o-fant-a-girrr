@@ -114,42 +114,42 @@
     }
   ],
   "votazione": {
-    "chiude": "2026-12-03T10:27:39.679012+00:00",
+    "chiude": "2026-12-04T19:45:00+00:00",
     "chiusa": null,
     "classifica": [
+      {
+        "away": true,
+        "gf": 2,
+        "gs": 0,
+        "humanCount": 1,
+        "op": "Atletico ma non troppo",
+        "opPos": 9,
+        "personaggi": 1,
+        "red": 0,
+        "score": 24.1,
+        "team": "Mariana Coneja",
+        "total": 60.0,
+        "umani": 1
+      },
       {
         "away": false,
         "gf": 3,
         "gs": 1,
-        "humanCount": 0,
+        "humanCount": 1,
         "op": "Apo team",
         "opPos": 8,
         "personaggi": 0,
         "red": 1,
         "score": 23.2,
         "team": "Grodah",
-        "total": 50.0,
-        "umani": 0
-      },
-      {
-        "away": true,
-        "gf": 2,
-        "gs": 0,
-        "humanCount": 0,
-        "op": "Atletico ma non troppo",
-        "opPos": 9,
-        "personaggi": 0,
-        "red": 0,
-        "score": 24.1,
-        "team": "Mariana Coneja",
-        "total": 0.0,
+        "total": 40.0,
         "umani": 0
       },
       {
         "away": false,
         "gf": 2,
         "gs": 1,
-        "humanCount": 0,
+        "humanCount": 1,
         "op": "Real Madrink",
         "opPos": 7,
         "personaggi": 0,
@@ -162,7 +162,13 @@
     ],
     "firma": "dda27e6b481e9ab0160324a3f82c940fd0fdcfb65b27514e81e60722f4626d0a",
     "giornata": 9,
-    "personaggi": [],
+    "personaggi": [
+      {
+        "autore": "Nonno Cesare",
+        "motivo": "Nonno Cesare premia la solidità del risultato: 2–0 contro Atletico ma non troppo.",
+        "scelta": "Mariana Coneja"
+      }
+    ],
     "personaggi_totali": 11,
     "redazione": [
       {
