@@ -77,9 +77,7 @@ def run(site,season='2026/27',derby_path=None,vai=False):
         presente=rpc('mvp_stato',{'p_stagione':season,'p_giornata':plan['p_giornata']}).get('votazione')
         corrente=dt.datetime.fromisoformat(presente['chiude'].replace('Z','+00:00')) if presente else None
         limite=dt.datetime.fromisoformat(plan['p_chiude'].replace('Z','+00:00'))
-        ch=scadenza('mvp',apertura=dt.datetime.now(dt.timezone.utc),inizio=limite,esistente=corrente)
-        if not presente:ch=min(ch,dt.datetime.now(dt.timezone.utc)+dt.timedelta(hours=47,minutes=50))  # Una tantum, giornata 9: il database ammette al massimo 48 ore dalla prima apertura
-        plan['p_chiude']=ch.isoformat()
+        plan['p_chiude']=scadenza('mvp',apertura=dt.datetime.now(dt.timezone.utc),inizio=limite,esistente=corrente).isoformat()
     result=rpc('mvp_prepara',plan)
     print('Votazione verificata per la giornata',result['votazione']['giornata'])
 
