@@ -1,5 +1,172 @@
 [
  {
+  "titolo": "Radio Girrr · Giornata 9",
+  "tag": "Lega Giornata 9",
+  "file": "puntata-g09.mp3",
+  "testo": [
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Buongiorno, buonasera e buonanotte a tutti, siete su Radio Girrr, la radio ufficiale della Lega O Fant A Girrr! Io sono Beppe Rovesciata, e oggi con me c'è"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Luigi Fischietti! Si parte!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Giornata numero 9! Luigi, hai già guardato i punteggi?"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Con la famiglia a pranzo: nessuno ha parlato d'altro."
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Ecco i risultati, partita per partita!"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "The Blues Brothers ha vinto due a uno contro Real Madrink."
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Mariana Coneja ha vinto due a zero contro Atletico ma non troppo."
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Oranje VC e AFA SELECCION pareggiano tre a tre."
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Grodah ha vinto tre a uno contro Apo team."
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "WOA e stif dc pareggiano tre a tre."
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "WOA, attesa tra le prime 2, è ultima da 6 giornate consecutive. La favorita deve reagire."
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Qui non bastano le parole, ora servono i risultati!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Diamo i numeri, in senso buono!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Il miglior attacco è quello di Grodah: 27 gol fatti in 9 giornate!"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Davanti fanno paura!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Curiosità: Mariana Coneja comanda la classifica, ma non ha il miglior attacco. Vince con la testa!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Il presidente di Mariana Coneja è al settimo cielo!"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Con questi punti ci credo. Contratto a vita!"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Riccardo è sparito per due stagioni ed è tornato con l'Atletico Ma Non Troppo!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Ora ci colleghiamo con la nostra inviata sul campo! Giulia, a te!"
+   },
+   {
+    "chi": "Giulia Cronaca",
+    "ruolo": "Inviata speciale",
+    "testo": "Grazie Beppe! Qui è un bel caos! Prima notizia: Mariana Coneja sta superando le aspettative! Il presidente la voleva intorno al sesto posto, e invece oggi è prima!"
+   },
+   {
+    "chi": "Giulia Cronaca",
+    "ruolo": "Inviata speciale",
+    "testo": "Per ora è tutto, restituisco la linea in studio!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Passiamo alla Champions Cup, la coppa della nostra lega! Si è chiusa la giornata 5!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Nel girone A: Apo team e Real Madrink pareggiano uno a uno; stif dc batte The Blues Brothers tre a due."
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Nell'altro girone, il girone B: Grodah e Oranje VC pareggiano tre a tre; AFA SELECCION batte Atletico ma non troppo tre a zero."
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "E adesso il mercato! Abbiamo notizie, e per commentarle chiamiamo Ciro Trattativa!"
+   },
+   {
+    "chi": "Ciro Trattativa",
+    "ruolo": "Mercato",
+    "testo": "Buongiorno a tutti, qui Ciro Trattativa. Notizie fresche dal mercato!"
+   },
+   {
+    "chi": "Ciro Trattativa",
+    "ruolo": "Mercato",
+    "testo": "Ufficiale! Affare fatto tra The Blues Brothers e Real Madrink: Baldanzi e Kean approdano in casa Blues Brothers, mentre Colpani e Adams fanno il percorso inverso, destinazione Real Madrink."
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Ciro, come sempre, sicurissimo! Al cento per cento."
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Applausi per The Blues Brothers, squadra MVP della 8ª: decisivo il 7 a 1 sul campo di stif dc!"
+   },
+   {
+    "chi": "Beppe Rovesciata",
+    "ruolo": "Conduttore",
+    "testo": "Per Radio Girrr, la radio ufficiale della Lega, è tutto! Mettete la formazione, vi vogliamo bene!"
+   },
+   {
+    "chi": "Luigi Fischietti",
+    "ruolo": "Commentatore",
+    "testo": "Ci sentiamo la prossima volta! Ciao a tutti!"
+   }
+  ]
+ },
+ {
   "titolo": "Radio Girrr · Giornata 8",
   "tag": "Lega Giornata 8",
   "file": "puntata-g08.mp3",
