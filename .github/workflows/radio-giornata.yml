@@ -1,5 +1,5 @@
 name: Radio della giornata
-# Fa uscire da sola la puntata di Radio Girrr dopo ogni giornata: quando il Giornale è online (un'ora dopo i calcoli) più qualche minuto,
+# Fa uscire da sola la puntata di Radio Girrr dopo ogni giornata: quando il Giornale è online (20 minuti dopo i calcoli) più 5 minuti,
 # con i dati veri (classifica, Coppa, conferenze, Derby) e il post della Curva se c'è. Se Gemini non risponde per tutte le battute NON pubblica
 # e resta la puntata precedente (si riprova al giro dopo). Le sorgenti stanno nel registro (voci-src), lette da lì.
 # Serve il segreto GEMINI_API_KEY in questo repository. Si può lanciare anche a mano: "subito" salta l'attesa.
@@ -55,7 +55,7 @@ jobs:
           ok = bool(fatta) and bool(ts) and bool(os.environ.get("CHIAVE"))   # senza GEMINI_API_KEY non fa nulla
           if ok and os.environ.get("SUBITO") != "1":
               t = max(datetime.datetime.fromisoformat(x.replace("Z", "+00:00")) for x in ts)
-              ok = datetime.datetime.now(datetime.timezone.utc) >= t + datetime.timedelta(minutes=70)
+              ok = datetime.datetime.now(datetime.timezone.utc) >= t + datetime.timedelta(minutes=25)
           print("vai=%s" % str(ok).lower())
           PY
       - name: Preparo i dati della puntata

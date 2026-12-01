@@ -42,7 +42,7 @@ def pubblicata(d, g, ora):
     if not presenti:
         return True
     times = [timestamp(v) for v in presenti]
-    return all(t is not None for t in times) and ora >= max(times) + 3600
+    return all(t is not None for t in times) and ora >= max(times) + 1200
 
 
 def giornate_pubblicate(d, ora):
@@ -258,11 +258,11 @@ def aggiungi_voci(core,d,giornate,edizione,curva,ora):
         last=next((g for g in giornate if g['n']==n),{})
         tempi=[timestamp(v) for v in (d.get('votiTs',{}).get(str(last.get('sa'))),d.get('calcTs',{}).get(str(last.get('sa')))) if timestamp(v) is not None]
         # Per un bilancio storico non attribuiamo commenti successivi alla chiusura.
-        fine=ora if k in ('finora','ritorno') else max(tempi)+3600 if tempi else None
+        fine=ora if k in ('finora','ritorno') else max(tempi)+1200 if tempi else None
         if p['dalla_giornata']>1:
             prev=next(g for g in giornate if g['n']==p['dalla_giornata']-1)
             tt=[timestamp(v) for v in (d.get('votiTs',{}).get(str(prev['sa'])),d.get('calcTs',{}).get(str(prev['sa']))) if timestamp(v) is not None]
-            dal=max(tt)+3600 if tt else None
+            dal=max(tt)+1200 if tt else None
         else:dal=inizio
         citazioni=[]
         for c in candidati:
