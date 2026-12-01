@@ -62,45 +62,39 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 
 | Giocatore | Squadra | Motivo | Rientro | Giornata |
 |---|---|---|---|---|
-| Raspadori | Atalanta | Sovraccarico al flessore della coscia destra | Prossimo turno | Salta |
 | Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
-| Miranda J. | Bologna | Lesione di primo grado al bicipite femorale | Fine novembre | Salta |
+| Raspadori | Atalanta | Sovraccarico al flessore della coscia destra | Da valutare | In dubbio |
 | Holm | Bologna | Problema al tendine della coscia destra | Fine febbraio | Salta |
 | Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | In dubbio |
 | Kean | Como | Problema osseo alla gamba destra | Da valutare | In dubbio |
+| De Gea | Fiorentina | Infortunio | Prossimo turno | In dubbio |
 | Viery | Fiorentina | Infortunio | Seconda metà di dicembre | Salta |
-| Ostigard | Genoa | Infortunio | Da valutare | In dubbio |
+| Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Da valutare | In dubbio |
 | Baldanzi | Genoa | Infortunio | Da valutare | In dubbio |
 | Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Da valutare | Salta |
-| Bonny | Inter | Risentimento muscolare ai flessori della coscia destra | Inizio dicembre | Salta |
-| Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
 | Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Metà dicembre | Salta |
-| Martinez Jo. | Inter | Contusione alla gamba | Da valutare | In dubbio |
-| Yildiz | Juventus | Problema al piede | Fine dicembre | Salta |
+| Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
 | Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
-| Gonzalez N. | Juventus | Problema muscolare al polpaccio destro che lo | Da valutare | In dubbio |
+| Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
+| Kolo Muani | Juventus | Squalificato | Rientra dalla 15ª giornata | Salta |
 | Tavares N. | Lazio | Infortunio | Metà dicembre | Salta |
 | Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
 | Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
-| Modric | Milan | Risentimento muscolare alla coscia e assente lunedì | Prossimo turno | In dubbio |
 | Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
 | Bartesaghi | Milan | Infortunio | Da valutare | In dubbio |
-| Pavlovic | Milan | Noie fisiche e assente anche lunedì a | Prossimo turno | In dubbio |
-| De Bruyne | Napoli | Affaticamento muscolare alla gamba e verso il | Prossimo turno | Salta |
 | Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
-| Badiashile | Napoli | Lesione distrattiva di medio grado del retto | Fine novembre | Salta |
-| Di Lorenzo | Napoli | Lesione distrattiva del muscolo adduttore lungo della | Fine novembre | Salta |
 | Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Metà dicembre | Salta |
 | Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
-| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
 | Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
+| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
 | Romero D. | Parma | Lussazione acromion-claveare della spalla destra | Metà dicembre | Salta |
 | Rensch | Roma | Lesione di primo grado dell'adduttore lungo di | Seconda metà di dicembre | Salta |
 | Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Da valutare | Salta |
+| Belghali | Torino | Infiammazione al ginocchio e fuori causa sabato | Prossimo turno | Salta |
+| Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
 | Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
-| Belghali | Torino | Infiammazione al ginocchio e fuori causa per | Da valutare | In dubbio |
 | Davis K. | Udinese | Noie muscolari all'adduttore e | Da valutare | In dubbio |
 | Gueye | Udinese | Problema alla caviglia a fine settembre | Fine gennaio | Salta |
 
@@ -125,7 +119,7 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Hainaut | Venezia | Titolare | Bologna (C) | 84 |
 | Zè Pedro | Cagliari | Titolare | Milan (C) | 73 |
 | Abankwah | Udinese | Titolare | Fiorentina (C) | 72 |
-| Veiga D. | Lecce | Titolare | Atalanta (C) | 72 |
+| Veiga D. | Lecce | Fuori | Atalanta (C) | 72 |
 | Troilo | Parma | Titolare | Frosinone (T) | 70 |
 
 ### Centrocampisti
