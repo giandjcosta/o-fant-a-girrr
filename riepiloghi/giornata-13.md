@@ -62,32 +62,31 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 
 | Giocatore | Squadra | Motivo | Rientro | Giornata |
 |---|---|---|---|---|
-| Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
 | Raspadori | Atalanta | Sovraccarico al flessore della coscia destra | Da valutare | In dubbio |
+| Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
 | Holm | Bologna | Problema al tendine della coscia destra | Fine febbraio | Salta |
 | Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | In dubbio |
 | Kean | Como | Problema osseo alla gamba destra | Da valutare | In dubbio |
-| De Gea | Fiorentina | Infortunio | Prossimo turno | In dubbio |
-| Viery | Fiorentina | Infortunio | Seconda metà di dicembre | Salta |
+| Viery | Fiorentina | Infortunio | Metà dicembre | Salta |
 | Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Da valutare | In dubbio |
 | Baldanzi | Genoa | Infortunio | Da valutare | In dubbio |
 | Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Da valutare | Salta |
-| Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Metà dicembre | Salta |
 | Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
-| Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
+| Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Metà dicembre | Salta |
 | Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
-| Kolo Muani | Juventus | Squalificato | Rientra dalla 15ª giornata | Salta |
-| Tavares N. | Lazio | Infortunio | Metà dicembre | Salta |
-| Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
-| Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
+| Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
+| Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
-| Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
-| Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
+| Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
+| Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
+| Tavares N. | Lazio | Infortunio | Metà dicembre | Salta |
 | Bartesaghi | Milan | Infortunio | Da valutare | In dubbio |
-| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
-| Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Metà dicembre | Salta |
-| Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
+| Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
+| Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
 | Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
+| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
+| Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
+| Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Metà dicembre | Salta |
 | Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
 | Romero D. | Parma | Lussazione acromion-claveare della spalla destra | Metà dicembre | Salta |
 | Rensch | Roma | Lesione di primo grado dell'adduttore lungo di | Seconda metà di dicembre | Salta |
@@ -107,9 +106,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Perri | Torino | Titolare | Lazio (C) | 56 |
-| Tornqvist | Monza | Panchina | Roma (T) | 35 |
+| Tornqvist | Monza | Titolare | Roma (T) | 35 |
 | Daffara | Parma | Titolare | Frosinone (T) | 28 |
-| Thiam | Monza | Titolare | Roma (T) | 28 |
+| Thiam | Monza | Panchina | Roma (T) | 28 |
 | Happonen | Bologna | Fuori | Venezia (T) | 15 |
 
 ### Difensori
@@ -118,7 +117,7 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 |---|---|---|---|---|
 | Hainaut | Venezia | Titolare | Bologna (C) | 84 |
 | Zè Pedro | Cagliari | Titolare | Milan (C) | 73 |
-| Abankwah | Udinese | Titolare | Fiorentina (C) | 72 |
+| Abankwah | Udinese | Titolare, ballottaggio | Fiorentina (C) | 72 |
 | Veiga D. | Lecce | Fuori | Atalanta (C) | 72 |
 | Troilo | Parma | Titolare | Frosinone (T) | 70 |
 
