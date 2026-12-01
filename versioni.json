@@ -2,6 +2,33 @@
   "nota": "Fonte unica della pagina Versioni (girrr/versioni.html e stadio/girrr/versioni.html). A ogni rilascio si aggiunge la versione in cima con rilascio/versioni/aggiungi.py. Numeri: correzione minore = terza cifra (5.6.1), aggiornamento medio = seconda cifra (5.7.0), aggiornamento grande = prima cifra (6.0). Dove manca la storia: «Dato non conservato». Le versioni 1.0-4.5 e il Mercato Scambi vengono dai messaggi recuperati da Claude chat (9 novembre 2026), date controllate con i commit del sito. Il campo «nota» e «altre_varianti» non si mostrano nella pagina.",
   "versioni": [
     {
+      "v": "6.9.1",
+      "data": "2026-12-01",
+      "tipo": "minore",
+      "titolo": "Uscite più rapide e Squadre in ordine",
+      "messaggio": "🔧 **O Girrr 6.9.1 è online!** Dopo una giornata, Giornale, tabelloni e risultati escono 20 minuti dopo i calcoli, non più un'ora dopo, e la Radio arriva pochi minuti più tardi. Nella grafica Inverno la pagina Le squadre torna a posto: i nomi delle squadre stanno in schede ovali, non più in grandi cerchi tagliati. Buona giornata a tutti! ⚽",
+      "novita": [
+        {
+          "area": "App",
+          "voci": [
+            "Le uscite di una giornata (risultati, classifiche, Giornale, tabelloni) compaiono 20 minuti dopo il calcolo, invece di un'ora."
+          ]
+        },
+        {
+          "area": "Radio",
+          "voci": [
+            "La puntata della giornata esce circa 5 minuti dopo le altre uscite."
+          ]
+        },
+        {
+          "area": "Tabellone",
+          "voci": [
+            "Nella grafica Inverno, in Le squadre, il selettore delle squadre usa schede ovali e non più cerchi molto alti con i nomi tagliati."
+          ]
+        }
+      ]
+    },
+    {
       "v": "6.9",
       "data": "2026-11-30",
       "tipo": "medio",
