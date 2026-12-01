@@ -275,6 +275,98 @@
           "motivo": "Vince 7–1 sul campo della stif dc, che era seconda: il successo più largo della giornata vale il sesto posto, il migliore della stagione."
         }
       ]
+    },
+    "9": {
+      "firma": "dda27e6b481e9ab0160324a3f82c940fd0fdcfb65b27514e81e60722f4626d0a",
+      "squadre": {
+        "The Blue brothers": {
+          "titolo": "Il successo sul Real Madrink vale il quinto posto, ma la Champions Cup punge",
+          "paragrafi": [
+            "In campionato la The Blues Brothers batte 2-1 il Real Madrink in casa e sale al quinto posto con 14 punti: è il piazzamento migliore della stagione. Arriva la seconda vittoria di fila, dopo il 7-1 di una settimana prima sul campo della stif dc.",
+            "In Champions Cup la settimana prende un'altra strada: la stif dc vince 3-2 contro i Blues, proprio sette giorni dopo il 7-1 subito in campionato.",
+            "Ora il calendario propone la prova più impegnativa: il Mariana Coneja, capolista con 19 punti e cinque più dei Blues. La domanda è semplice: il successo con il Real Madrink è l'inizio di una rincorsa o una pausa tra due prove difficili?"
+          ]
+        },
+        "Apo team": {
+          "titolo": "Un punto in Champions Cup non cancella il ko con la Grodah",
+          "paragrafi": [
+            "La settimana dell'Apo team si divide in due. In campionato arriva il 3-1 della Grodah, l'ennesimo passo falso per una squadra che resta ottava con 7 punti e una sola vittoria in nove giornate.",
+            "In Champions Cup l'Apo pareggia 1-1 con il Real Madrink: un punto, ma non cambia il tono di una stagione in cui i pareggi in campionato sono già quattro.",
+            "Il prossimo incrocio è ancora con il Real Madrink, questa volta in campionato e in trasferta: settimo con 10 punti, a tre lunghezze dall'Apo. Dopo una sconfitta e un pareggio nella stessa settimana, è il momento di capire se la squadra può cambiare passo."
+          ]
+        },
+        "Grodah": {
+          "titolo": "Settimana senza sconfitte: la Grodah è seconda, a un punto dalla vetta",
+          "paragrafi": [
+            "La Grodah batte 3-1 l'Apo team in campionato e sale a 18 punti: secondo posto, a una sola lunghezza dal Mariana Coneja. È la quarta vittoria nelle ultime cinque giornate, con il 7-2 al Real Madrink come biglietto da visita.",
+            "In Champions Cup il turno si chiude con un 3-3 contro l'Oranje VC: un punto che completa una settimana senza sconfitte e conferma una squadra che segna con continuità, tre gol in ciascuna delle due partite.",
+            "Adesso c'è la trasferta con l'Atletico ma non troppo, nono con 7 punti. Per la Grodah è l'occasione di restare agganciata alla vetta; per chi la segue la domanda è un'altra: sarà la partita facile o quella da non sbagliare?"
+          ]
+        },
+        "WOA": {
+          "titolo": "Un 3-3 con la stif dc, ma la WOA resta ultima",
+          "paragrafi": [
+            "La WOA pareggia 3-3 in casa con la stif dc: dopo due sconfitte di fila la squadra torna a fare punti, ma il decimo posto non cambia. Restano 5 punti in nove giornate, con una sola vittoria.",
+            "Il risultato dice due cose: l'attacco c'è, con tre gol segnati, mentre dietro la porta resta aperta, con 27 gol subiti in campionato.",
+            "Il prossimo ostacolo è difficile: la trasferta sul campo dell'Oranje VC, quarto con 15 punti e vincitore 2-1 nella sfida della 7ª giornata. Per la squadra che deve difendere il titolo la domanda è se il 3-3 sia l'inizio della risalita o un punto che non basta."
+          ]
+        },
+        "Real Madrink": {
+          "titolo": "Due sconfitte di fila: il Real Madrink perde terreno, ma c'è un punto in Coppa",
+          "paragrafi": [
+            "Il Real Madrink cade 2-1 sul campo della The Blues Brothers e chiude con due sconfitte consecutive in campionato, dopo il 2-7 con la Grodah. Resta settimo con 10 punti, ma la metà alta chiesta dal presidente si allontana.",
+            "In Champions Cup arriva un 1-1 con l'Apo team: un punto che mette un po' d'ordine in una settimana complicata.",
+            "Il calendario offre l'occasione per rialzarsi: in casa con l'Apo team, ottavo con 7 punti, la stessa squadra incrociata in coppa pochi giorni prima. Per il Real Madrink è il test per capire se un punto può diventare una reazione."
+          ]
+        },
+        "stif dc": {
+          "titolo": "La stif dc risponde in Champions Cup, ma in campionato il 3-3 pesa",
+          "paragrafi": [
+            "In campionato la stif dc pareggia 3-3 sul campo della WOA, ultima in classifica: un punto che le costa il quinto posto, e ora è sesta con 14 punti.",
+            "In Champions Cup arriva invece la vittoria per 3-2 contro la The Blues Brothers, a una settimana dal 7-1 subito in campionato. Due partite, due modi diversi di chiudere la giornata.",
+            "Prossima fermata: la trasferta con l'AFA SELECCION, terza con 15 punti e un solo punto sopra la stif dc. È uno scontro che pesa per la parte alta: la squadra cerca continuità dopo una stagione fatta di alti e bassi."
+          ]
+        },
+        "Mariana Coneja": {
+          "titolo": "Il Mariana Coneja resta in vetta: 2-0 all'Atletico e 19 punti",
+          "paragrafi": [
+            "Il Mariana Coneja vince 2-0 sul campo dell'Atletico ma non troppo e resta primo con 19 punti, uno più della Grodah. Dopo la sconfitta per 3-4 con l'Oranje VC, la risposta arriva senza subire gol.",
+            "È il successo che tiene la squadra davanti a tutti: il primato arriva per la quinta volta nelle ultime sei giornate, a conferma di una stagione costruita con continuità.",
+            "Il prossimo turno porta la The Blues Brothers, quinta con 14 punti e reduce da due successi: la prima verifica con una rivale che insegue. Con il primato in casa, il Mariana Coneja si gioca molto davanti ai propri tifosi."
+          ]
+        },
+        "AFA SELECCION": {
+          "titolo": "AFA SELECCION: un 3-3 in campionato e un 3-0 in Champions Cup",
+          "paragrafi": [
+            "L'AFA SELECCION pareggia 3-3 sul campo dell'Oranje VC e resta terza con 15 punti. Il punto arriva dopo il 3-2 alla WOA e lascia la squadra sul podio, a tre punti dalla Grodah.",
+            "In Champions Cup la squadra di Maria conferma la solidità offensiva con un 3-0 all'Atletico ma non troppo: sei gol segnati in due partite, tre in campionato e tre in coppa.",
+            "Ora il turno in casa con la stif dc, sesta con 14 punti e un punto sotto l'AFA. Chi vince consolida la parte alta: per il podio è un esame di maturità."
+          ]
+        },
+        "Oranje VC": {
+          "titolo": "Oranje VC, due 3-3 nella stessa settimana e quarto posto confermato",
+          "paragrafi": [
+            "Una settimana, due pareggi con lo stesso risultato: l'Oranje VC chiude 3-3 in campionato con l'AFA SELECCION, in casa, e 3-3 in Champions Cup sul campo della Grodah. Sei gol segnati e sei subiti in due partite.",
+            "In classifica resta quarto con 15 punti, nella posizione chiesta dal presidente, dopo il 4-3 sul campo del Mariana Coneja nella giornata precedente. Un punto contro la terza e uno contro la Grodah, seconda: nessuna sconfitta contro squadre che stanno davanti.",
+            "Il prossimo impegno è con la WOA, ultima con 5 punti, in casa. Sulla carta è la partita giusta per allungare, ma i due 3-3 mostrano una squadra che segna molto e concede altrettanto."
+          ]
+        },
+        "Atletico ma non troppo": {
+          "titolo": "L'Atletico ma non troppo: una settimana senza gol e senza punti",
+          "paragrafi": [
+            "L'Atletico ma non troppo perde 2-0 in casa con il Mariana Coneja e, in Champions Cup, 3-0 contro l'AFA SELECCION: due partite, nessun gol segnato e cinque subiti.",
+            "In campionato la squadra resta nona con 7 punti e con il peggior attacco della lega, appena nove gol in nove giornate. Dopo il 2-2 con l'Apo team di una settimana prima, il momento è difficile.",
+            "Il prossimo turno non offre sconti: in casa con la Grodah, seconda con 18 punti e miglior attacco della lega con 27 gol. Per salire gradualmente, come chiede il presidente, serve prima di tutto tornare a segnare."
+          ]
+        }
+      },
+      "redazione": [
+        {
+          "autore": "Redazione di Girrr Sport",
+          "scelta": "Grodah",
+          "motivo": "Settimana senza sconfitte: 3-1 all'Apo team in campionato e 3-3 con l'Oranje VC in Champions Cup. La Grodah è seconda con 18 punti, a una lunghezza dalla vetta."
+        }
+      ]
     }
   },
   "avvioGiornata": 7
