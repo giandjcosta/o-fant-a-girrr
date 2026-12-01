@@ -1,64 +1,64 @@
 {
- "giornata": 9,
- "aggiornato": "2026-11-24T09:10:40+00:00",
+ "giornata": 10,
+ "aggiornato": "2026-12-01T10:32:19+00:00",
  "autore": "Redazione di Girrr Sport",
  "domande": {
   "The Blue brothers": [
    {
-    "q": "Sesti con 11 punti, il posto migliore della vostra stagione, ma il presidente vi vuole tra le prime due. Il 7-1 sul campo della stif dc è la svolta?",
+    "q": "Quinti con 14 punti dopo due vittorie di fila, ma il presidente vi vuole tra le prime due. La vetta è a cinque punti: che cosa serve per agganciarla?",
     "a": [
      {
-      "t": "È la svolta: da qui si risale fino in cima.",
+      "t": "Serve continuità: se vinciamo ancora, la vetta è a portata.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Una vittoria larga, niente di più: adesso serve dare un seguito.",
+      "t": "Un passo alla volta: pensiamo solo alla prossima partita.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Cinque punti dalla vetta? Ne abbiamo segnati sette in una sera.",
+      "t": "Cinque punti si recuperano: chi guida farebbe bene a guardarsi indietro.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "In casa arriva il Real Madrink, settimo a un punto da voi e reduce dal 2-7 con la Grodah. Che partita vi aspettate?",
+    "q": "Trasferta sul campo del Mariana Coneja, capolista con 19 punti e reduce dal 2-0 all'Atletico. Come si affronta la prima della classe?",
     "a": [
      {
-      "t": "Davanti al nostro pubblico i tre punti restano qui.",
+      "t": "Andiamo a prenderci i tre punti: vinciamo da loro.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "Chi perde così di solito reagisce: massima attenzione.",
+      "t": "Massimo rispetto per la capolista: serve una partita perfetta.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Dopo sette gol subiti, non vorrei essere al loro posto.",
+      "t": "La prima? Da domenica comincia a guardare dietro.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia della dirigenza al 40% e tre conferenze saltate di fila. Perché il silenzio, e cosa dite adesso ai tifosi?",
+    "q": "Nelle ultime tre giornate avete scelto il silenzio stampa e la fiducia è al 43%. Con due vittorie di fila rompete il silenzio per i tifosi?",
     "a": [
      {
-      "t": "Da oggi parliamo noi, e vinciamo ancora.",
+      "t": "Sì: la squadra sta bene e i tifosi meritano di sentirlo.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Ci scusiamo: da qui in avanti ci mettiamo la faccia.",
+      "t": "Grazie ai tifosi: continuiamo a lavorare con umiltà.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Abbiamo risposto in campo: sette gol parlano da soli.",
+      "t": "Parlano i risultati: sette gol a una, il resto è rumore.",
       "k": 2,
       "w": 0
      }
@@ -67,60 +67,60 @@
   ],
   "Apo team": [
    {
-    "q": "Ottavi con 7 punti e una sola vittoria, alla prima giornata. Il presidente chiedeva il podio, che è a sette punti: cosa non funziona?",
+    "q": "Ottavi con 7 punti dopo il 1-3 con la Grodah: una sola vittoria e quattro pareggi in nove giornate. Il presidente vi voleva sul podio: da dove si riparte?",
     "a": [
      {
-      "t": "Manca solo la vittoria, e arriva subito.",
+      "t": "Si riparte dai tre punti: già da questa giornata risaliamo.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "Pareggiamo troppo: dobbiamo imparare a chiudere le partite.",
+      "t": "Dal lavoro quotidiano: i risultati arriveranno.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Quattro pareggi: chi ci affronta non passa facilmente.",
+      "t": "Il podio resta nostro, anche se qualcuno ci ha già dimenticati.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Il Derby della Montagna Russa in casa della Grodah, seconda con 15 punti e reduce dal 7-2 al Real Madrink. Come si affronta?",
+    "q": "Trasferta sul campo del Real Madrink, settimo con 10 punti e a tre lunghezze da voi. Uno scontro diretto per la classifica: come lo giocate?",
     "a": [
      {
-      "t": "Il Derby è nostro: in casa loro vinciamo noi.",
+      "t": "Lo giochiamo per vincere: ci prendiamo il sorpasso.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "La Grodah sta volando: serve la partita perfetta.",
+      "t": "Il Real Madrink è in difficoltà ma pericoloso: serve attenzione.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Sette gol al Real? Contro di noi è un'altra storia.",
+      "t": "Hanno perso due volte di fila: tocca a noi approfittarne.",
       "k": 2,
-      "w": 1
+      "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia al 30%. Alla 4ª la promessa è stata tradita, alla 6ª è finita in pareggio. Questa volta cosa promettete ai tifosi?",
+    "q": "Fiducia al 28%, tra le più basse della lega. Delle ultime promesse una è stata tradita e una è finita in pareggio: ne fate un'altra ai tifosi?",
     "a": [
      {
-      "t": "Prometto la prima vittoria in un Derby.",
+      "t": "Sì: questa volta la promessa la mantengo, vinciamo.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "Prometto impegno fino all'ultimo minuto.",
+      "t": "Niente promesse: preferisco lasciar parlare il campo.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Le promesse le lascio agli altri: parliamo dopo il Derby.",
+      "t": "Le promesse mancate sono il passato: guardate la prossima partita.",
       "k": 2,
       "w": 0
      }
@@ -129,60 +129,60 @@
   ],
   "Grodah": [
    {
-    "q": "Secondi con 15 punti, a uno dalla vetta, quando il presidente chiedeva la metà alta. Quattro vittorie nelle ultime cinque: dove volete arrivare?",
+    "q": "Secondi con 18 punti, a uno dalla vetta, dopo il 3-1 all'Apo team. Il presidente chiedeva la metà alta: l'obiettivo adesso è il titolo?",
     "a": [
      {
-      "t": "In cima: il primo posto è a un punto e ce lo prendiamo.",
+      "t": "Sì: puntiamo alla vetta e non ci nascondiamo.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Siamo oltre le attese: restiamo con i piedi per terra.",
+      "t": "Un passo alla volta: la stagione è ancora lunga.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "La metà alta? L'abbiamo superata da un pezzo.",
+      "t": "Il titolo ce l'abbiamo già in mente: gli altri se ne accorgeranno.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Dopo il 7-2 sul campo del Real Madrink arriva il Derby della Montagna Russa con l'Apo team, ottavo. In casa vostra siete favoriti?",
+    "q": "Trasferta con l'Atletico ma non troppo, nono con 7 punti e solo 9 gol segnati. Sulla carta è la partita più facile del turno: è anche la più pericolosa?",
     "a": [
      {
-      "t": "In casa e nel Derby non ci sono dubbi: vinciamo.",
+      "t": "Non c'è partita facile: la giochiamo come una finale.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "I Derby sono partite a sé: guai a sottovalutarli.",
+      "t": "Rispetto per tutti: l'Atletico può sempre sorprendere.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Favoriti? Chiedetelo a chi ha preso sette gol.",
+      "t": "Facile o difficile, i tre punti tornano a casa.",
       "k": 2,
-      "w": 0
+      "w": 1
      }
     ]
    },
    {
-    "q": "Fiducia della dirigenza al 60%, ma in sala stampa non vi vediamo da tre giornate. Perché la squadra che detiene la Coppa non parla?",
+    "q": "Fiducia al 62%, tra le più alte della lega, con quattro vittorie nelle ultime cinque. Come si gestisce l'entusiasmo dei tifosi?",
     "a": [
      {
-      "t": "Parliamo in campo: ventiquattro gol fatti bastano.",
+      "t": "Con i piedi per terra: siamo solo a metà del cammino.",
       "k": 0,
       "w": 0
      },
      {
-      "t": "Eccoci: grazie ai tifosi che ci seguono ovunque.",
+      "t": "Ringrazio i tifosi e chiedo ancora pazienza.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Chi vince non ha bisogno di spiegarsi.",
+      "t": "L'entusiasmo è giusto: abbiamo il miglior attacco della lega.",
       "k": 2,
       "w": 0
      }
@@ -191,60 +191,60 @@
   ],
   "WOA": [
    {
-    "q": "Ultimi con 4 punti e quattro sconfitte nelle ultime cinque. Il presidente chiedeva di difendere il titolo: come si esce da qui?",
+    "q": "Ultimi con 5 punti e una sola vittoria, mentre il presidente vi chiede di difendere il titolo. Il 3-3 con la stif dc è un segnale o un'occasione sprecata?",
     "a": [
      {
-      "t": "Si esce vincendo, a partire dalla prossima.",
+      "t": "È un segnale: la squadra c'è e la classifica cambierà.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Lavorando, una partita alla volta, senza guardare la classifica.",
+      "t": "Un punto utile, ma serve molto di più per risalire.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Il titolo è ancora nostro, fino a prova contraria.",
+      "t": "Il titolo è nostro finché qualcuno non ce lo toglie.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "In casa arriva la stif dc, quinta, che però ha appena perso 1-7 con i Blues Brothers. È il momento giusto per affrontarla?",
+    "q": "Trasferta sul campo dell'Oranje VC, quarto con 15 punti, che vi ha già battuto 2-1. Come si affronta una squadra che conosce la strada?",
     "a": [
      {
-      "t": "È il momento giusto: tre punti in casa nostra.",
+      "t": "Andiamo a riprenderci i tre punti: stavolta cambia il finale.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "Dopo un 1-7 si reagisce: sarà una partita durissima.",
+      "t": "Hanno vinto all'andata: serve concentrazione per tutti i novanta minuti.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Sette gol in una sera: speriamo non si siano ripresi.",
+      "t": "Sono quarti, ma domenica ricorderanno chi sono i campioni.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia della dirigenza al 22%, la più bassa della lega, e tre conferenze saltate. La panchina è in bilico?",
+    "q": "Fiducia al 21%, la più bassa della lega. Che cosa dite ai tifosi che chiedono una scossa?",
     "a": [
      {
-      "t": "Nessun bilico: la prossima la vinciamo.",
+      "t": "Che la scossa arriva sul campo, già da domenica.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Capisco la dirigenza: tocca a noi ridarle fiducia.",
+      "t": "Che li ringrazio e che continueremo a lavorare.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "In bilico c'è solo chi ci sottovaluta.",
+      "t": "Che i campioni cadono, ma si rialzano sempre.",
       "k": 2,
       "w": 0
      }
@@ -253,60 +253,60 @@
   ],
   "Real Madrink": [
    {
-    "q": "Settimi con 10 punti, la metà alta chiesta dal presidente è a tre punti. Ma ventuno gol subiti in otto giornate: cosa succede dietro?",
+    "q": "Settimi con 10 punti, dopo il 2-7 con la Grodah e il 1-2 con la Blues Brothers. Il presidente vi voleva nella metà alta: come si rialza la squadra?",
     "a": [
      {
-      "t": "Dietro sistemiamo tutto: da ora non si passa.",
+      "t": "Ripartiamo dal lavoro: la metà alta è ancora vicina.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Abbiamo preso troppi gol: si lavora sulla difesa.",
+      "t": "Dobbiamo correggere gli errori: due sconfitte di fila fanno male.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Ventuno gol subiti? Almeno ci si diverte.",
+      "t": "Due sconfitte non cancellano quello che abbiamo fatto: ne riparliamo domenica.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Dopo il 2-7 con la Grodah, la trasferta dai Blues Brothers, sesti a un punto da voi e freschi di 7-1. Che partita sarà?",
+    "q": "In casa contro l'Apo team, ottavo con 7 punti e una sola vittoria in stagione. Sulla carta è la partita giusta per ripartire: la sentite così?",
     "a": [
      {
-      "t": "Vinciamo e li scavalchiamo in classifica.",
+      "t": "Sì: in casa nostra i tre punti non devono sfuggire.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "Loro sono in forma: dobbiamo ritrovare compattezza.",
+      "t": "L'Apo team è in difficoltà ma pericoloso: serve attenzione.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Ogni settimana ne segnano sette? Vedremo.",
+      "t": "Facile? Non diciamolo troppo forte: qualcuno ci è già cascato.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia al 44% e nessuna conferenza nelle ultime tre giornate. Dopo il 2-7 in casa, cosa dite ai tifosi?",
+    "q": "Fiducia al 42%, a metà strada. Dopo due battute d'arresto i tifosi chiedono una reazione: che cosa promettete?",
     "a": [
      {
-      "t": "Chiediamo scusa e promettiamo una reazione subito.",
+      "t": "Una reazione vera, a partire da questa giornata.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Abbiamo sbagliato tutti: ripartiamo dal lavoro.",
+      "t": "Lavoro e umiltà: la risposta deve arrivare in campo.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Una serata storta capita anche ai migliori.",
+      "t": "Che chi ci dà per finiti si prepari a ricredersi.",
       "k": 2,
       "w": 0
      }
@@ -315,60 +315,60 @@
   ],
   "stif dc": [
    {
-    "q": "Quinti con 13 punti, in linea con la parte alta chiesta dal presidente. Ma l'1-7 in casa con i Blues Brothers pesa: cosa è successo?",
+    "q": "Sesti con 14 punti, con il 3-3 con la WOA che arriva dopo il 1-7 con la Blues Brothers. Il presidente vuole la parte alta: il pareggio è un segnale?",
     "a": [
      {
-      "t": "Un incidente: la prossima rimettiamo le cose a posto.",
+      "t": "Sì: dopo la caduta abbiamo reagito e la parte alta è vicina.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Una serata da dimenticare: chiediamo scusa ai tifosi.",
+      "t": "Un punto che serve, ma bisogna fare meglio.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Capita a tutti di perdere, a noi capita in grande.",
+      "t": "Il 7-1 è alle spalle: il resto lo vedrete in campo.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Trasferta in casa della WOA, ultima con 4 punti ma campione della scorsa stagione. È la partita giusta per ripartire?",
+    "q": "Trasferta sul campo dell'AFA SELECCION, terza con 15 punti: un solo punto sopra di voi. Un incrocio che vale la parte alta: come lo preparate?",
     "a": [
      {
-      "t": "Ripartiamo da tre punti in casa loro.",
+      "t": "Lo prepariamo per vincere: il sorpasso è a portata.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "I campioni restano campioni: guai a fidarsi della classifica.",
+      "t": "L'AFA è forte: ci servirà attenzione e coraggio.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Campioni? La classifica dice altro.",
+      "t": "Il podio non è una loro proprietà privata.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia della dirigenza al 51% e tre conferenze saltate. Dopo un 1-7 il silenzio basta ancora?",
+    "q": "Fiducia al 49%, esattamente a metà. La stagione della stif dc è fatta di alti e bassi: che cosa serve per dare continuità?",
     "a": [
      {
-      "t": "Ci mettiamo la faccia: vinceremo la prossima.",
+      "t": "Serve fiducia nel gruppo: la continuità arriva dai risultati.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Avete ragione: oggi siamo qui per rispondere.",
+      "t": "Serve più equilibrio: lavoriamo partita dopo partita.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Parliamo poco perché lavoriamo tanto.",
+      "t": "Gli alti ci sono già: i bassi li lasciamo agli altri.",
       "k": 2,
       "w": 0
      }
@@ -377,60 +377,60 @@
   ],
   "Mariana Coneja": [
    {
-    "q": "Primi con 16 punti nonostante il 3-4 in casa con l'Oranje VC, e la Grodah adesso è a un punto. Il primo posto è a rischio?",
+    "q": "Primi con 19 punti, quando il presidente chiedeva solo la parte alta. Siete un punto sopra la Grodah: ormai si parla di titolo?",
     "a": [
      {
-      "t": "Il primo posto è nostro e lo teniamo.",
+      "t": "Sì: siamo lì per vincere e non lo nascondiamo.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Il margine è minimo: serve la massima concentrazione.",
+      "t": "Mancano ancora molte giornate: non guardiamo troppo avanti.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "A rischio? Gli altri ci inseguono da settimane.",
+      "t": "Ne parlano gli altri: noi intanto siamo primi.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "In casa dell'Atletico ma non troppo, nono con 7 punti, che ha appena pareggiato 2-2 con l'Apo team. Partita da non sbagliare?",
+    "q": "In casa con la Blues Brothers, quinta con 14 punti e due vittorie di fila: la rivale più in forma. Come la fermate?",
     "a": [
      {
-      "t": "Non la sbagliamo: tre punti e allunghiamo.",
+      "t": "La fermiamo in casa nostra: i tre punti restano qui.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "In trasferta nessuna partita è facile: massimo rispetto.",
+      "t": "È una squadra in crescita: serve la massima attenzione.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "La capolista non sbaglia due volte di fila.",
+      "t": "Vengano pure: la vetta non si lascia.",
       "k": 2,
-      "w": 1
+      "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia al 66%, la più alta della lega, ma in sala stampa non vi vediamo da tre giornate. La capolista non ha niente da dire?",
+    "q": "Fiducia al 68%, la più alta della lega. Si dice che chi guida senta il peso della pressione: lo sentite?",
     "a": [
      {
-      "t": "Parliamo adesso: questo campionato lo vinciamo noi.",
+      "t": "No: la pressione è un privilegio e la gestiamo bene.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Grazie ai tifosi: il merito è tutto della squadra.",
+      "t": "Un po' sì: per questo restiamo umili e concentrati.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "La classifica parla già abbastanza.",
+      "t": "La pressione la sentono gli inseguitori, non chi comanda.",
       "k": 2,
       "w": 0
      }
@@ -439,60 +439,60 @@
   ],
   "AFA SELECCION": [
    {
-    "q": "Terzi con 14 punti, sul podio come chiede il presidente, a due dalla vetta. È il momento di puntare più in alto?",
+    "q": "Terzi con 15 punti, dove il presidente vi voleva. Come si riparte dopo il 3-3 con l'Oranje VC?",
     "a": [
      {
-      "t": "Il primo posto è a due punti: ce lo andiamo a prendere.",
+      "t": "Si riparte dalla prestazione: il podio è nostro e lo difendiamo.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Il podio è l'obiettivo: pensiamo a difenderlo.",
+      "t": "Un punto buono, ma serve più cattiveria negli ultimi minuti.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Gli altri guardano in alto, noi ci siamo già vicini.",
+      "t": "Il pareggio non basta a chi sogna in grande: vedrete.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Scontro diretto in casa dell'Oranje VC, quarto con i vostri stessi 14 punti e reduce dal 4-3 sul campo della capolista. Chi resta sul podio?",
+    "q": "In casa con la stif dc, sesta con 14 punti: un solo punto sotto di voi. Chi vince allunga verso la vetta. Come la giocate?",
     "a": [
      {
-      "t": "Sul podio restiamo noi: vinciamo in casa loro.",
+      "t": "La giochiamo per vincere: in casa non si sbaglia.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "L'Oranje è in forma: sarà una partita equilibrata.",
+      "t": "La stif dc è un avversario ostico: serve umiltà.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Hanno battuto la prima? Noi siamo un'altra cosa.",
+      "t": "Abbiamo il podio: se la stif lo vuole, venga a prenderselo.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia al 52% e tre conferenze saltate. Dopo il 3-2 alla WOA, cosa promettete ai tifosi per lo scontro diretto?",
+    "q": "Fiducia al 53%, appena sopra la metà. Per il podio servono altri risultati: i tifosi possono sognare qualcosa in più?",
     "a": [
      {
-      "t": "Prometto i tre punti nello scontro diretto.",
+      "t": "Sì: la squadra ha la qualità per puntare più in alto.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Prometto una squadra che lotta su ogni pallone.",
+      "t": "Sognare sì, ma con i piedi per terra.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Promesse? Le facciano gli altri, noi giochiamo.",
+      "t": "Il podio è solo una tappa: il resto lo decidiamo noi.",
       "k": 2,
       "w": 0
      }
@@ -501,60 +501,60 @@
   ],
   "Oranje VC": [
    {
-    "q": "Quarti con 14 punti, dove vi voleva il presidente, dopo il 4-3 sul campo della capolista. Due vittorie di fila: adesso l'obiettivo cambia?",
+    "q": "Quarti con 15 punti, dove il presidente vi voleva, dopo il 3-3 con l'AFA SELECCION. Il podio è a pari punti: l'obiettivo di chiudere tra le prime quattro lo centrate?",
     "a": [
      {
-      "t": "Cambia: con un'altra vittoria saliamo sul podio.",
+      "t": "Lo centriamo, senza dubbi.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "L'obiettivo resta lo stesso: restare tra le prime quattro.",
+      "t": "Un passo alla volta: restiamo tra le prime quattro.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Abbiamo battuto la prima: ditelo a chi non ci credeva.",
+      "t": "Prime quattro? Guardate più in alto.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "In casa arriva l'AFA SELECCION, terza con i vostri stessi 14 punti. Uno scontro diretto per il podio: come lo preparate?",
+    "q": "In casa con la WOA, ultima con 5 punti, già battuta 2-1. Sulla carta è la partita giusta per allungare: attenzione a non sottovalutarla?",
     "a": [
      {
-      "t": "Il podio si decide qui, e resta a casa nostra.",
+      "t": "I tre punti restano a casa, senza storie.",
       "k": 0,
       "w": 1
      },
      {
-      "t": "L'AFA è forte: serve la stessa partita fatta con la capolista.",
+      "t": "WOA è un ottimo avversario: serve attenzione.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Dopo la prima, tocca alla terza.",
+      "t": "Li abbiamo battuti una volta: lo rifacciamo senza fare drammi.",
       "k": 2,
-      "w": 1
+      "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia al 52%. Alla vigilia dell'8ª la promessa ai tifosi è stata mantenuta: alzate l'asticella o restate prudenti?",
+    "q": "Fiducia al 52%, a metà strada. Con una promessa mantenuta, una finita in pareggio e una appena fatta, che cosa dite alla dirigenza?",
     "a": [
      {
-      "t": "Alziamo l'asticella: prometto la terza vittoria di fila.",
+      "t": "Che la squadra va nella direzione giusta e merita fiducia.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Restiamo prudenti: si lavora come la settimana scorsa.",
+      "t": "Ringrazio la dirigenza: lavoreremo sempre per dare il meglio.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Chi dubitava ha visto. Gli altri si godano lo spettacolo.",
+      "t": "Che i risultati parlano, e la prossima promessa è già in campo.",
       "k": 2,
       "w": 0
      }
@@ -563,60 +563,60 @@
   ],
   "Atletico ma non troppo": [
    {
-    "q": "Noni con 7 punti, gli stessi dell'Apo team, e il sesto posto chiesto dal presidente è a quattro. Il 2-2 sul campo dell'Apo è l'inizio della risalita?",
+    "q": "Noni con 7 punti e solo 9 gol segnati, il peggior attacco della lega. Il presidente chiede di salire gradualmente: dopo lo 0-2 con il Mariana Coneja da dove si comincia?",
     "a": [
      {
-      "t": "È l'inizio: da qui risaliamo giornata dopo giornata.",
+      "t": "Dai gol: l'attacco si sblocca e la classifica seguirà.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Un punto alla volta: la risalita è lunga.",
+      "t": "Dal lavoro in settimana: serve pazienza e umiltà.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "Il fondo lo lasciamo volentieri agli altri.",
+      "t": "I gol arriveranno tutti insieme: preparatevi.",
       "k": 2,
       "w": 0
      }
     ]
    },
    {
-    "q": "In casa arriva la capolista Mariana Coneja, battuta 4-3 dall'Oranje VC nell'ultima giornata. Ha mostrato i suoi punti deboli?",
+    "q": "In casa con la Grodah, seconda con 18 punti e il miglior attacco della lega con 27 gol. Contro la squadra più in forma, come ci si difende?",
     "a": [
      {
-      "t": "Li abbiamo visti, e li sfruttiamo noi.",
+      "t": "Con ordine e concentrazione: in casa nostra non passano.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Resta la prima: noi pensiamo a non regalare niente.",
+      "t": "Rispetto totale: la Grodah è in grande forma.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "La capolista ha perso una volta, può perderne due.",
+      "t": "Hanno segnato tanto, ma domenica incontrano una difesa che non si arrende.",
       "k": 2,
-      "w": 1
+      "w": 0
      }
     ]
    },
    {
-    "q": "Fiducia al 39% e nove gol fatti in otto giornate, il dato più basso della lega. Come convincete dirigenza e tifosi?",
+    "q": "Fiducia al 36%, in fondo alla lega. Il presidente chiede una crescita graduale: i tifosi vedono altro. Che risposta date?",
     "a": [
      {
-      "t": "Con i gol: contro la capolista segniamo.",
+      "t": "Che la crescita c'è: i risultati la mostreranno presto.",
       "k": 0,
-      "w": 1
+      "w": 0
      },
      {
-      "t": "Lavorando davanti: dobbiamo creare di più.",
+      "t": "Che hanno ragione a chiedere di più: lavoriamo per dargliela.",
       "k": 1,
       "w": 0
      },
      {
-      "t": "I gol arriveranno quando servono davvero.",
+      "t": "Che la graduale discesa è finita: da qui si sale.",
       "k": 2,
       "w": 0
      }
@@ -624,33 +624,6 @@
    }
   ]
  },
- "giudizi": {
-  "Apo team|8": {
-   "risposte": [
-    {
-     "i": 0,
-     "k": 1,
-     "w": 0,
-     "pubblicabile": true,
-     "nota": "Fiducia nel gruppo e appello al pubblico: tono umile, nessun impegno sul risultato."
-    },
-    {
-     "i": 1,
-     "k": 2,
-     "w": 0,
-     "pubblicabile": false,
-     "nota": "Una frase fuori dalle righe: la redazione non la riporta. La grinta si mostra meglio in campo."
-    },
-    {
-     "i": 2,
-     "k": 0,
-     "w": 0,
-     "pubblicabile": true,
-     "nota": "Ambizione dichiarata con sicurezza: è un obiettivo di stagione, non un impegno sulla partita."
-    }
-   ],
-   "domanda_dopo": "Dopo il 2-2 con l'Atletico ma non troppo, quando tornerete davvero tra le grandi?"
-  }
- },
+ "giudizi": {},
  "controllato": true
 }
