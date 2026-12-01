@@ -1,45 +1,50 @@
 {
- "occhiello": "Campionato · Ottava giornata · Notte Tropicale",
- "titolone": "L'Oranje VC batte 4-3 la capolista Mariana Coneja, The Blues Brothers e Grodah vincono 7-1 e 7-2",
- "sommario": "Malen firma quattro reti nel 7-1 della The Blues Brothers sullo stif dc, la Grodah supera 7-2 la Real Madrink e sale a 15. L'Oranje VC piega 4-3 Mariana Coneja, che resta in testa a 16 ma con un solo punto di vantaggio. L'AFA SELECCION batte 3-2 la WOA con la tripletta di Esposito F.P., pari 2-2 tra Apo team e Atletico ma non troppo.",
- "apertura": "Mariana Coneja resta in vetta a 16 punti, ma la sua corsa si ferma: l'Oranje VC vince 4-3 e sale a 14, agganciando l'AFA SELECCION. Non bastano a Mariana Coneja Woltemade, il migliore in campo con gol e assist, e Pulisic a segno; l'Oranje risponde con i tre assist di Wesley e i gol di Zortea e Frattesi. La Grodah travolge 7-2 la Real Madrink, con la doppietta di Osmajic e i gol di Ramon, McTominay e Da Cunha, e sale al secondo posto a 15. Ancora più netto il 7-1 della The Blues Brothers sullo stif dc: Malen ne segna quattro, a segno anche Zaniolo e Varela. All'AFA SELECCION basta Esposito F.P., autore di tre gol, per battere 3-2 la WOA, che resta ultima a 4. Finisce 2-2 tra Apo team e Atletico ma non troppo: entrambe restano a 7.",
+ "occhiello": "Campionato · Nona giornata",
+ "titolone": "Mariana Coneja batte 2-0 l'Atletico e allunga a 19, la Grodah vince 3-1 e resta a un punto",
+ "sommario": "Mariana Coneja supera 2-0 l'Atletico ma non troppo e sale a 19, ma la Grodah, 3-1 sull'Apo team con la doppietta di Thuram, la segue a 18. Doppio 3-3: Oranje VC e AFA SELECCION chiudono alla pari, così come WOA e stif dc, con Soulè e Douvikas a segno due volte. La The Blues Brothers batte 2-1 la Real Madrink e va a 14.",
+ "apertura": "Mariana Coneja vince 2-0 sull'Atletico ma non troppo e sale a 19 punti: a segno Castro S., mentre il rigore di Sucic P. resta in panchina. All'Atletico non bastano l'assist di Diouf e Kolo Muani viene espulso. La Grodah non molla e batte 3-1 l'Apo team con la doppietta di Thuram, migliore in campo: è seconda a 18. Allo stesso modo la The Blues Brothers supera 2-1 la Real Madrink con Malen, a segno e con un assist, e sale a 14; a Kessiè, tra i Real Madrink, si ferma un rigore. Finisce 3-3 tra Oranje VC e AFA SELECCION, entrambe a 15: Paz N. è il migliore in campo con gol e assist, Elmas e Krstovic a segno, mentre l'Oranje risponde con Martinez L. e i due assist di Zalewski. Pari 3-3 anche tra WOA e stif dc: doppietta di Soulè e gol di Isaksen da una parte, doppietta di Douvikas dall'altra. La WOA sale a 5, ma resta ultima.",
  "commenti": [
-  "L'Oranje VC batte 4-3 la capolista Mariana Coneja. Wesley serve tre assist, Zortea e Frattesi vanno a segno. A Mariana Coneja non bastano Woltemade, migliore in campo con gol e assist, e Pulisic a segno. In panchina restano Zalewski, con due assist, per l'Oranje e Sucic P., con un rigore segnato, per Mariana Coneja.",
-  "Apo team e Atletico ma non troppo chiudono 2-2. Per l'Apo vanno a segno Mora e Ramos G.; l'Atletico risponde con Koopmeiners, entrato dalla panchina, e con il rigore di Kolo Muani.",
-  "La The Blues Brothers travolge 7-1 lo stif dc. Malen segna quattro gol, a segno anche Zaniolo e Varela, che ne firma uno su rigore; Lulli e Cancellieri servono un assist a testa. Allo stif dc non basta la doppietta di Noslin, migliore in campo: De Ketelaere ne segna altri due, ma dalla panchina.",
-  "L'AFA SELECCION supera 3-2 la WOA. Esposito F.P. segna tre gol e Couto serve due assist; Cissè ed Elmas vanno a segno, ma dalla panchina. Alla WOA non bastano Rabiot, migliore in campo con due assist, e Isaksen con un assist.",
-  "La Grodah vince 7-2 sul campo della Real Madrink. Osmajic segna due gol, a segno anche Ramon, McTominay e Da Cunha; Taylor K., Moreira e Thuram servono un assist a testa. Alla Real Madrink restano l'assist di Dimarco e il rigore di Kessiè, che però parte dalla panchina."
+  "Mariana Coneja batte 2-0 l'Atletico ma non troppo. Castro S. va a segno e Carlos Augusto resta ammonito; in panchina resta Sucic P., con un rigore segnato. All'Atletico non bastano l'assist di Diouf e Kolo Muani viene espulso.",
+  "La The Blues Brothers supera 2-1 la Real Madrink. Malen segna e serve un assist, un altro lo firma Zaniolo; in panchina resta Muric, migliore in campo. Alla Real Madrink risponde Adams C., ma Kessiè sbaglia un rigore.",
+  "Oranje VC e AFA SELECCION chiudono 3-3. Paz N. segna e serve un assist, a segno anche Elmas e Krstovic; l'Oranje risponde con Martinez L. e con i due assist di Zalewski e l'assist di Konè M. In panchina resta Stankovic F., migliore in campo.",
+  "La Grodah vince 3-1 sull'Apo team. Thuram segna due gol ed è il migliore in campo. All'Apo team restano l'assist di Mora e i due di Zaccagni, entrato dalla panchina.",
+  "WOA e stif dc finiscono 3-3. Soulè segna due gol e Isaksen uno, entrambi migliori in campo; allo stif dc risponde Douvikas con una doppietta."
  ],
  "numero": {
-  "valore": "14",
-  "testo": "I punti dell'Oranje VC dopo il 4-3 alla capolista: quattro vittorie, due pareggi e due sconfitte in otto giornate."
+  "valore": "19",
+  "testo": "I punti di Mariana Coneja dopo il 2-0 all'Atletico ma non troppo: sei vittorie, un pareggio e due sconfitte in nove giornate, con un solo punto sulla Grodah."
  },
- "premi": "La Grodah è la miglior formazione con 99,5 punti, tre in più della The Blues Brothers. Il cucchiaio di legno va allo stif dc con 68,5 punti. La vittoria più larga nei punti è della The Blues Brothers sullo stif dc: 96,5 a 68,5. La più sofferta è dell'AFA SELECCION sulla WOA: 76 a 73. La più fortunata è ancora dell'AFA SELECCION, che vince con 76; la più sfortunata è di Mariana Coneja, battuta pur con 79.",
- "classifiche": "Mariana Coneja in testa con 16 punti, poi la Grodah a 15. AFA SELECCION e Oranje VC a 14, stif dc a 13, The Blues Brothers a 11, Real Madrink a 10, Apo team e Atletico ma non troppo a 7, WOA ultima a 4.",
+ "premi": "La AFA SELECCION è la miglior formazione con 80,5 punti, mezzo punto più della WOA. Il cucchiaio di legno va all'Atletico ma non troppo con 63,5 punti. La vittoria più larga nei punti è della Grodah sull'Apo team: 78,5 a 70. La più sofferta è della The Blues Brothers sulla Real Madrink: 71,5 a 66. La più fortunata è di Mariana Coneja, che vince con 71; la più sfortunata è dell'Apo team, battuto pur con 70.",
+ "classifiche": "Mariana Coneja in testa con 19 punti, poi la Grodah a 18. AFA SELECCION e Oranje VC a 15, stif dc e The Blues Brothers a 14, Real Madrink a 10, Apo team e Atletico ma non troppo a 7, WOA ultima a 5.",
  "pagelle": {
-  "mariana coneja": "Sconfitta 3-4 con l'Oranje VC: Woltemade, con gol e assist, e Pulisic a segno non bastano. Resta in testa a 16, ma la Grodah è a un punto.",
-  "grodah": "Travolge 7-2 la Real Madrink: doppietta di Osmajic, a segno anche Ramon, McTominay e Da Cunha. Sale al secondo posto a 15.",
-  "afa seleccion": "Batte 3-2 la WOA con la tripletta di Esposito F.P. e i due assist di Couto. Sale a 14. Cissè ed Elmas, a segno, restano in panchina.",
-  "oranje vc": "Batte 4-3 la capolista: Wesley con tre assist, Zortea e Frattesi a segno. Sale a 14 e aggancia l'AFA SELECCION. Zalewski, con due assist, resta in panchina.",
-  "stif dc": "Travolto 7-1 dalla The Blues Brothers: la doppietta di Noslin, migliore in campo, non basta. De Ketelaere segna due gol ma dalla panchina. Cucchiaio di legno con 68,5 punti, scende a 13.",
-  "the blue brothers": "Sette gol allo stif dc: Malen ne segna quattro, a segno anche Zaniolo e Varela. Sale a 11.",
-  "the blues brothers": "Sette gol allo stif dc: Malen ne segna quattro, a segno anche Zaniolo e Varela. Sale a 11.",
-  "real madrink": "Battuta 2-7 dalla Grodah: Dimarco con l'assist, Kessiè segna un rigore ma resta in panchina. Resta a 10.",
-  "apo team": "Pari 2-2 con l'Atletico ma non troppo: Mora e Ramos G. a segno. Resta a 7.",
-  "atletico ma non troppo": "Pari 2-2 con l'Apo team: Koopmeiners, entrato dalla panchina, e Kolo Muani su rigore vanno a segno. Resta a 7.",
-  "woa": "Battuta 3-2 dall'AFA SELECCION: Rabiot, migliore in campo, serve due assist e Isaksen uno. Resta ultima a 4."
+  "mariana coneja": "Batte 2-0 l'Atletico ma non troppo: Castro S. a segno, il rigore di Sucic P. resta in panchina. Sale a 19 e allunga in testa.",
+  "grodah": "Vince 3-1 sull'Apo team con la doppietta di Thuram, migliore in campo. Resta seconda, a 18.",
+  "afa seleccion": "Pari 3-3 con l'Oranje VC: Paz N., con gol e assist, è il migliore in campo; a segno anche Elmas e Krstovic. Sale a 15.",
+  "oranje vc": "Pari 3-3 con l'AFA SELECCION: Martinez L. a segno, due assist di Zalewski e uno di Konè M. Sale a 15. Stankovic F., migliore in campo, resta in panchina.",
+  "stif dc": "Pari 3-3 con la WOA: doppietta di Douvikas. Sale a 14.",
+  "the blue brothers": "Batte 2-1 la Real Madrink: Malen a segno e con un assist, un altro assist di Zaniolo. Sale a 14. Muric, migliore in campo, resta in panchina.",
+  "the blues brothers": "Batte 2-1 la Real Madrink: Malen a segno e con un assist, un altro assist di Zaniolo. Sale a 14. Muric, migliore in campo, resta in panchina.",
+  "real madrink": "Battuta 2-1 dalla The Blues Brothers: Adams C. a segno, ma Kessiè sbaglia un rigore. Resta a 10.",
+  "apo team": "Battuto 3-1 dalla Grodah: Mora con un assist e Zaccagni con due, ma non basta. Resta a 7.",
+  "atletico ma non troppo": "Battuto 2-0 da Mariana Coneja: l'assist di Diouf non basta e Kolo Muani viene espulso. Cucchiaio di legno con 63,5 punti. Resta a 7.",
+  "woa": "Pari 3-3 con lo stif dc: doppietta di Soulè e gol di Isaksen. Sale a 5 ma resta ultima."
  },
  "coro": {
   "squadra": "WOA",
-  "autore": {"nome": "Gufo Professionista", "handle": "@gufo_professionista", "colore": "#7b2cbf", "sigla": "GP"},
-  "testo": "GTA 6 è uscito: a Vice City i colpi riescono al primo tentativo. Alla WOA una sola vittoria in otto giornate, il colpo grosso resta nel piano."
+  "autore": {
+   "nome": "Gufo Professionista",
+   "handle": "@gufo_professionista",
+   "colore": "#7b2cbf",
+   "sigla": "GP"
+  },
+  "testo": "WOA ancora ultima ma a 5 punti: 3-3 con lo stif dc, due gol di Soulè e uno di Isaksen. Il Gufo Professionista aveva previsto un pari, non tre gol a testa. Il calendario non si fida, il gufo nemmeno."
  },
  "bufala": {
-  "titolo": "Colpo a Vice City: la The Blues Brothers si porta via sette gol allo stif dc",
-  "testo": "Secondo indiscrezioni, dopo il 7-1 lo stif dc avrebbe denunciato una rapina in piena regola. La The Blues Brothers avrebbe risposto che era tutto previsto dal piano, auto di fuga compresa, e che Malen ha chiesto solo di tenere il pallone."
+  "titolo": "Doppio 3-3, il tabellone chiede un po' di vittorie",
+  "testo": "Secondo indiscrezioni, dopo i due 3-3 di giornata il tabellone avrebbe protestato: «Quattro squadre, dodici gol e nemmeno un vincitore». Thuram, con la sua doppietta, si sarebbe offerto di giocare in tutte le partite per risolvere la questione."
  },
- "prossima": "Alla nona giornata Mariana Coneja fa visita all'Atletico ma non troppo. Poi The Blues Brothers–Real Madrink, Oranje VC–AFA SELECCION, Grodah–Apo team e WOA–stif dc.",
- "coppa": "Questa settimana la Champions Cup non si gioca. La quinta giornata si disputa insieme alla nona di campionato: nel girone A Apo team–Real Madrink e The Blues Brothers–stif dc, nel girone B Grodah–Oranje VC e AFA SELECCION–Atletico ma non troppo. Riposano Mariana Coneja e WOA. Nel girone B WOA e Atletico ma non troppo sono a 6 punti, AFA SELECCION e Grodah a 4, Oranje VC a 3.",
- "infortunati": "Controllate il bollettino prima di schierare: questa settimana diciotto titolari sono rimasti senza voto, quattro nell'Atletico ma non troppo e tre ciascuno nella The Blues Brothers e nella Real Madrink.",
- "chiusura": "Questa settimana la panchina ha lasciato fuori molti gol: due di De Ketelaere, uno ciascuno per Cissè, Elmas, Sucic P. e Kessiè, più i due assist di Zalewski. Chi prepara bene la panchina, vince. Alla prossima, da Vice City."
+ "prossima": "Alla decima giornata Mariana Coneja ospita The Blues Brothers. Poi Atletico ma non troppo–Grodah, AFA SELECCION–stif dc, Oranje VC–WOA e Real Madrink–Apo team.",
+ "coppa": "La quinta giornata di Champions Cup si è giocata insieme alla nona di campionato. Nel girone A Apo team–Real Madrink è finita 1-1 e The Blues Brothers–stif dc 2-3, mentre Mariana Coneja ha riposato restando prima a 10 punti; stif dc è a 7, The Blues Brothers a 5, Real Madrink a 3, Apo team a 1. Nel girone B Grodah–Oranje VC è finita 3-3 e AFA SELECCION–Atletico ma non troppo 3-0, con la WOA a riposo. AFA SELECCION è a 7, WOA e Atletico ma non troppo a 6, Grodah a 5, Oranje VC a 4. La prossima Champions Cup si gioca insieme all'undicesima di campionato.",
+ "infortunati": "Controllate il bollettino prima di schierare: questa settimana diciotto titolari sono rimasti senza voto, quattro nella WOA e tre nell'Apo team.",
+ "chiusura": "Questa settimana la panchina ha lasciato fuori molti punti: Muric, migliore in campo, per la The Blues Brothers; Stankovic F., migliore in campo, per l'Oranje VC; Sucic P., con un rigore segnato, per Mariana Coneja. Chi prepara bene la panchina, vince. Alla prossima."
 }
