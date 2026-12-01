@@ -6,12 +6,24 @@
       "data": "2026-12-01",
       "tipo": "minore",
       "titolo": "Il calendario in ordine",
-      "messaggio": "🔧 **O Girrr 6.9.3 è online!** Nella Home d'inverno il calendario «Tutto il Girrr» è in ordine: loghi alla stessa altezza e nomi centrati in ogni casella. Il Giro di boa e i bilanci della Carriera ora si aggiornano subito dopo i risultati, insieme a tutto il resto. Buona giornata a tutti! ⚽",
+      "messaggio": "🔧 **O Girrr 6.9.3 è online!** Nella Home d'inverno il calendario «Tutto il Girrr» è in ordine: loghi alla stessa altezza e nomi centrati in ogni casella. Nei risultati del Tabellone la tua partita torna allineata alle altre, in Campionato e in Champions Cup. Il Giro di boa e i bilanci della Carriera ora si aggiornano subito dopo i risultati, insieme a tutto il resto. Buona giornata a tutti! ⚽",
       "novita": [
         {
           "area": "Home",
           "voci": [
             "Nel calendario «Tutto il Girrr» della skin Inverno i loghi stanno alla stessa altezza e i nomi sono centrati in ogni casella."
+          ]
+        },
+        {
+          "area": "Tabellone",
+          "voci": [
+            "Nella skin Inverno il riquadro della tua partita è allineato agli altri nei Risultati, in Campionato e in Champions Cup."
+          ]
+        },
+        {
+          "area": "Campo",
+          "voci": [
+            "In «I numeri del confronto» i nomi delle due squadre sono scritti allo stesso modo, in maiuscolo e più grandi."
           ]
         },
         {
