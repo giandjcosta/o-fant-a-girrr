@@ -124,7 +124,7 @@
         "humanCount": 1,
         "op": "Atletico ma non troppo",
         "opPos": 9,
-        "personaggi": 1,
+        "personaggi": 4,
         "red": 0,
         "score": 24.1,
         "team": "Mariana Coneja",
@@ -166,6 +166,21 @@
       {
         "autore": "Nonno Cesare",
         "motivo": "Nonno Cesare premia la solidità del risultato: 2–0 contro Atletico ma non troppo.",
+        "scelta": "Mariana Coneja"
+      },
+      {
+        "autore": "Statistico Folle",
+        "motivo": "Statistico Folle considera margine, trasferta e posizione dell’avversario: 2–0 contro Atletico ma non troppo.",
+        "scelta": "Mariana Coneja"
+      },
+      {
+        "autore": "Il Romantico del Pallone",
+        "motivo": "Il Romantico del Pallone premia il ritorno alla vittoria: 2–0 contro Atletico ma non troppo.",
+        "scelta": "Mariana Coneja"
+      },
+      {
+        "autore": "Tifoso Arrabbiato",
+        "motivo": "Tifoso Arrabbiato premia una risposta dopo una sconfitta: 2–0 contro Atletico ma non troppo.",
         "scelta": "Mariana Coneja"
       }
     ],
