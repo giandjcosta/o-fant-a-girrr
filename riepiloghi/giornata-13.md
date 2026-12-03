@@ -69,7 +69,7 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Kean | Como | Problema osseo alla gamba destra | Da valutare | In dubbio |
 | Viery | Fiorentina | Infortunio | Metà dicembre | Salta |
 | Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Da valutare | In dubbio |
-| Ostigard | Genoa | Problema fisico che rimane da valutare | Prossimo turno | Salta |
+| Ostigard | Genoa | Problema fisico | Da valutare | In dubbio |
 | Baldanzi | Genoa | Infortunio | Da valutare | In dubbio |
 | Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Da valutare | Salta |
 | Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
