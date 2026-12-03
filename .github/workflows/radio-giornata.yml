@@ -5,7 +5,7 @@ name: Radio della giornata
 # Serve il segreto GEMINI_API_KEY in questo repository. Si può lanciare anche a mano: "subito" salta l'attesa.
 on:
   schedule:
-    - cron: "*/20 * * * *"
+    - cron: "7,27,47 * * * *"  # Claude, 3 dicembre 2026 (7.0): minuti non tondi
   workflow_dispatch:
     inputs:
       subito:

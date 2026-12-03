@@ -5,7 +5,7 @@ name: Premi sponsor della giornata
 # La logica dei premi è quella del Laboratorio (registro o-girrr-registro), con i dati veri di data.json.
 on:
   schedule:
-    - cron: "30 22 * * *"
+    - cron: "27 22 * * *"  # Claude, 3 dicembre 2026 (7.0): minuti non tondi
   workflow_dispatch:
     inputs:
       vai:

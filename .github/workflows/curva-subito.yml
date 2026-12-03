@@ -4,7 +4,7 @@ name: Curva, post quasi subito
 # Ogni evento esce una sola volta. Non fa i calcoli di fine giornata: quelli restano in "Calcoli dopo la giornata".
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    - cron: "2-59/5 * * * *"  # Claude, 3 dicembre 2026 (7.0): minuti non tondi, GitHub ritarda o salta i giri a :00 e :30
   workflow_dispatch:
     inputs:
       solo_segna:

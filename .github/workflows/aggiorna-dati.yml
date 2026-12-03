@@ -3,7 +3,7 @@ name: Aggiorna statistiche e voti
 # e aggiorna data.json del ramo gh-pages solo se c'e' qualcosa di nuovo.
 on:
   schedule:
-    - cron: "30 4 * * *"
+    - cron: "33 4 * * *"  # Claude, 3 dicembre 2026 (7.0): minuti non tondi
     - cron: "20 7-22/3 * * *"
   workflow_dispatch:
   push:
