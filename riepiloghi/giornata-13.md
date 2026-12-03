@@ -1,6 +1,6 @@
 # Riepilogo giornata 13 di Serie A
 
-Lega O FANT A GIRRR. Dati aggiornati al 2026-12-02.
+Lega O FANT A GIRRR. Dati aggiornati al 2026-12-03.
 
 ## Partite della giornata
 
@@ -62,7 +62,7 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 
 | Giocatore | Squadra | Motivo | Rientro | Giornata |
 |---|---|---|---|---|
-| Raspadori | Atalanta | Sovraccarico al flessore della coscia destra | Da valutare | In dubbio |
+| Raspadori | Atalanta | Infortunio | Seconda metà di dicembre | Salta |
 | Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
 | Holm | Bologna | Problema al tendine della coscia destra | Fine febbraio | Salta |
 | Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | In dubbio |
@@ -77,13 +77,13 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
 | Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
 | Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
-| Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
-| Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
+| Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
 | Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
-| Tavares N. | Lazio | Infortunio | Metà dicembre | Salta |
-| Bartesaghi | Milan | Infortunio | Da valutare | In dubbio |
-| Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
+| Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
+| Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
+| Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
+| Bartesaghi | Milan | Infortunio | Da valutare | In dubbio |
 | Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
 | Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
 | Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
@@ -138,9 +138,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 |---|---|---|---|---|
 | Ghedjemis | Frosinone | Titolare | Parma (C) | 76 |
 | Robinson J. | Monza | Titolare | Roma (T) | 73 |
-| Lontani | Parma | Panchina | Frosinone (T) | 50 |
-| N'Dri | Lecce | Panchina | Atalanta (C) | 44 |
-| Fatah | Lecce | Titolare | Atalanta (C) | 41 |
+| Lontani | Parma | Riserva, ballottaggio | Frosinone (T) | 50 |
+| N'Dri | Lecce | Titolare, ballottaggio | Atalanta (C) | 44 |
+| Fatah | Lecce | Riserva, ballottaggio | Atalanta (C) | 41 |
 
 ## Correzioni da controllare
 
