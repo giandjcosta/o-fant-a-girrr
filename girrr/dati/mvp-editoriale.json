@@ -118,6 +118,20 @@
     "chiusa": null,
     "classifica": [
       {
+        "away": false,
+        "gf": 3,
+        "gs": 1,
+        "humanCount": 1,
+        "op": "Apo team",
+        "opPos": 8,
+        "personaggi": 2,
+        "red": 1,
+        "score": 23.2,
+        "team": "Grodah",
+        "total": 50.0,
+        "umani": 0
+      },
+      {
         "away": true,
         "gf": 2,
         "gs": 0,
@@ -128,22 +142,8 @@
         "red": 0,
         "score": 24.1,
         "team": "Mariana Coneja",
-        "total": 60.0,
-        "umani": 1
-      },
-      {
-        "away": false,
-        "gf": 3,
-        "gs": 1,
-        "humanCount": 1,
-        "op": "Apo team",
-        "opPos": 8,
-        "personaggi": 0,
-        "red": 1,
-        "score": 23.2,
-        "team": "Grodah",
         "total": 40.0,
-        "umani": 0
+        "umani": 1
       },
       {
         "away": false,
@@ -152,11 +152,11 @@
         "humanCount": 1,
         "op": "Real Madrink",
         "opPos": 7,
-        "personaggi": 0,
+        "personaggi": 2,
         "red": 0,
         "score": 12.3,
         "team": "The Blue brothers",
-        "total": 0.0,
+        "total": 10.0,
         "umani": 0
       }
     ],
@@ -182,6 +182,26 @@
         "autore": "Tifoso Arrabbiato",
         "motivo": "Tifoso Arrabbiato premia una risposta dopo una sconfitta: 2–0 contro Atletico ma non troppo.",
         "scelta": "Mariana Coneja"
+      },
+      {
+        "autore": "Telecronista Stanco",
+        "motivo": "Telecronista Stanco premia i gol della vincitrice, poi la trasferta: 3–1 contro Apo team.",
+        "scelta": "Grodah"
+      },
+      {
+        "autore": "Il Complottista",
+        "motivo": "Il Complottista sospetta delle vittorie di misura, più sono sofferte e più ci crede: 2–1 contro Real Madrink.",
+        "scelta": "The Blue brothers"
+      },
+      {
+        "autore": "Gufo Professionista",
+        "motivo": "Gufo Professionista premia chi ha battuto l’avversaria più in alto in classifica: 2–1 contro Real Madrink.",
+        "scelta": "The Blue brothers"
+      },
+      {
+        "autore": "Il Mago della Cabala",
+        "motivo": "Il Mago della Cabala segue i numeri: premia la partita con più gol: 3–1 contro Apo team.",
+        "scelta": "Grodah"
       }
     ],
     "personaggi_totali": 11,
