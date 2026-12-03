@@ -62,20 +62,20 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 
 | Giocatore | Squadra | Motivo | Rientro | Giornata |
 |---|---|---|---|---|
-| Raspadori | Atalanta | Infortunio | Seconda metà di dicembre | Salta |
 | Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
+| Raspadori | Atalanta | Infortunio | Seconda metà di dicembre | Salta |
 | Holm | Bologna | Problema al tendine della coscia destra | Fine febbraio | Salta |
 | Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | In dubbio |
 | Kean | Como | Problema osseo alla gamba destra | Da valutare | In dubbio |
 | Viery | Fiorentina | Infortunio | Metà dicembre | Salta |
 | Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Da valutare | In dubbio |
-| Ostigard | Genoa | Problema fisico | Da valutare | In dubbio |
 | Baldanzi | Genoa | Infortunio | Da valutare | In dubbio |
 | Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Da valutare | Salta |
-| Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
+| Ostigard | Genoa | Problema fisico | Da valutare | In dubbio |
 | Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Metà dicembre | Salta |
-| Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
+| Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
 | Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
+| Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
 | Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
 | Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
 | Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
@@ -83,20 +83,19 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
 | Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
-| Bartesaghi | Milan | Infortunio | Da valutare | In dubbio |
-| Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
-| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
+| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
 | Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
 | Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Seconda metà di dicembre | Salta |
-| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
+| Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
+| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
 | Romero D. | Parma | Lussazione acromion-claveare della spalla destra | Metà dicembre | Salta |
 | Rensch | Roma | Lesione di primo grado dell'adduttore lungo di | Seconda metà di dicembre | Salta |
 | Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Da valutare | Salta |
-| Belghali | Torino | Infiammazione al ginocchio e fuori causa sabato | Prossimo turno | Salta |
-| Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
 | Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
-| Davis K. | Udinese | Noie muscolari all'adduttore e | Da valutare | In dubbio |
+| Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
+| Belghali | Torino | Infiammazione al ginocchio e fuori causa sabato | Prossimo turno | Salta |
 | Gueye | Udinese | Problema alla caviglia a fine settembre | Fine gennaio | Salta |
+| Davis K. | Udinese | Noie muscolari all'adduttore e | Da valutare | In dubbio |
 
 ## Migliori svincolati
 
