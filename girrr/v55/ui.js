@@ -115,7 +115,7 @@ function home(){
  summary.insertAdjacentHTML('beforeend','<span class="v55-disclosure-label"></span><span class="v55-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>');
  var body=document.createElement('div');body.className='v55-dashboard-body';
  Array.from(panel.children).forEach(function(child){if(child!==live)body.append(child)});
- dashboard.append(summary,body);panel.append(dashboard);
+ dashboard.append(summary,body);panel.append(dashboard,live);   /* 6.9.5 (Gianluca, 1° dicembre): prima il titolo «La tua lega, oggi», poi le notifiche */
  function stato(){summary.querySelector('.v55-disclosure-label').textContent=dashboard.open?'Chiudi riepilogo':'Apri riepilogo'}
  stato();dashboard.addEventListener('toggle',function(){stato();set('home-open',dashboard.open)});
  teamPicker('v53team',function(t){
