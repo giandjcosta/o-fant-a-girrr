@@ -6,19 +6,13 @@
       "data": "2026-12-03",
       "tipo": "minore",
       "titolo": "La Home d'inverno in ordine",
-      "messaggio": "🔧 **O Girrr 6.9.5 è online!** In Home «La tua lega, oggi» si apre con il suo titolo e subito sotto trovi le notifiche. Con la skin Inverno la Home cambia ordine: dopo l'avviso arrivano Leghe Fantacalcio, «La tua lega, oggi», la tua squadra e il Giornale, poi l'ultima giornata e tutto il resto. Nel Campo la tua partita torna a brillare d'oro anche sotto la neve. Nella Classifica del Tabellone, dal computer, il nome della squadra si sottolinea quando ci passi sopra. Lo stesso ordine della Home vale per la grafica Notte Tropicale dello Spogliatoio. Buona giornata a tutti! ⚽",
+      "messaggio": "🔧 **O Girrr 6.9.5 è online!** In Home «La tua lega, oggi» si apre con il suo titolo e subito sotto trovi le notifiche. Con la skin Inverno la Home cambia ordine: dopo l'avviso arrivano Leghe Fantacalcio, «La tua lega, oggi», la tua squadra e il Giornale, poi l'ultima giornata e tutto il resto. Nella Classifica del Tabellone, dal computer, il nome della squadra si sottolinea quando ci passi sopra. Lo stesso ordine della Home vale per la grafica Notte Tropicale dello Spogliatoio. Buona giornata a tutti! ⚽",
       "novita": [
         {
           "area": "Home",
           "voci": [
             "«La tua lega, oggi» mostra prima il titolo e poi le notifiche, nelle grafiche Lega e Stadio.",
             "Con la skin Inverno l'ordine è avviso della versione, Leghe Fantacalcio, «La tua lega, oggi», la tua squadra, Giornale, ultima giornata, «Tutto il Girrr» e Curva."
-          ]
-        },
-        {
-          "area": "Campo",
-          "voci": [
-            "Con le skin Inverno e Notte Tropicale la tua partita ha di nuovo il bordo oro anche quando ne stai guardando un'altra."
           ]
         },
         {
