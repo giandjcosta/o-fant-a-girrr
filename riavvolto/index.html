@@ -549,7 +549,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   // ---------- Motore delle storie ----------
   var palco = document.getElementById('palco'), box = document.getElementById('schede'), barre = document.getElementById('barre'), piede = document.getElementById('piede');
   var ANTEPRIME = {};
-  fetch('brani/anteprime.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ANTEPRIME = j; if (ora >= 0 && !audio) { var m = momento; momento = ''; musica(m); } }).catch(function () {});
+  fetch('brani/anteprime.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ANTEPRIME = j; if (ora >= 0 && !audio) rimusica(); }).catch(function () {});
   var brano = document.getElementById('brano'), branoNome = document.getElementById('brano-nome');
   var schede = [], ora = -1, t0 = 0, fermo = false, partito = false, muto = false, audio = null, momento = '', resto = 0;
   // Il tuo Riavvolto è quello della squadra del tuo codice (Gianluca, 4 dicembre): niente scelta, niente squadra ricordata a parte.
@@ -577,17 +577,20 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
       var i = document.createElement('i'); i.appendChild(document.createElement('b')); barre.appendChild(i);
       return s;
     });
+    // Ogni storia ha sempre lo stesso brano, anche andando avanti e indietro (Gianluca, 4 dicembre): dentro un momento
+    // ogni brano copre due storie di fila, poi tocca al successivo.
+    var conta = {};
+    schede.forEach(function (s) { var k = branoDi(s), i = conta[k] = (conta[k] || 0) + 1, v = BRANI[k], l = Array.isArray(v) ? v.length : v ? 1 : 0; s.dataset.brano = l ? Math.floor((i - 1) / 2) % l : 0; });
   }
-  var giro = {}, storieBrano = 0;   // a che brano è arrivata ogni parte; per quante storie suona quello di adesso
-  // Una canzone per storia, mai due nella stessa (Gianluca, 4 dicembre): il brano cambia solo quando cambia la storia.
-  // Uno stesso brano dura al massimo due storie, o meno se l'anteprima finirebbe prima della fine della storia.
-  function musica(m) {
-    if (m !== momento) { momento = m; storieBrano = 1; suona(m, giro[m] || 0); return; }
-    var c = inCorso; storieBrano++;
-    if (!c || c.l.length < 2) return;
-    var resta = (lettore.duration || 30) - lettore.currentTime;
-    if (storieBrano > 2 || resta * 1000 < durata) { storieBrano = 1; giro[m] = (c.n + 1) % c.l.length; suona(m, giro[m]); }
+  // Una canzone per storia, mai due nella stessa: il brano cambia solo quando cambia la storia e solo se la nuova ne ha un altro.
+  var branoOra = '';
+  function musica(m, n) {
+    var k = m + '#' + (n || 0);
+    if (k === branoOra) return;
+    branoOra = k; momento = m; suona(m, n || 0);
   }
+  // Rimette il brano della storia di adesso (dopo il caricamento delle anteprime, la musica riaccesa, la partenza).
+  function rimusica() { branoOra = ''; var s = schede[ora]; if (s) musica(branoDi(s), +s.dataset.brano); }
   // Un lettore solo per tutto il Riavvolto (4 dicembre, segnalazione di Gianluca): su iPhone Safari un audio parte senza un tocco
   // solo se quel lettore è già partito una volta con un tocco. Con un lettore nuovo per ogni brano, le storie che vanno avanti
   // da sole restavano mute; così il primo tocco lo sblocca e i cambi di brano dopo funzionano anche senza toccare.
@@ -639,7 +642,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     // Tempo per leggere con calma (Gianluca, 4 dicembre): circa 3 parole al secondo, da 8 a 16 secondi.
     durata = Math.min(16000, Math.max(DURATA, 3000 + s.textContent.split(/\s+/).length * 330));
     t0 = performance.now(); resto = 0;
-    musica(branoDi(s));
+    musica(branoDi(s), +s.dataset.brano);
     // Cambiare storia toglie la pausa (anche quella messa da Condividi): prima la storia restava ferma e il brano girava
     // sempre uguale (segnalazione di Gianluca, 4 dicembre).
     if (fermo) pausa(false);
@@ -668,7 +671,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   var nLega = 0;   // la parte personale (o l'invito a entrare) comincia dopo le storie della lega
   function costruisci() { var l = lega(); nLega = squadra ? l.length : l.length - 1; monta(l.concat(squadra ? tue(squadra) : [])); }
 
-  function parti() { partito = true; momento = ''; vai(1); }
+  function parti() { partito = true; branoOra = ''; vai(1); }
 
   // Tocchi: destra avanti, sinistra indietro, tenere premuto mette in pausa.
   var tenuto = false, timer = 0, giu = false;
@@ -694,7 +697,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     var a = b.dataset.azione;
     if (a === 'parti') parti();
     else if (a === 'mia') { partito = true; vai(nLega); }
-    else if (a === 'capo') { momento = ''; vai(1); }
+    else if (a === 'capo') { branoOra = ''; vai(1); }
     else if (a === 'prima') vai(ora - 1);
     else if (a === 'dopo') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
     else if (a === 'storia') condividiStoria();
@@ -755,7 +758,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   bSuono.addEventListener('click', function () {
     muto = !muto; segnaSuono();
     try { localStorage.setItem('riavvolto-muto', muto ? '1' : '0'); } catch (x) {}
-    var m = momento; momento = ''; if (muto) { if (audio) { audio.pause(); audio = null; } brano.classList.remove('si'); momento = m; } else musica(m);
+    if (muto) { if (audio) { audio.pause(); audio = null; } brano.classList.remove('si'); branoOra = ''; } else rimusica();
   });
   var avviso = document.getElementById('avviso');
   function dici(t) { avviso.textContent = t; avviso.classList.add('si'); setTimeout(function () { avviso.classList.remove('si'); }, 2400); }
