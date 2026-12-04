@@ -2,6 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<script src="../nomi.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Girrr Riavvolto 2026</title>
 <meta name="description" content="La stagione di O Fant A Girrr riavvolta: partite, Derby, Curva, mercato e il Girrr di ogni squadra.">
@@ -580,9 +581,11 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
       return s;
     });
     // Ogni storia ha sempre lo stesso brano, anche andando avanti e indietro (Gianluca, 4 dicembre): dentro un momento
-    // ogni brano copre due storie di fila, poi tocca al successivo.
-    var conta = {};
-    schede.forEach(function (s) { var k = branoDi(s), i = conta[k] = (conta[k] || 0) + 1, v = BRANI[k], l = Array.isArray(v) ? v.length : v ? 1 : 0; s.dataset.brano = l ? Math.floor((i - 1) / 2) % l : 0; });
+    // le storie del momento si dividono in blocchi di fila, uno per brano: un brano non torna dopo l'altro
+    // (prima andava a giro ogni due storie e alla quinta della Curva tornava DtMF; Gianluca, 4 dicembre).
+    var tot = {}, conta = {};
+    schede.forEach(function (s) { var k = branoDi(s); tot[k] = (tot[k] || 0) + 1; });
+    schede.forEach(function (s) { var k = branoDi(s), i = conta[k] = (conta[k] || 0) + 1, v = BRANI[k], l = Array.isArray(v) ? v.length : v ? 1 : 0; s.dataset.brano = l ? Math.floor((i - 1) * Math.min(l, tot[k]) / tot[k]) : 0; });
   }
   // Una canzone per storia, mai due nella stessa: il brano cambia solo quando cambia la storia e solo se la nuova ne ha un altro.
   var branoOra = '';
@@ -643,7 +646,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     [].forEach.call(s.querySelectorAll('[data-conta]'), function (c) { if (!calmo) conta(c); });
     // Tempo per leggere con calma (Gianluca, 4 dicembre): circa 3 parole al secondo, da 8 a 16 secondi.
     durata = Math.min(16000, Math.max(DURATA, 3000 + s.textContent.split(/\s+/).length * 330));
-    t0 = performance.now(); resto = 0;
+    t0 = arrivo = performance.now(); resto = 0;
     musica(branoDi(s), +s.dataset.brano);
     // Cambiare storia toglie la pausa (anche quella messa da Condividi): prima la storia restava ferma e il brano girava
     // sempre uguale (segnalazione di Gianluca, 4 dicembre).
@@ -705,6 +708,12 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     else if (!schede[ora].dataset.scegli) vai(ora + 1);
   });
   palco.addEventListener('pointercancel', function () { giu = false; clearTimeout(timer); if (lascia()) return; if (tenuto) pausa(false); });
+  // Sull'ultima storia i bottoni («Da capo», «Vai alla Home») stanno dove si tocca per andare avanti: un tocco di troppo
+  // appena arrivati li premeva e il Riavvolto ripartiva o tornava alla Home (Gianluca, 4 dicembre). Per 1,5 secondi non rispondono.
+  var arrivo = 0;
+  palco.addEventListener('click', function (ev) {
+    if (ora === schede.length - 1 && performance.now() - arrivo < 1500 && ev.target.closest('.scheda button, .scheda a')) { ev.preventDefault(); ev.stopImmediatePropagation(); }
+  }, true);
   palco.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b || !D) return;
     var a = b.dataset.azione;
