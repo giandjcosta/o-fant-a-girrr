@@ -227,6 +227,9 @@ def riepilogo_squadra(nome):
 def in_html(md):
     """Trasforma il riepilogo in una pagina leggibile dal telefono, da condividere con un link."""
     import html
+    # Nome mostrato (come nomi.js e pdf_settimana.py): la chiave in data.json resta «The Blue brothers».
+    for vecchio, nuovo in (("Blue brothers", "Blues Brothers"), ("Blue Brothers", "Blues Brothers"), ("BLUE BROTHERS", "BLUES BROTHERS")):
+        md = md.replace(vecchio, nuovo)
     righe, out, in_lista, in_tab = md.split("\n"), [], False, False
 
     def chiudi():
