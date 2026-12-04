@@ -62,8 +62,8 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 
 | Giocatore | Squadra | Motivo | Rientro | Giornata |
 |---|---|---|---|---|
-| Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
 | Raspadori | Atalanta | Infortunio | Seconda metà di dicembre | Salta |
+| Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
 | Holm | Bologna | Problema al tendine della coscia destra | Fine febbraio | Salta |
 | Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | In dubbio |
 | Kean | Como | Problema osseo alla gamba destra | Da valutare | In dubbio |
@@ -71,30 +71,30 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Da valutare | In dubbio |
 | Ostigard | Genoa | Problema fisico | Da valutare | In dubbio |
 | Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Da valutare | Salta |
+| Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
 | Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Metà dicembre | Salta |
 | Bisseck | Inter | Fastidio alla caviglia | Da valutare | In dubbio |
-| Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
-| Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
 | Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
+| Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
 | Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
-| Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
 | Marusic | Lazio | Fastidio muscolare alla gamba | Inizio gennaio | Salta |
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
+| Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
+| Tiago Gabriel | Lecce | Noie fisiche e non figura tra i | Da valutare | In dubbio |
 | Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
-| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
+| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
+| De Bruyne | Napoli | Affaticamento muscolare alla gamba e fuori contro | Da valutare | In dubbio |
+| Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
 | Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
 | Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Seconda metà di dicembre | Salta |
-| Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
-| De Bruyne | Napoli | Affaticamento muscolare alla gamba e fuori contro | Da valutare | In dubbio |
-| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
-| Romero D. | Parma | Lussazione acromion-claveare della spalla destra | Metà dicembre | Salta |
+| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
 | Rensch | Roma | Lesione di primo grado dell'adduttore lungo di | Seconda metà di dicembre | Salta |
 | Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Da valutare | Salta |
-| Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
 | Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
+| Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
+| Davis K. | Udinese | Lesione al bicipite femorale destro | Inizio gennaio | Salta |
 | Gueye | Udinese | Problema alla caviglia a fine settembre | Fine gennaio | Salta |
-| Davis K. | Udinese | Noie muscolari all'adduttore e | Da valutare | In dubbio |
 
 ## Migliori svincolati
 
@@ -105,9 +105,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Perri | Torino | Titolare | Lazio (C) | 56 |
-| Tornqvist | Monza | Titolare | Roma (T) | 35 |
+| Tornqvist | Monza | Titolare, ballottaggio | Roma (T) | 35 |
 | Daffara | Parma | Titolare | Frosinone (T) | 28 |
-| Thiam | Monza | Panchina | Roma (T) | 28 |
+| Thiam | Monza | Riserva, ballottaggio | Roma (T) | 28 |
 | Happonen | Bologna | Fuori | Venezia (T) | 15 |
 
 ### Difensori
