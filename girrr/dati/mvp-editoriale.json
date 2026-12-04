@@ -121,42 +121,42 @@
         "away": false,
         "gf": 3,
         "gs": 1,
-        "humanCount": 1,
+        "humanCount": 2,
         "op": "Apo team",
         "opPos": 8,
-        "personaggi": 2,
+        "personaggi": 3,
         "red": 1,
         "score": 23.2,
         "team": "Grodah",
-        "total": 48.0,
+        "total": 50.90909090909091,
         "umani": 0
       },
       {
         "away": true,
         "gf": 2,
         "gs": 0,
-        "humanCount": 1,
+        "humanCount": 2,
         "op": "Atletico ma non troppo",
         "opPos": 9,
         "personaggi": 6,
         "red": 0,
         "score": 24.1,
         "team": "Mariana Coneja",
-        "total": 44.0,
-        "umani": 1
+        "total": 41.81818181818182,
+        "umani": 2
       },
       {
         "away": false,
         "gf": 2,
         "gs": 1,
-        "humanCount": 1,
+        "humanCount": 2,
         "op": "Real Madrink",
         "opPos": 7,
         "personaggi": 2,
         "red": 0,
         "score": 12.3,
         "team": "The Blue brothers",
-        "total": 8.0,
+        "total": 7.2727272727272725,
         "umani": 0
       }
     ],
@@ -212,6 +212,11 @@
         "autore": "Arbitro in Pensione",
         "motivo": "Arbitro in Pensione premia il risultato più netto, poi la porta più pulita: 2–0 contro Atletico ma non troppo.",
         "scelta": "Mariana Coneja"
+      },
+      {
+        "autore": "Klaus Pünktlich",
+        "motivo": "Klaus Pünktlich premia l’ordine: vittoria in casa con pochi gol subiti: 3–1 contro Apo team.",
+        "scelta": "Grodah"
       }
     ],
     "personaggi_totali": 11,
