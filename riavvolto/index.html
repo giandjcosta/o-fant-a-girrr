@@ -646,7 +646,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     [].forEach.call(s.querySelectorAll('[data-conta]'), function (c) { if (!calmo) conta(c); });
     // Tempo per leggere con calma (Gianluca, 4 dicembre): circa 3 parole al secondo, da 8 a 16 secondi.
     durata = Math.min(16000, Math.max(DURATA, 3000 + s.textContent.split(/\s+/).length * 330));
-    t0 = arrivo = performance.now(); resto = 0;
+    t0 = performance.now(); resto = 0;
     musica(branoDi(s), +s.dataset.brano);
     // Cambiare storia toglie la pausa (anche quella messa da Condividi): prima la storia restava ferma e il brano girava
     // sempre uguale (segnalazione di Gianluca, 4 dicembre).
@@ -705,15 +705,9 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     if (!partito) { parti(); return; }
     var r = palco.getBoundingClientRect();
     if (ev.clientX - r.left < r.width / 3) vai(ora - 1);
-    else if (!schede[ora].dataset.scegli) vai(ora + 1);
+    else avanti();
   });
   palco.addEventListener('pointercancel', function () { giu = false; clearTimeout(timer); if (lascia()) return; if (tenuto) pausa(false); });
-  // Sull'ultima storia i bottoni («Da capo», «Vai alla Home») stanno dove si tocca per andare avanti: un tocco di troppo
-  // appena arrivati li premeva e il Riavvolto ripartiva o tornava alla Home (Gianluca, 4 dicembre). Per 1,5 secondi non rispondono.
-  var arrivo = 0;
-  palco.addEventListener('click', function (ev) {
-    if (ora === schede.length - 1 && performance.now() - arrivo < 1500 && ev.target.closest('.scheda button, .scheda a')) { ev.preventDefault(); ev.stopImmediatePropagation(); }
-  }, true);
   palco.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b || !D) return;
     var a = b.dataset.azione;
@@ -721,13 +715,13 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     else if (a === 'mia') { partito = true; vai(nLega); }
     else if (a === 'capo') { branoOra = ''; vai(1); }
     else if (a === 'prima') vai(ora - 1);
-    else if (a === 'dopo') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
+    else if (a === 'dopo') { if (!partito) parti(); else avanti(); }
     else if (a === 'storia') condividiStoria();
     else if (a === 'breve') breve();
   });
   document.addEventListener('keydown', function (ev) {
     if (!D) return;
-    if (ev.key === 'ArrowRight') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
+    if (ev.key === 'ArrowRight') { if (!partito) parti(); else avanti(); }
     else if (ev.key === 'ArrowLeft') vai(ora - 1);
     else if (ev.key === ' ' && !ev.target.closest('button')) { ev.preventDefault(); pausa(!fermo); }
     else if (ev.key === 'Escape') chiudi();
@@ -741,6 +735,8 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     return r.indexOf(location.origin + '/') === 0 && /\/girrr\/[^/]*$/.test(r.split(/[?#]/)[0]) ? r : new URL('../girrr/index.html', location.href).href;
   }
   var chiuso = false;
+  // Avanti dopo l'ultima storia chiude il Riavvolto, come le storie di Instagram e Spotify (Gianluca, 4 dicembre).
+  function avanti() { if (ora === schede.length - 1) chiudi(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
   function chiudi() { if (chiuso) return; chiuso = true; pausa(true); location.replace(casa()); }
   document.getElementById('chiudi').addEventListener('click', chiudi);
   // Scorrere in su o in giù: la storia si stringe in un cerchio attorno al dito e scivola via; lasciando prima di metà strada torna com'era.
