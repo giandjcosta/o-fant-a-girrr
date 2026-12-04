@@ -1,6 +1,6 @@
 # Riepilogo giornata 13 di Serie A
 
-Lega O FANT A GIRRR. Dati aggiornati al 2026-12-03.
+Lega O FANT A GIRRR. Dati aggiornati al 2026-12-04.
 
 ## Partite della giornata
 
@@ -78,7 +78,7 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
 | Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
 | Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
-| Marusic | Lazio | Fastidio muscolare alla gamba | Da valutare | Salta |
+| Marusic | Lazio | Fastidio muscolare alla gamba | Inizio gennaio | Salta |
 | Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
@@ -93,7 +93,6 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Da valutare | Salta |
 | Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
 | Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
-| Belghali | Torino | Infiammazione al ginocchio e fuori causa sabato | Prossimo turno | Salta |
 | Gueye | Udinese | Problema alla caviglia a fine settembre | Fine gennaio | Salta |
 | Davis K. | Udinese | Noie muscolari all'adduttore e | Da valutare | In dubbio |
 
