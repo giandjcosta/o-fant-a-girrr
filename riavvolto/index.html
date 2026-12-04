@@ -1,0 +1,890 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Girrr Riavvolto 2026</title>
+<meta name="description" content="La stagione di O Fant A Girrr riavvolta: partite, Derby, Curva, mercato e il Girrr di ogni squadra.">
+<meta property="og:title" content="Girrr Riavvolto 2026">
+<meta property="og:description" content="Riavvolgiamo il Girrr: la stagione fin qui e il Girrr della tua squadra.">
+<meta property="og:image" content="../assets/loghi/scudo-lega.png">
+<meta name="theme-color" content="#121016">
+<link rel="icon" href="../assets/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Lobster&family=Unbounded:wght@700;900&family=Inter:wght@500;800&display=swap" rel="stylesheet">
+<!-- Girrr Riavvolto (Claude, 4 dicembre 2026): la stagione fin qui a schede, come le storie, con una parte per ogni squadra
+     e l'immagine da condividere. Grafica: aure al neon, scritte larghe, liste numerate e schede inclinate dei riepiloghi
+     musicali di fine anno, con scudi, loghi, Giornale e colori della lega (rosso Lega, oro Stadio, azzurro Champions Cup).
+     Numeri: dati.json, scritto da genera.py dai file pubblicati del sito (mai a mano).
+     Testi e foto della Curva, delle conferenze e dei Derby: dei ragazzi (Supabase, sola lettura), scelti a mano qui sotto.
+     Brani (Gianluca, 4 dicembre): uno per la parte della lega e fino a tre per squadra, dall'anteprima di Spotify (codice
+     del link in BRANI, «sp») oppure da brani/<nome>.mp3 (vedi brani/LEGGIMI.md); si suona solo un brano scritto in BRANI. -->
+<style>
+:root{--rosso:#d62839;--oro:#ffd166;--azzurro:#3d8bff;--notte:#121016;--lime:#cdf564;--viola:#7b2ff7;--rosa:#f573a0;--arancio:#ff8a1f;--ciano:#4cd7f6;--crema:#fff6e5;
+  --t:'Inter',system-ui,sans-serif;--w:'Unbounded','Arial Black',system-ui,sans-serif;--n:'Anton',Impact,'Arial Narrow',sans-serif;--l:'Lobster',Georgia,cursive}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflow:hidden;-webkit-tap-highlight-color:transparent}
+.palco{position:relative;width:100%;max-width:480px;height:100dvh;margin:0 auto;overflow:hidden;background:var(--notte);touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:background-color .5s ease}
+@media (min-width:600px){.palco{height:min(100dvh,860px);top:50%;transform:translateY(-50%);border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}}
+.palco::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.13;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
+.barre{position:absolute;z-index:6;top:max(10px,env(safe-area-inset-top));left:10px;right:10px;display:flex;gap:3px}
+.barre i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.28);overflow:hidden}
+.barre i b{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+.testa{position:absolute;z-index:6;top:calc(max(10px,env(safe-area-inset-top)) + 12px);left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:800 12px var(--t);letter-spacing:.04em}
+.testa .logo{display:flex;align-items:center;gap:6px;flex:none}
+.testa .logo img{width:24px;height:24px;object-fit:contain}
+.testa button{background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:999px;width:36px;height:36px;font-size:15px;cursor:pointer;}
+.testa .tasti{display:flex;gap:6px;flex:none}
+.brano{display:none;min-width:0;align-items:center;gap:7px;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.55);;font:500 12px var(--t);white-space:nowrap;overflow:hidden}
+.brano.si{display:flex}
+.brano b{font-weight:800}
+.brano span:last-child{overflow:hidden;text-overflow:ellipsis}
+.brano .eq{display:flex;gap:2px;align-items:flex-end;height:12px;flex:none}
+.brano .eq i{width:3px;background:currentColor;animation:eq .8s ease-in-out infinite alternate}
+.brano .eq i:nth-child(2){animation-delay:-.3s}.brano .eq i:nth-child(3){animation-delay:-.6s}
+@keyframes eq{from{height:3px}to{height:12px}}
+.scheda{position:absolute;inset:0;padding:84px 24px 76px;display:flex;flex-direction:column;justify-content:center;gap:14px;opacity:0;visibility:hidden;transition:opacity .6s cubic-bezier(.22,.61,.36,1),visibility 0s linear .6s;overflow:hidden}
+.scheda.su{opacity:1;visibility:visible;transition:opacity .6s cubic-bezier(.22,.61,.36,1)}
+.scheda>*{position:relative;z-index:2}
+.scheda.chiara{color:#15110a}
+.centro{text-align:center;align-items:center}
+.freccia{display:none}
+/* Con il mouse (PC, TV) frecce ai lati per andare avanti e indietro; sul telefono si tocca a destra o a sinistra */
+@media (hover:hover) and (pointer:fine){
+  .freccia{display:grid;place-items:center;position:absolute;z-index:6;top:50%;width:40px;height:40px;margin-top:-20px;border:0;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;font:700 20px/1 var(--t);cursor:pointer;opacity:.55;transition:opacity .32s cubic-bezier(.22,.61,.36,1)}
+  .freccia:hover,.freccia:focus-visible{opacity:1}
+  .freccia.prima{left:8px}.freccia.dopo{right:8px}
+}
+.piede{position:absolute;z-index:6;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));display:flex;justify-content:center;gap:8px;pointer-events:none}
+.piede button+button{background:rgba(0,0,0,.55);color:#fff;box-shadow:inset 0 0 0 2px #fff;}
+.piede button{pointer-events:auto;border:0;border-radius:999px;background:#fff;color:#121016;font:800 14px var(--t);padding:11px 20px;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+/* Aure al neon che respirano dietro le schede */
+.aura{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.aura i{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;filter:blur(46px);opacity:.85}
+.su .aura i{animation:deriva 9s ease-in-out infinite alternate}
+.su .aura i:nth-child(2){animation-duration:11s;animation-direction:alternate-reverse}
+.su .aura i:nth-child(3){animation-duration:13s}
+@keyframes deriva{from{transform:translate(0,0) scale(1)}to{transform:translate(12%,8%) scale(1.25)}}
+/* Loghi della lega che fluttuano come gli oggetti 3D */
+.vola{position:absolute;z-index:1;pointer-events:none;filter:drop-shadow(0 18px 26px rgba(0,0,0,.55))}
+.su .vola{animation:galleggia 5s ease-in-out infinite alternate}
+.su .vola:nth-of-type(2n){animation-duration:6.5s;animation-delay:-2s}
+@keyframes galleggia{from{transform:translateY(-8px) rotate(var(--r,0deg))}to{transform:translateY(10px) rotate(calc(var(--r,0deg) + 6deg))}}
+.orbita{position:absolute;z-index:1;border-radius:50%;border:2px solid;pointer-events:none}
+.su .orbita{animation:gira 22s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.stella{position:absolute;z-index:1;font-size:22px;pointer-events:none}
+.su .stella{animation:brilla 1.6s ease-in-out infinite alternate}
+@keyframes brilla{from{opacity:.35;transform:scale(.7)}to{opacity:1;transform:scale(1.15)}}
+/* Ingressi calmi e senza rimbalzo, con la curva dello STANDARD (Gianluca, 4 dicembre: storie da leggere con calma) */
+.su .entra{animation:entra .8s cubic-bezier(.22,.61,.36,1) both}
+.su .entra:nth-child(2){animation-delay:.25s}.su .entra:nth-child(3){animation-delay:.5s}.su .entra:nth-child(4){animation-delay:.75s}.su .entra:nth-child(5){animation-delay:1s}.su .entra:nth-child(6){animation-delay:1.25s}.su .entra:nth-child(7){animation-delay:1.5s}.su .entra:nth-child(8){animation-delay:1.75s}
+@keyframes entra{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.su .zum{animation:zum .9s cubic-bezier(.22,.61,.36,1) .25s both}
+@keyframes zum{from{opacity:0;transform:scale(.7) rotate(calc(var(--r,0deg) - 4deg))}to{opacity:1;transform:rotate(var(--r,0deg))}}
+.su .parole span{display:inline-block;animation:entra .7s cubic-bezier(.22,.61,.36,1) both}
+.occhiello{font:800 12px var(--t);letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.occhiello::before{content:"";width:22px;height:3px;border-radius:2px;background:currentColor;flex:none}
+.centro .occhiello::before{display:none}
+.largo{font:900 clamp(24px,7.6vw,36px)/1.08 var(--w);letter-spacing:-.02em}
+.gigante{font:400 clamp(56px,19vw,96px)/.9 var(--n);text-transform:uppercase;letter-spacing:-.01em;overflow-wrap:anywhere}
+.anno{background:linear-gradient(90deg,var(--lime),#6ef0a2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.titolo{font:900 clamp(26px,8.4vw,40px)/1.02 var(--w);letter-spacing:-.025em;overflow-wrap:anywhere}
+.corsivo{font:400 clamp(28px,9vw,42px)/1.1 var(--l)}
+.numero{font:900 clamp(78px,26vw,138px)/.95 var(--w);letter-spacing:-.05em}
+.numero.medio{font-size:clamp(64px,21vw,112px)}
+.luce{color:var(--lime);text-shadow:0 0 28px rgba(205,245,100,.55),0 0 2px rgba(205,245,100,.9)}
+.testo{font:500 clamp(16px,4.6vw,19px)/1.4 var(--t)}
+.testo b{font-weight:800}
+.piccolo{font:500 13px/1.4 var(--t);opacity:.8}
+.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.tre div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 4px}
+.chiara .tre div{background:rgba(0,0,0,.08);border-color:rgba(0,0,0,.12)}
+.tre strong{display:block;font:900 clamp(26px,8vw,36px)/1.1 var(--w)}
+.tre span{font:800 10.5px var(--t);text-transform:uppercase;letter-spacing:.06em}
+/* Liste numerate con le righe, come i «più ascoltati» */
+.top{list-style:none;padding:0;border-top:1.5px solid currentColor}
+.top li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1.5px solid;border-color:inherit;min-width:0}
+.top li em{font:500 22px var(--t);font-style:normal;min-width:22px}
+.top li span{flex:1;min-width:0;font:900 clamp(17px,5.4vw,24px)/1.15 var(--w);letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top li small{font:900 clamp(15px,4.6vw,20px) var(--w);white-space:nowrap}
+.top li:first-child span{font-size:clamp(22px,7vw,32px);color:#fff}
+.top li:first-child small{color:#fff}
+.top.fitta li{padding:5px 0}.top.fitta li span{font-size:clamp(14px,4.3vw,18px)}.top.fitta li:first-child span{font-size:clamp(17px,5.4vw,24px)}.top.fitta li em{font-size:16px}
+.top li.tua span,.top li.tua small{color:var(--lime)!important}
+/* Strisce colorate come la top 5 degli artisti */
+.strisce{list-style:none;padding:0;display:flex;flex-direction:column;gap:3px}
+.strisce li{display:flex;align-items:center;gap:10px;padding:5px 12px;color:#15110a;font:900 clamp(15px,4.6vw,19px) var(--w);letter-spacing:-.02em}
+.strisce li em{font:400 30px/1 var(--n);font-style:normal;width:20px}
+.strisce li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.post{background:var(--crema);color:#1a1a1a;border-radius:18px;padding:13px 15px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.post .chi{font:800 12px var(--t);text-transform:uppercase;letter-spacing:.06em;color:var(--rosso);display:flex;justify-content:space-between;gap:8px}
+.post .chi time{color:#777;font-weight:500;text-transform:none;letter-spacing:0;white-space:nowrap}
+.post p{font:500 clamp(15px,4.4vw,17px)/1.35 var(--t);margin-top:6px;white-space:pre-line}
+.post.risposta{margin-left:22px;background:#fff;border-radius:18px 18px 18px 4px}
+.post.sx{transform:rotate(-1.5deg)}.post.dx{transform:rotate(1.2deg)}
+.risultato{display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:11px 14px}
+.risultato span{font:800 14px/1.2 var(--t);flex:1;min-width:0}
+.risultato span:last-child{text-align:right}
+.risultato strong{font:900 30px/1 var(--w);white-space:nowrap;letter-spacing:-.03em}
+.risultato span.noi{color:var(--lime)}
+.bottone{appearance:none;border:0;border-radius:999px;padding:13px 20px;font:800 15px var(--t);cursor:pointer;background:var(--lime);color:#121016}
+.bottone.vuoto{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.bottone:focus-visible,.squadre button:focus-visible,.testa button:focus-visible,.piede button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+.riga{display:flex;gap:8px;flex-wrap:wrap}
+.centro .riga{justify-content:center}
+/* Cornice a stella per immagini e stemmi */
+.scoppio{position:relative;display:grid;place-items:center;margin:0 auto;width:min(62vw,260px);aspect-ratio:1}
+.scoppio>.s{position:absolute;inset:0}
+.scoppio>img,.scoppio>.dentro{position:relative;width:58%;height:58%;object-fit:contain}
+.scoppio>.dentro{display:grid;place-items:center;border-radius:50%;font:400 clamp(40px,14vw,70px) var(--n);color:#15110a}
+.su .scoppio>.s{animation:gira 30s linear infinite}
+/* Collage di foto inclinate */
+.collage{position:relative;height:min(52vh,380px)}
+.collage figure{position:absolute;width:56%;background:#fff;padding:6px 6px 8px;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.45);transform:rotate(var(--r))}
+.collage img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.collage figcaption{color:#121016;font:800 11px/1.25 var(--t);padding-top:5px}
+.copertine{position:relative;width:100%;height:min(48vh,340px)}
+.copertine img{position:absolute;left:50%;top:50%;width:42%;border-radius:4px;box-shadow:0 12px 30px rgba(0,0,0,.5);transform:translate(-50%,-50%) rotate(var(--r)) translateX(var(--x))}
+.su .copertine img{animation:ventaglio 1s cubic-bezier(.22,.61,.36,1) both;animation-delay:var(--d)}
+@keyframes ventaglio{from{opacity:0;transform:translate(-50%,-30%) rotate(0deg)}to{opacity:1}}
+/* Schede inclinate e sovrapposte, come la personalità */
+.mazzo{position:relative;padding:16px}
+.mazzo::before,.mazzo::after{content:"";position:absolute;inset:6px;border-radius:24px;z-index:-1}
+.mazzo::before{background:var(--viola);transform:rotate(-6deg)}
+.mazzo::after{background:var(--oro);transform:rotate(4deg)}
+.tipo{background:var(--rosa);color:#15110a;border-radius:24px;padding:20px 18px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.tipo .titolo{font-size:clamp(24px,7.6vw,34px);margin-top:4px}
+.tipo p:not(.titolo){font:500 15px/1.4 var(--t);margin-top:8px}
+.pillole{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}
+.pillole span{border:2px solid #15110a;border-radius:999px;padding:3px 10px;font:800 12px var(--t)}
+.squadre{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.squadre button{display:flex;align-items:center;gap:8px;min-width:0;padding:8px;border:1px solid rgba(255,255,255,.14);border-radius:14px;background:rgba(255,255,255,.08);color:#fff;font:800 13px/1.15 var(--t);text-align:left;cursor:pointer;transition:background .2s}
+.squadre button span:last-child{min-width:0;overflow-wrap:anywhere}
+.squadre button[aria-pressed="true"]{background:var(--lime);color:#121016}
+.stemma{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font:400 15px var(--n);color:#15110a;box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
+/* Riepilogo finale, come la scheda da condividere */
+.finale{background:#121016;color:#fff;border-radius:22px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.finale .scoppio{grid-column:1/-1;width:min(40vw,150px)}
+.finale h4{font:800 12px var(--t);opacity:.75;margin-bottom:3px}
+.finale ol{list-style:none;padding:0;font:800 13px/1.45 var(--t)}
+.finale ol li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.finale ol b{display:inline-block;width:14px;opacity:.7}
+.finale .grande{font:900 clamp(16px,5vw,22px)/1.1 var(--w);letter-spacing:-.02em;overflow-wrap:anywhere}
+.finale .firma{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;font:800 10px var(--t);letter-spacing:.08em;text-transform:uppercase;opacity:.85;border-top:1px solid rgba(255,255,255,.15);padding-top:8px}
+.finale .firma img{width:22px;height:22px;object-fit:contain}
+.avviso{position:absolute;z-index:7;left:50%;bottom:76px;transform:translateX(-50%);background:#fff;color:#121016;font:800 13px var(--t);padding:10px 16px;border-radius:999px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:90%;text-align:center}
+.avviso.si{opacity:1}
+.pausa .su *{animation-play-state:paused!important}
+/* Telefoni bassi (iPhone SE): tutto più compatto, così nessuna scheda esce dallo schermo */
+@media (max-height:700px){
+  .scheda{padding:64px 18px 58px;gap:8px}
+  .post{padding:8px 11px;border-radius:14px}.post p{font-size:13.5px;margin-top:3px}.post .chi{font-size:10.5px}
+  .post.risposta{margin-left:16px}
+  .numero{font-size:clamp(60px,20vw,104px)}.numero.medio{font-size:clamp(52px,17vw,90px)}.titolo{font-size:clamp(22px,7vw,32px)}.gigante{font-size:clamp(46px,15vw,76px)}
+  .testo{font-size:14.5px}.largo{font-size:clamp(20px,6.4vw,28px)}
+  .top li{padding:6px 0}.top.fitta li{padding:3px 0}.top li em{font-size:17px}
+  .risultato{padding:7px 12px}.risultato strong{font-size:24px}
+  .tre div{padding:7px 4px}.tre strong{font-size:24px}.squadre button{padding:5px 6px}.stemma{width:28px;height:28px;font-size:13px}
+  .scoppio{width:min(46vw,180px)}.collage{height:min(48vh,300px)}.copertine{height:min(40vh,240px)}
+  .finale{padding:12px;gap:6px 12px}.finale .scoppio{width:96px}.finale ol{font-size:12px;line-height:1.35}.tipo{padding:14px}.tipo p:not(.titolo){font-size:14px}
+  .piede button{padding:8px 16px;font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){
+  .su .aura i,.su .vola,.su .orbita,.su .stella,.su .entra,.su .zum,.su .parole span,.brano .eq i,.su .scoppio>.s,.su .copertine img{animation:none!important}
+  .scheda,.palco{transition:none}
+}
+/* Cambio di pagina con la stessa dissolvenza del sito (girrr/v55/ui.css), niente con «riduci movimento» */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,.61,.36,1)}}
+</style>
+</head>
+<body>
+<main class="palco" id="palco" aria-roledescription="storie" aria-label="Girrr Riavvolto">
+  <div class="barre" id="barre" aria-hidden="true"></div>
+  <div class="testa">
+    <span class="logo"><img src="../assets/loghi/scudo-lega.png" alt="">Riavvolto</span>
+    <p class="brano" id="brano" aria-live="polite"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span id="brano-nome"></span></p>
+    <span class="tasti">
+      <button type="button" id="suono" aria-label="Musica accesa" aria-pressed="true">♪</button>
+      <button type="button" id="ferma" aria-label="Metti in pausa" aria-pressed="false">❚❚</button>
+      <button type="button" id="chiudi" aria-label="Chiudi e torna alla Home">✕</button>
+    </span>
+  </div>
+  <div id="schede"></div>
+  <button type="button" class="freccia prima" data-azione="prima" aria-label="Storia precedente">‹</button>
+  <button type="button" class="freccia dopo" data-azione="dopo" aria-label="Storia successiva">›</button>
+  <div class="piede" id="piede" hidden><button type="button" data-azione="storia">Condividi la storia</button><button type="button" data-azione="breve">In breve</button></div>
+  <p class="avviso" id="avviso" role="status"></p>
+</main>
+<script>
+(function () {
+  'use strict';
+  // Brani (Gianluca, 4-5 dicembre): 'lega' per la parte di tutti, e volendo un brano per un momento della lega
+  // (per esempio 'derby' o 'coppa', anche da stadio); per ogni squadra uno o più brani, divisi sulle sue 7 storie.
+  // File: brani/<nome in minuscolo>.mp3, e per il secondo brano di una squadra brani/<squadra>-2.mp3 (vedi brani/LEGGIMI.md).
+  // «nome» = «Titolo · Artista», «da» = secondo da cui partire. Finché un brano non è scritto qui, silenzio e nessun file chiesto.
+  // «sp» = codice del link Spotify (open.spotify.com/track/<codice>), Gianluca 4 dicembre: suona l'anteprima di Spotify
+  // (20-30 secondi, il pezzo lo sceglie Spotify), senza account e senza lettore. Gli indirizzi delle anteprime li scrive
+  // brani/anteprime.py in brani/anteprime.json; se un brano non ha l'anteprima, quella parte resta in silenzio.
+  var BRANI = {
+    lega: [{ nome: 'Baianá · Bakermat', sp: '780be5fB7823aHG06mwTat' },                // scelta da Gianluca, 4 dicembre
+      { nome: 'OSSESSIONE · Samurai Jay e Vito Salamanca', sp: '63sQFPGkKfzcK5qEZVefpu' }], // la hit del 2026: il fantacalcio è un'ossessione
+    derby: [{ nome: 'Freed From Desire · Gala', sp: '3u5N55tHf7hXATSQrjBh2q' },
+      { nome: 'Send Them Off! · Bastille', sp: '5AAU5Ov1CEesKwWS2uzQji' }],                        // mandali a casa           // il coro da stadio
+    coppa: { nome: 'We Are the Champions · Queen', sp: '0saBeiGcu2dECTvAknHPzL' },       // la Coppa
+    // Un brano per momento della lega (Gianluca, 4 dicembre: GTA VI, funk brasiliano, Bad Bunny, rock, stadio): l'anteprima
+    // dura quanto le 2-5 storie del momento, così non si ripete. I momenti senza riga usano il brano della lega.
+    gol: [{ nome: 'Gol · Sfera Ebbasta e Guè', sp: '1F4ARcz5U9kgtcjpcYNzTH' },                     // Gianluca, 4 dicembre
+      { nome: 'Ô Neymar · Mc Jajau e Mc Rose da Treta', sp: '6dLPCX6BM0ek83zTjrnw86' }],           // funk brasiliano per 197 gol
+    curva: [{ nome: 'DtMF · Bad Bunny', sp: '3sK8wGT43QFpWrvNQsrQya' },                              // «Debí tirar más fotos»: le foto della Curva
+      { nome: 'Sorry Scusa Lo Siento · Pinguini Tattici Nucleari', sp: '6Y1SibRCnVlbaa7dS8slzr' }],  // le scuse dopo gli sfottò
+    conferenze: { nome: 'Che fastidio! · Ditonellapiaga', sp: '1k3pzheXrbtHgvvOsQeMkU' },           // le polemiche in conferenza
+    mercato: { nome: 'Si Es Trucho Es Trucho · Axel Rulay, Farruko ed El Alfa', sp: '79TmKWcU3YfyqkmE34pCRr' }, // gli affari veri e quelli finti
+    serie: { nome: 'We Will Rock You · Queen', sp: '2ELSVi4kwWOXgxiIC592tJ' },                       // rock da stadio
+    vetta: { nome: 'Started From the Bottom · Drake', sp: '3dgQqOiQ9fCKVhNOedd2lf' },              // partiti dal basso, arrivati in cima
+    finale: { nome: 'Starting From Zero · Justice e Michael McDonald', sp: '171rxWDjFvjPeFjSHF4WS5' }, // GTA VI: si riparte da zero
+    'Mariana Coneja': [                                                                           // la capolista che comanda
+      { nome: 'MONACO · Bad Bunny', sp: '4MjDJD8cW7iVeWInc2Bdyj' },
+      { nome: 'The Final Countdown · Europe', sp: '3MrRksHupTVEQ7YbA0FsZK' }],             // conto alla rovescia per il titolo
+    'Grodah': [                                                                                   // il Bomber, tre Derby su tre
+      { nome: 'Gasolina · Daddy Yankee', sp: '5YoITs1m0q8UOQ4AW7N5ga' },
+      { nome: 'Paint The Town Red · Doja Cat', sp: '4dHRp03oxqJQfjGU8ECo7v' },          // la città colorata dopo i Derby
+      { nome: 'La Copa de la Vida · Ricky Martin', sp: '5PrGG8gAKXl4bi1odVla7l' }],
+    'AFA SELECCION': [                                                                            // «Vamos muchachos» e lo 0-6
+      { nome: 'Bzrp Music Sessions #52 · Bizarrap e Quevedo', sp: '2tTmW7RDtMQtBk7m2rYeSw' },
+      { nome: 'Muchachos, esta noche me emborracho · La Mosca Tsé-Tsé', sp: '0tKdc5LRn5omaRRJJQ5wlh' },
+      { nome: 'Live Is Life · Opus', sp: '5luOvrlnzfvJQdQjrScVj4' }],                              // il riscaldamento di Maradona
+    'Oranje VC': [                                                                                // il Rimontista, quattro partite senza perdere
+      { nome: "Don't Stop Me Now · Queen", sp: '1NHWG8zxSEypSRF3UufrnO' },
+      { nome: 'Unstoppable · Sia', sp: '1yvMUkIOTeUNtNWlWRgANS' },
+      { nome: 'Seven Nation Army · The White Stripes', sp: '3dPQuX8Gs42Y7b454ybpMR' }],
+    'stif dc': [                                                                                  // l'Ammazzagrandi
+      { nome: 'Thunderstruck · AC/DC', sp: '57bgtoPSgt236HzfBOd8kj' },
+      { nome: 'Song 2 · Blur', sp: '3GfOAdcoc3X5GPiiXmpBjK' }],
+    'The Blue brothers': [                                                                        // il Muro, e i Derby
+      { nome: 'Blue (Da Ba Dee) · Eiffel 65', sp: '7lMIJ4EFWRVoAIPDpeGyM3' },
+      { nome: "Un'estate italiana · Gianna Nannini ed Edoardo Bennato", sp: '50jCUPNEHtmLfK6PQzcnOH' }],
+    'Real Madrink': [                                                                             // il Diplomatico, il nome dice tutto
+      { nome: 'Pepas · Farruko', sp: '5fwSHlTEWpluwOM0Sxnh5k' },
+      { nome: 'Hala Madrid y nada más · RedOne', sp: '5pIy4qzGJmEElPppFxSN8W' }],
+    'Apo team': [                                                                                 // il Megafono della Curva
+      { nome: '100 MESSAGGI · Lazza', sp: '5bXgMzxuNymWhpwkgvYn4O' },
+      { nome: 'Vorrei ma non posto · J-Ax e Fedez', sp: '3SGYnEhg1vUHVlGnGdS6ed' },
+      { nome: 'Waka Waka · Shakira', sp: '6bNB5gxFX6Q87DbQWb8OWZ' }],
+    'Atletico ma non troppo': [                                                                   // l'Animale da Coppa
+      { nome: 'ZITTI E BUONI · Måneskin', sp: '776AftMmFFAWUIEAb3lHhw' },
+      { nome: 'Nessun dorma · Luciano Pavarotti', sp: '1ntATsEazvDV1jw3iiZlID' }],
+    'WOA': [                                                                                      // lo Spettacolo: ultimo, ma tanti gol
+      { nome: 'DÉSOLÉE · ANNA', sp: '2bT6QX29M7GLSuTDSirwaS' },                                   // per l'ultimo in classifica (Gianluca)
+      { nome: 'The Show Must Go On · Queen', sp: '4GHk8YtewHGbk6HsVJ0mcT' }],
+  };
+  // Chiave del brano di una scheda: 'derby', 'lega' oppure 'Grodah#1' (secondo brano della squadra).
+  // I brani di una parte suonano in fila: quando un'anteprima finisce parte la successiva (Gianluca, 4 dicembre: così non si ripete).
+  function lista(k) { var v = BRANI[k]; return !v ? [] : Array.isArray(v) ? v : [v]; }
+  function fileBrano(k, n) { return 'brani/' + slug(k) + (n ? '-' + (n + 1) : '') + '.mp3'; }
+  function branoDi(s) { var m = s.dataset.momento; return m === 'tuo' ? squadra : BRANI[m] ? m : 'lega'; }
+  var A = '../assets/loghi/', G = '../riepiloghi/copertine/';
+  // Testi scritti dai ragazzi in Curva e in conferenza (Supabase, letti il 4 dicembre 2026). Niente parolacce né scommesse.
+  var CURVA = {
+    'The Blue brothers': { n: 23, frase: 'Non ho dormito la notte pensando a Bobby Malen', quando: '12 ottobre' },
+    'Apo team': { n: 30, frase: "Qua l'allenamento rischia di non arrivare al panettone se continua così", quando: '13 ottobre', conf: 'Se non dovessimo vincere questa giornata probabilmente salterà qualche testa.' },
+    'Oranje VC': { n: 20, frase: 'Il responsabile del kit giura fosse pronta già da settembre (Il responsabile dei kit ero io).', quando: '12 ottobre', conf: 'Chi non crede in noi può restare a casa.' },
+    'AFA SELECCION': { n: 3, frase: 'Vamos muchachosss', quando: '13 ottobre' },
+    'Grodah': { n: 2, frase: 'Daje', quando: '28 ottobre' },
+    'stif dc': { n: 1, frase: 'Disastro oranje vc', quando: '15 ottobre' }
+  };
+  var FOTO = { 'Apo team': 'foto/premio-de-bruyne.jpg', 'Oranje VC': 'foto/maglia-oranje.jpg' };
+  // Il «tipo di allenatore» di ogni squadra: un primato vero, preso dai numeri, e tre etichette.
+  var TIPI = {
+    'Mariana Coneja': ['Il Re della giornata', function (s) { return 'Miglior punteggio della giornata ' + s.migliore.length + ' volte su ' + D.alla_giornata + '. Nessuno come te.'; }, function (s) { return ['Capolista', s.punti + ' punti', 'Imbattuta in Coppa']; }],
+    'Grodah': ['Il Bomber', function (s) { return s.bilancio.gol_fatti + ' gol, miglior attacco della lega. E nei Derby ' + s.derby.vittorie + ' su ' + s.derby.giocate + '.'; }, function (s) { return [s.bilancio.gol_fatti + ' gol', 'Re del Derby', '2-7 in trasferta']; }],
+    'AFA SELECCION': ["L'Artificiere", function (s) { return 'La goleada più netta in trasferta, 0-6 all\'Atletico ma non troppo, e ' + s.migliore.length + ' volte miglior punteggio della giornata.'; }, function () { return ['0-6', 'Vamos', 'Krstovic']; }],
+    'Oranje VC': ['Il Rimontista', function (s) { var i = s.serie.imbattibilita; return 'Imbattuta dalla ' + i.dalla + 'ª alla ' + i.alla + 'ª: ' + i.partite + ' partite di fila senza sconfitte.'; }, function () { return ['In rimonta', 'Maglia nuova', 'Frattesi']; }],
+    'stif dc': ["L'Ammazzagrandi", function () { return 'È andata a vincere 1-4 in casa della capolista Mariana Coneja, alla 5ª. Chiedete a loro.'; }, function () { return ['1-4 alla capolista', 'Noslin', 'Imbattuta 4 volte']; }],
+    'The Blue brothers': ['Il Muro', function (s) { return 'Solo ' + s.bilancio.gol_subiti + ' gol subiti: la miglior difesa della lega. Ma quando parte, parte: 1-7 in casa dello stif dc.'; }, function (s) { return [s.bilancio.gol_subiti + ' gol subiti', '1-7', 'Bobby Malen']; }],
+    'Real Madrink': ['Il Diplomatico', function (s) { return (s.bilancio.pareggi + s.coppa.pareggi) + ' pareggi tra Campionato (' + s.bilancio.pareggi + ') e Champions Cup (' + s.coppa.pareggi + '). Nessuno ne ha fatti di più.'; }, function (s) { return [(s.bilancio.pareggi + s.coppa.pareggi) + ' pareggi', 'Pace', 'Politano']; }],
+    'Apo team': ['Il Megafono', function () { return CURVA['Apo team'].n + ' messaggi in Curva, più di tutti, e una conferenza stampa a settimana. Non si sta mai zitti.'; }, function () { return ['30 messaggi', 'Conferenze', 'Mercato']; }],
+    'Atletico ma non troppo': ["L'Animale da Coppa", function (s) { return 'In Champions Cup ' + s.coppa.punti + ' punti in ' + s.coppa.giocate + ' partite. In Campionato ' + s.punti + ' in ' + s.bilancio.giocate + '. La Coppa è un\'altra storia.'; }, function (s) { return [s.coppa.punti + ' punti in Coppa', 'Kolo Muani', 'Coppa']; }],
+    'WOA': ['Lo Spettacolo', function (s) { return (s.bilancio.gol_fatti + s.bilancio.gol_subiti) + ' gol nelle sue partite (' + s.bilancio.gol_fatti + ' fatti, ' + s.bilancio.gol_subiti + ' subiti): con WOA non ci si annoia mai.'; }, function (s) { return [(s.bilancio.gol_fatti + s.bilancio.gol_subiti) + ' gol visti', 'Isaksen', 'Show']; }]
+  };
+  // Una riga in più sul giocatore top, solo dove c'è una storia vera dietro.
+  var GIOCATORE = {
+    'The Blue brothers': function (g) { return g.some(function (x) { return x.nome === 'Malen'; }) ? 'E sul podio c\'è Malen. Bobby, ti abbiamo sottovalutato.' : ''; },
+    'Apo team': function (g) { return g[0].nome === 'Mora' ? 'Mora, arrivato a ottobre insieme a Raspadori, è già il numero uno.' : ''; },
+    'Oranje VC': function (g) { return g.some(function (x) { return x.nome === 'Frattesi'; }) ? 'Frattesi, il colpo del mercato di ottobre, è già sul podio.' : ''; }
+  };
+  var COLORI = ['#d62839', '#ffd166', '#cdf564', '#3d8bff', '#f573a0', '#7b2ff7', '#ff8a1f', '#00c2a8', '#f4f1e8', '#4cd7f6'];
+  var CHIARI = { '#ffd166': 1, '#cdf564': 1, '#f4f1e8': 1, '#4cd7f6': 1, '#00c2a8': 1, '#ff8a1f': 1, '#f573a0': 1 };
+  var STRISCE = ['#f573a0', '#1ed760', '#ff8a1f', '#e6f53c', '#ffffff'];
+  var RUOLI = { P: 'Portiere', D: 'Difensore', C: 'Centrocampista', A: 'Attaccante' };
+  var DURATA = 8000, durata = DURATA;
+  var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var D = null, squadra = '';
+
+  function e(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function num(x) { return Number(x).toLocaleString('it-IT', { maximumFractionDigits: 1 }); }
+  function slug(t) { return String(t).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
+  function volte(n) { return n === 1 ? '1 volta' : n + ' volte'; }
+  function colore(t) { return COLORI[Object.keys(D.squadre).sort().indexOf(t) % COLORI.length]; }
+  function iniziali(t) { var p = t.replace(/[^A-Za-zÀ-ÿ ]/g, '').split(/\s+/).filter(Boolean); return (p.length > 1 ? p[0][0] + p[1][0] : p[0].slice(0, 2)).toUpperCase(); }
+  function stemma(t) { return '<span class="stemma" style="background:' + colore(t) + '" aria-hidden="true">' + e(iniziali(t)) + '</span>'; }
+  function aura(a, b, c) { return '<div class="aura" aria-hidden="true"><i style="background:' + a + ';left:-30%;top:-25%"></i><i style="background:' + b + ';right:-35%;bottom:-20%"></i>' + (c ? '<i style="background:' + c + ';left:10%;bottom:30%;width:55%"></i>' : '') + '</div>'; }
+  function vola(src, css, r) { return '<img class="vola" src="' + src + '" alt="" style="' + css + ';--r:' + (r || 0) + 'deg">'; }
+  function stelle(lista) { return lista.map(function (s) { return '<i class="stella" aria-hidden="true" style="' + s[0] + ';color:' + s[1] + ';animation-delay:' + (s[2] || 0) + 's">✦</i>'; }).join(''); }
+  // Poligono a punte (cornice a stella), in percentuale
+  function punte(n, dentro, ruota) {
+    var p = [];
+    for (var i = 0; i < n * 2; i++) { var r = i % 2 ? dentro : 50, a = (i / (n * 2)) * Math.PI * 2 + (ruota || 0); p.push((50 + r * Math.cos(a)).toFixed(1) + '% ' + (50 + r * Math.sin(a)).toFixed(1) + '%'); }
+    return 'polygon(' + p.join(',') + ')';
+  }
+  function scoppio(dentro, c1, c2, c3) {
+    return '<div class="scoppio zum">' +
+      '<i class="s" style="background:' + c1 + ';clip-path:' + punte(14, 34) + '"></i>' +
+      '<i class="s" style="background:' + c2 + ';clip-path:' + punte(10, 30, .3) + ';inset:9%"></i>' +
+      '<i class="s" style="background:' + c3 + ';clip-path:' + punte(8, 33, .1) + ';inset:20%"></i>' + dentro + '</div>';
+  }
+  function post(chi, quando, testo, cls) { return '<div class="post ' + (cls || 'entra') + '"><p class="chi">' + e(chi) + (quando ? ' <time>' + e(quando) + '</time>' : '') + '</p><p>' + e(testo) + '</p></div>'; }
+  function risultato(p, noi) {
+    var c = p.squadra_casa, t = p.squadra_trasferta;
+    return '<div class="risultato entra"><span class="' + (c === noi ? 'noi' : '') + '">' + e(c) + '</span><strong>' + e(p.risultato) + '</strong><span class="' + (t === noi ? 'noi' : '') + '">' + e(t) + '</span></div>';
+  }
+  function parole(t) { return t.split(' ').map(function (w, i) { return '<span style="animation-delay:' + (0.2 + i * 0.15) + 's">' + e(w) + '</span>'; }).join(' '); }
+  function top(righe, cls, colore) {
+    return '<ol class="top entra ' + (cls || '') + '" style="color:' + (colore || '#fff') + '">' + righe.map(function (r, i) {
+      return '<li' + (r[2] ? ' class="tua"' : '') + '><em>' + (i + 1) + '</em><span>' + e(r[0]) + '</span><small>' + e(r[1]) + '</small></li>';
+    }).join('') + '</ol>';
+  }
+
+  // ---------- Le schede della lega ----------
+  function lega() {
+    var g = D.generale, capo = D.squadre[g.capolista], a = g.attacco.squadre[0], d = g.difesa.squadre[0];
+    var cl = g.classifica, sec = cl[1], ga = g.goleade, alto = g.piu_alto, basso = g.piu_basso, ra = D.alla_giornata;
+    var pari = cl.filter(function (r) { return r[1] === cl[2][1]; }).map(function (r) { return r[0]; });
+    var att = D.squadre[a];
+    var re = Object.keys(D.squadre).filter(function (t) { var s = D.squadre[t].derby; return s.giocate >= 2 && s.vittorie === s.giocate; })[0];
+    var coppa = Object.keys(D.squadre).filter(function (t) { var c = D.squadre[t].coppa; return c.sconfitte === 0 && c.giocate > 0; });
+    var media = num(Math.round(g.gol / g.partite * 10) / 10);
+    return [
+      { m: 'apertura', bg: '#1a0b24', fermo: 1, h: aura('#7b2ff7', '#d62839', '#3d1d6e') +
+        '<i class="orbita" style="width:420px;height:180px;right:-170px;top:110px;border-color:rgba(76,215,246,.55);transform:rotate(-20deg)"></i>' +
+        '<i class="orbita" style="width:300px;height:300px;right:-110px;top:60px;border-color:rgba(245,115,160,.6)"></i>' +
+        vola(A + 'scudo-lega.png', 'width:150px;right:-18px;top:108px', 8) + stelle([['right:150px;top:96px', 'var(--oro)'], ['left:46%;bottom:72px', 'var(--arancio)', .8]]) +
+        '<p class="occhiello entra" style="color:var(--lime)">Il riepilogo della lega</p>' +
+        '<h1 class="gigante entra">Girrr<br>Riavvolto<br><span class="anno">2026</span></h1>' +
+        '<p class="testo entra">' + ra + ' giornate in modalità Fantacalcio. Con la colonna sonora giusta.</p>' +
+        '<p class="riga entra"><button type="button" class="bottone" data-azione="parti">Tocca per partire ▶</button>' +
+        (squadra ? '<button type="button" class="bottone vuoto" data-azione="mia">Vai a ' + e(squadra) + '</button>' : '') + '</p>' +
+        '<p class="piccolo entra">Meglio con l\'audio. Tocca a destra per andare avanti, tieni premuto per fermarti.</p>' },
+      { m: 'apertura', bg: '#141018', centro: 1, h: aura('#3d1d6e', '#7b2ff7') +
+        vola(A + 'scudo-coppa.png', 'width:120px;left:-14px;top:84px', -14) + vola('../girrr/albo-alloro.png', 'width:150px;right:-20px;top:96px', 10) +
+        vola(A + 'stagione-campionato.png', 'width:120px;left:6px;bottom:40px', -8) + vola(A + 'logo-tv-girrr-sport-live.png', 'width:160px;right:-10px;bottom:76px', 6) +
+        '<h2 class="largo entra" style="color:#b9a6ff">Tra te e il Fantacalcio c\'è intesa</h2>' +
+        '<p class="testo entra" style="color:#b9a6ff">Quindi, com\'è andata fin qui?</p>' },
+      { m: 'apertura', bg: '#0f0f12', centro: 1, h: aura('#1ed760', '#3d8bff', '#d62839') +
+        '<p class="largo entra luce" style="font-size:clamp(20px,6vw,28px)">Che stagione!</p>' +
+        '<p class="numero luce entra" data-conta="' + g.gol + '">' + g.gol + '</p><p class="largo entra luce">gol segnati</p>' +
+        '<div class="tre entra" style="width:100%"><div><strong>' + g.giornate + '</strong><span>Giornate</span></div><div><strong>' + g.partite + '</strong><span>Partite</span></div><div><strong>' + media + '</strong><span>Gol a partita</span></div></div>' +
+        '<p class="testo entra">E <b>' + g.pareggi + ' pareggi</b>. Perché qui nessuno vuole perdere.</p>' },
+      { m: 'vetta', bg: '#1b0f05', centro: 1, h: aura('#ff8a1f', '#7b2ff7') +
+        '<p class="occhiello entra" style="color:var(--oro)">La tua capolista</p>' +
+        scoppio('<img src="' + A + 'scudo-lega.png" alt="">', '#7b2ff7', '#ff8a1f', '#e6f53c') +
+        '<h2 class="titolo entra">' + e(g.capolista) + '</h2>' +
+        '<p class="testo entra"><b>' + capo.punti + ' punti</b> · ' + capo.bilancio.vittorie + ' vittorie, ' + capo.bilancio.pareggi + (capo.bilancio.pareggi === 1 ? ' pareggio, ' : ' pareggi, ') + capo.bilancio.sconfitte + ' sconfitte. E ' + volte(capo.migliore.length) + ' il miglior punteggio della giornata.</p>' },
+      { m: 'vetta', bg: '#1a0c0e', h: aura('#d62839', '#3d1d6e') +
+        '<h2 class="largo entra" style="color:#ff9aa6">La classifica dopo la ' + ra + 'ª</h2>' +
+        top(cl.map(function (r) { return [r[0], r[1], r[0] === squadra]; }), 'fitta', '#ff9aa6') +
+        '<p class="piccolo entra">' + e(sec[0]) + ' a ' + (cl[0][1] - sec[1] === 1 ? 'un punto' : (cl[0][1] - sec[1]) + ' punti') + '.' + (pari.length > 1 ? ' ' + e(pari.join(' e ')) + ' appaiate a ' + cl[2][1] + '.' : '') + '</p>' },
+      { m: 'gol', bg: '#06140c', h: aura('#1ed760', '#0b3d2a', '#cdf564') +
+        '<p class="occhiello entra" style="color:var(--lime)">Miglior attacco</p>' +
+        '<p class="numero luce entra">' + g.attacco.gol + '</p><h2 class="titolo entra">gol di ' + e(a) + '</h2>' +
+        '<p class="testo entra">' + (att.vittoria_piu_larga ? 'Compresi i <b>' + e(att.vittoria_piu_larga.risultato) + '</b> contro il ' + e(att.vittoria_piu_larga.avversario) + ', alla ' + att.vittoria_piu_larga.giornata + 'ª. ' : '') +
+        (att.serie.vittorie.partite > 2 ? att.serie.vittorie.partite + ' vittorie di fila tra la ' + att.serie.vittorie.dalla + 'ª e la ' + att.serie.vittorie.alla + 'ª.' : '') + '</p>' +
+        '<p class="piccolo entra">Miglior difesa: ' + e(d) + ', appena ' + g.difesa.gol + ' gol subiti.</p>' },
+      { m: 'gol', bg: '#0f0f12', h: aura('#3d8bff', '#1ed760') +
+        '<h2 class="largo entra" style="color:var(--lime)">Le goleade più viste</h2>' +
+        ga.map(function (p) { return risultato(p); }).join('') +
+        '<p class="piccolo entra">In tutta la lega: ' + g.gol + ' gol, ' + media + ' a partita.</p>' },
+      { m: 'gol', bg: '#140a1f', centro: 1, h: aura('#7b2ff7', '#f573a0', '#3d8bff') +
+        '<p class="largo entra" style="color:#e6c8ff;font-size:clamp(18px,5.4vw,24px)">Meraviglioso!</p>' +
+        '<p class="numero medio luce entra">' + num(alto.fantapunti) + '</p><p class="largo entra luce" style="font-size:clamp(18px,5.4vw,24px)">Fantapunti in una partita</p>' +
+        '<p class="testo entra"><b>' + e(alto.squadra) + '</b> nel ' + e(alto.risultato) + ' tra ' + e(alto.casa) + ' e ' + e(alto.trasferta) + ', alla ' + alto.giornata + 'ª.' + (alto.fantapunti >= 95 && alto.fantapunti < 100 ? ' A un passo dalla tripla cifra.' : '') + '</p>' +
+        '<p class="piccolo entra">Il Cucchiaio di legno: ' + num(basso.fantapunti) + ', ' + e(basso.squadra) + ' alla ' + basso.giornata + 'ª.</p>' },
+      { m: 'derby', bg: '#170708', h: aura('#d62839', '#ff8a1f') +
+        stelle([['right:30px;top:120px', 'var(--oro)'], ['right:80px;bottom:120px', '#fff', .6]]) +
+        '<p class="occhiello entra" style="color:#ff9aa6">Il Derby</p><p class="numero entra" style="color:#ff5468;text-shadow:0 0 30px rgba(214,40,57,.6)">' + g.derby.giocati + '</p><h2 class="titolo entra">Derby giocati</h2>' +
+        '<p class="testo entra"><b>' + g.derby.gol + ' gol</b>, un 3-3 tra WOA e Apo team' + (re ? ' e una squadra che non ne sbaglia uno: <b>' + e(re) + ', ' + D.squadre[re].derby.vittorie + ' Derby su ' + D.squadre[re].derby.giocate + '</b>' : '') + '.</p>' },
+      { m: 'derby', bg: '#120d14', h: aura('#d62839', '#3d1d6e') +
+        '<p class="occhiello entra" style="color:#ff9aa6">La sfida lanciata</p>' +
+        post('The Blue brothers → Oranje VC', "Derby dell'Emma", '«Bentornato, DJ: i posti in alto sono occupati, e il mio è già scelto.»', 'entra sx') +
+        risultato({ squadra_casa: 'The Blue brothers', squadra_trasferta: 'Oranje VC', risultato: '3-0' }) +
+        '<p class="occhiello entra" style="color:#ff9aa6;margin-top:8px">The Continental</p>' +
+        risultato({ squadra_casa: 'Oranje VC', squadra_trasferta: 'Apo team', risultato: '1-1' }) +
+        '<p class="piccolo entra">«Un pareggio amaro ma non troppo.» · Apo team</p>' },
+      { m: 'curva', bg: '#1d0a16', centro: 1, h: aura('#f573a0', '#7b2ff7', '#ff8a1f') +
+        '<p class="occhiello entra" style="color:#ffc2d8">La Curva</p>' +
+        '<p class="numero entra" style="color:#ffc2d8;text-shadow:0 0 30px rgba(245,115,160,.6)" data-conta="79">79</p><p class="largo entra" style="color:#ffc2d8">messaggi dei ragazzi</p>' +
+        '<p class="testo entra"><b>37 post</b>, <b>42 risposte</b>, <b>52 applausi</b>. La squadra più rumorosa? <b>Apo team</b>, 30 messaggi.</p>' },
+      { m: 'curva', bg: '#2a0a63', h: aura('#7b2ff7', '#3d8bff') +
+        '<p class="occhiello entra" style="color:#e6f53c">La saga di Malen · In quattro giorni</p>' +
+        post('The Blue brothers', '11 ottobre', 'Daje Malen Dajeee', 'entra sx') + post('The Blue brothers', '12 ottobre', 'Non ho dormito la notte pensando a Bobby Malen', 'entra dx') +
+        post('The Blue brothers', '13 ottobre', 'Malen sei un flop? Zaniolo dove sei?!', 'entra sx') + post('Apo team', '', 'Invecchiato male questo commento', 'risposta entra') },
+      { m: 'curva', bg: '#111', h: aura('#e6f53c', '#ff8a1f') +
+        '<p class="occhiello entra" style="color:#e6f53c">Dal dischetto</p>' +
+        post('Apo team', '19 ottobre', "Questa giornata abbiamo sbagliato due rigori su tre, tra l'altro avevo detto a Kevin di farlo calciare a Zaccagni.\nP.S. La prossima giornata anche Zaccagni ne sbaglia uno", 'entra sx') +
+        post('Apo team', '30 ottobre', "Ho iniziato a dire ai ragazzi di non cadere più in area, quando l'arbitro fischia rigore finiamo solo per dare bonus ai portieri qua", 'entra dx') +
+        post('Oranje VC', '', 'La fortuna è cieca, ma la sfortuna ci vede benissimo', 'risposta entra') },
+      { m: 'curva', bg: '#5b1fd1', h: aura('#7b2ff7', '#f573a0') +
+        '<h2 class="largo entra" style="color:#e6f53c">La Curva in foto</h2>' +
+        '<div class="collage entra">' +
+        '<figure style="--r:-6deg;left:0;top:0"><img src="foto/premio-de-bruyne.jpg" alt="Il presidente dell\'Apo team premia De Bruyne"><figcaption>Apo team · Premio a De Bruyne</figcaption></figure>' +
+        '<figure style="--r:5deg;right:0;top:12%"><img src="foto/maglia-oranje.jpg" alt="La nuova maglia dell\'Oranje VC"><figcaption>Oranje VC · La maglia nuova</figcaption></figure>' +
+        '<figure style="--r:3deg;left:4%;bottom:0"><img src="foto/frattesi-mercato.jpg" alt="Frattesi sul mercato"><figcaption>Apo team · Frattesi sul mercato</figcaption></figure>' +
+        '<figure style="--r:-4deg;right:2%;bottom:6%"><img src="foto/mora-raspadori.jpg" alt="Mora e Raspadori"><figcaption>Apo team · Mora e Raspadori</figcaption></figure>' +
+        '</div>' },
+      { m: 'curva', bg: '#0f0f12', h: aura('#3d8bff', '#1ed760') +
+        '<p class="occhiello entra" style="color:var(--lime)">Il meglio della Curva</p>' +
+        post('Oranje VC', '12 ottobre', 'Il responsabile del kit giura fosse pronta già da settembre (Il responsabile dei kit ero io).', 'entra sx') +
+        post('The Blue brothers', '15 ottobre', 'Cose strane successe oggi: nella stessa giornata segnano KoloMuani, il gigante di Brema Woltemade e Ghostalo Ramos', 'entra dx') +
+        post('Apo team', '3 novembre', "Complimenti all'Orange VC per la partita.") + post('Oranje VC', '', '@apo_team la mia squadra si chiama Oranje', 'risposta entra') },
+      { m: 'mercato', bg: '#06140c', h: aura('#1ed760', '#0b3d2a') +
+        '<p class="occhiello entra" style="color:var(--lime)">Calciomercato · La telenovela</p>' +
+        post('Apo team', '14 ottobre', 'Ufficiale: Davide Frattesi è ufficialmente sul mercato.', 'entra sx') + post('Oranje VC', '', 'Oranje VC ufficialmente interessata.', 'risposta entra') +
+        post('Apo team', '15 ottobre', 'Ceduti Frattesi e Mota, al loro posto entrano in squadra Mora e Raspadori. Hanno già superato le visite mediche.', 'entra dx') +
+        post('The Blue brothers', '', 'Visite mediche riproposte per Raspadori. A contratto firmato si viene a scoprire la rottura del crociato.', 'risposta entra') },
+      { m: 'mercato', bg: '#0f0f12', h: aura('#1ed760', '#7b2ff7') +
+        '<h2 class="gigante zum luce" style="--r:-4deg">Here<br>we go</h2>' +
+        post('The Blue brothers', '24 novembre', 'Trattativa flash con il Real Madrink: ceduti Colpani e Che Adams, arrivano Moise Kean e Tommaso Baldanzi.', 'entra dx') +
+        post('Apo team', '9 novembre', 'Poco tempo fa stavamo per fare una trattativa: Esposito per Woltemade. Oggi è proprio il gigante di Brema a fare gol e condannarci… Ironia della sorte', 'entra sx') },
+      { m: 'conferenze', bg: '#1a0b24', h: aura('#7b2ff7', '#f573a0') +
+        '<p class="occhiello entra" style="color:#e6c8ff">In conferenza stampa</p><h2 class="corsivo entra" style="color:var(--oro)">Parole, parole, parole</h2>' +
+        post('Oranje VC', '4ª giornata', '«Chi parla di obiettivi guardi la classifica.»', 'entra sx') +
+        post('Apo team', '6ª giornata', '«Se non dovessimo vincere questa giornata probabilmente salterà qualche testa.»', 'entra dx') +
+        post('Oranje VC', '8ª giornata', '«Chi non crede in noi può restare a casa.»', 'entra sx') },
+      { m: 'conferenze', bg: '#efe6d2', chiara: 1, centro: 1, h: aura('#ffd166', '#f573a0') +
+        '<p class="occhiello entra" style="color:var(--rosso)">In edicola</p><h2 class="largo entra">' + 8 + ' numeri del Giornale</h2>' +
+        '<div class="copertine" aria-hidden="true">' + [1, 2, 3, 4, 5, 6, 7, 8].map(function (n, i) { return '<img src="' + G + 'settimana-0' + n + '.png" alt="" style="--r:' + ((i - 3.5) * 7) + 'deg;--x:' + ((i - 3.5) * 14) + 'px;--d:' + (0.2 + i * 0.08) + 's">'; }).join('') + '</div>' +
+        '<p class="testo entra">Ogni settimana in prima pagina, dalla <b>1ª</b> alla <b>8ª</b>.</p>' },
+      coppa.length ? { m: 'coppa', bg: '#071a3a', centro: 1, h: aura('#3d8bff', '#4cd7f6', '#7b2ff7') +
+        '<p class="occhiello entra" style="color:#9fd0ff">Champions Cup</p>' +
+        scoppio('<img src="' + A + 'scudo-coppa.png" alt="">', '#3d8bff', '#4cd7f6', '#ffffff') +
+        '<h2 class="titolo entra">Imbattuta: ' + e(coppa[0]) + '</h2>' +
+        (function (c) { return '<div class="tre entra" style="width:100%"><div><strong>' + c.vittorie + '</strong><span>Vittorie</span></div><div><strong>' + c.pareggi + '</strong><span>' + (c.pareggi === 1 ? 'Pareggio' : 'Pareggi') + '</span></div><div><strong>' + c.gol_fatti + '</strong><span>Gol fatti</span></div></div>'; })(D.squadre[coppa[0]].coppa) +
+        '<p class="piccolo entra">Il Real Madrink, in Coppa, ha pareggiato ' + D.squadre['Real Madrink'].coppa.pareggi + ' volte su ' + D.squadre['Real Madrink'].coppa.giocate + '.</p>' } : null,
+      { m: 'serie', bg: '#111', h: aura('#ffd166', '#ff8a1f') +
+        '<h2 class="largo entra" style="color:var(--oro)">Le serie più lunghe</h2>' +
+        top(Object.keys(D.squadre).map(function (t) { return [t, D.squadre[t].serie.imbattibilita]; })
+          .sort(function (x, y) { return y[1].partite - x[1].partite; }).slice(0, 4)
+          .map(function (x) { return [x[0], x[1].partite + ' di fila']; }), '', 'var(--oro)') +
+        '<p class="piccolo entra">Partite consecutive senza sconfitte.</p>' +
+        post('Apo team', '7ª giornata', '«Noi ci crediamo e non molliamo.»', 'entra dx') },
+      { m: 'finale', bg: '#ff8a1f', h: aura('#ffd166', '#f573a0') +
+        '<div class="finale zum">' +
+        scoppio('<img src="' + A + 'scudo-lega.png" alt="">', '#7b2ff7', '#ff8a1f', '#e6f53c') +
+        '<div><h4>Top squadre</h4><ol>' + cl.slice(0, 5).map(function (r, i) { return '<li><b>' + (i + 1) + '</b>' + e(r[0]) + '</li>'; }).join('') + '</ol></div>' +
+        '<div><h4>Top partite</h4><ol>' + ga.concat([alto]).slice(0, 4).map(function (p, i) { return '<li><b>' + (i + 1) + '</b>' + e(p.risultato) + ' · ' + p.giornata + 'ª</li>'; }).join('') + '<li><b>5</b>Derby 3-3 · 2ª</li></ol></div>' +
+        '<div><h4>Gol segnati</h4><p class="grande luce">' + g.gol + '</p></div><div><h4>Capolista</h4><p class="grande" style="color:var(--oro)">' + e(g.capolista) + '</p></div>' +
+        '<p class="firma"><img src="' + A + 'scudo-lega.png" alt="">O Fant A Girrr<span>Riavvolto 2026</span></p></div>' +
+        '<p class="largo entra senza-foto" style="color:#15110a;text-align:center">E adesso tocca a te.</p>' },
+      { m: 'tuo', bg: '#0f0f12', fermo: 1, scegli: 1, h: aura('#7b2ff7', '#1ed760') +
+        '<p class="occhiello entra" style="color:var(--lime)">Il tuo Girrr</p><h2 class="titolo entra">Scegli la tua squadra</h2>' +
+        '<div class="squadre entra">' + cl.map(function (r) { return '<button type="button" data-squadra="' + e(r[0]) + '" aria-pressed="' + (r[0] === squadra) + '">' + stemma(r[0]) + '<span>' + e(r[0]) + '</span></button>'; }).join('') + '</div>' }
+    ].filter(Boolean);
+  }
+
+  // ---------- Le schede della squadra scelta ----------
+  function tue(t) {
+    var s = D.squadre[t], b = s.bilancio, col = colore(t), ra = D.alla_giornata, cu = CURVA[t], tipo = TIPI[t];
+    var gioc = s.giocatori, top1 = gioc[0], extra = GIOCATORE[t] ? GIOCATORE[t](gioc) : '';
+    var vl = s.vittoria_piu_larga, sp = s.sconfitta_piu_pesante, c = s.coppa, d = s.derby;
+    var dentro = '<span class="dentro" style="background:' + col + '">' + e(iniziali(t)) + '</span>';
+    return [
+      { m: 'tuo', bg: '#0f0f12', centro: 1, h: aura(col, '#7b2ff7') +
+        stelle([['left:30px;top:120px', col], ['right:40px;top:200px', '#fff', .5], ['left:60px;bottom:140px', 'var(--lime)', .9]]) +
+        '<p class="occhiello entra" style="color:' + col + '">' + e(t) + ' · Dopo la ' + ra + 'ª</p>' +
+        scoppio(dentro, '#ffffff', col, '#121016') +
+        '<p class="numero luce entra">' + s.posizione + 'ª</p><p class="largo entra">' + s.punti + ' punti</p>' +
+        '<div class="tre entra" style="width:100%"><div><strong>' + b.vittorie + '</strong><span>Vittorie</span></div><div><strong>' + b.pareggi + '</strong><span>Pareggi</span></div><div><strong>' + b.sconfitte + '</strong><span>Sconfitte</span></div></div>' },
+      { m: 'tuo', bg: '#5b1fd1', h: aura('#7b2ff7', '#2a0a63') +
+        '<h2 class="largo entra" style="color:#e6f53c">I tuoi giocatori top</h2>' +
+        '<h3 class="gigante parole" style="color:#fff">' + parole(top1.nome) + '</h3>' +
+        '<p class="testo entra"><b>' + num(top1.fantapunti) + ' Fantapunti</b> portati in ' + top1.presenze + ' partite' + (RUOLI[top1.ruolo] ? ' · ' + RUOLI[top1.ruolo] : '') + '.</p>' +
+        '<ol class="strisce entra">' + gioc.map(function (x, i) { return '<li style="background:' + STRISCE[i] + '"><em>' + (i + 1) + '</em><span>' + e(x.nome) + '</span>' + num(x.fantapunti) + '</li>'; }).join('') + '</ol>' +
+        (extra ? '<p class="testo entra">' + e(extra) + '</p>' : '') +
+        (D.formazione_mancante ? '<p class="piccolo entra">Formazioni della 1ª giornata: Dato non conservato.</p>' : '') },
+      { m: 'tuo', bg: '#071a3a', h: aura('#3d8bff', '#4cd7f6') +
+        '<h2 class="largo entra" style="color:#9fd0ff">Le tue partite</h2>' +
+        '<p class="occhiello entra" style="color:var(--lime)">La più bella</p>' + (vl ? risultato(vl, t) + '<p class="piccolo entra">' + vl.giornata + 'ª giornata · ' + num(vl.fantapunti) + ' Fantapunti</p>' : '<p class="testo entra">La prima vittoria è ancora da festeggiare.</p>') +
+        '<p class="occhiello entra" style="color:#ff9aa6;margin-top:10px">La più dura</p>' + (sp ? risultato(sp, t) + '<p class="piccolo entra">' + sp.giornata + 'ª giornata. Archiviata.</p>' : '<p class="testo entra">Ancora nessuna sconfitta. Complimenti.</p>') },
+      { m: 'tuo', bg: '#0f0f12', h: aura('#1ed760', '#3d8bff') +
+        '<p class="largo entra luce" style="font-size:clamp(18px,5.4vw,24px)">In media</p>' +
+        '<p class="numero medio luce entra">' + num(s.media) + '</p><p class="testo entra"><b>Fantapunti a giornata</b>, ' + s.media_posto + 'ª della lega.</p>' +
+        top([['Top di giornata', s.migliore.length ? volte(s.migliore.length) : 'Mai'],
+          ['Cucchiaio', s.cucchiaio.length ? volte(s.cucchiaio.length) : 'Mai'],
+          ['Coppa', c.punti + (c.punti === 1 ? ' punto' : ' punti')],
+          ['Derby', d.giocate ? d.vittorie + ' vinti su ' + d.giocate : 'Nessuno']], 'fitta', 'var(--lime)') },
+      { m: 'tuo', bg: '#1d0a16', h: aura('#f573a0', '#ff8a1f') +
+        '<p class="occhiello entra" style="color:#ffc2d8">La tua Curva</p><p class="numero entra" style="color:#ffc2d8;text-shadow:0 0 30px rgba(245,115,160,.6)">' + (cu ? cu.n : 0) + '</p><p class="largo entra" style="color:#ffc2d8">' + (cu && cu.n === 1 ? 'messaggio' : 'messaggi') + ' in Curva</p>' +
+        (FOTO[t] ? '<div class="collage entra" style="height:auto"><figure style="--r:-3deg;position:relative;width:70%"><img src="' + FOTO[t] + '" alt=""><figcaption>' + e(t) + ' in Curva</figcaption></figure></div>' : '') +
+        (cu ? post(t, cu.quando, cu.frase, 'entra dx') + (!FOTO[t] && cu.conf ? post(t + ' · In conferenza', '', '«' + cu.conf + '»', 'risposta entra') : '')
+          : '<p class="testo entra">Zero messaggi. Lasci parlare il campo. La Curva però ti aspetta.</p>') },
+      { m: 'tuo', bg: '#ff8a1f', chiara: 1, h: aura('#ffd166', '#f573a0') +
+        '<p class="largo entra" style="text-align:center">Il tuo tipo di allenatore</p>' +
+        '<div class="mazzo zum" style="--r:0deg"><div class="tipo">' + scoppio(dentro, '#7b2ff7', '#ff8a1f', '#f573a0') +
+        '<p class="titolo">' + e(tipo[0]) + '</p><p>' + e(tipo[1](s)) + '</p><div class="pillole">' + tipo[2](s).map(function (p) { return '<span>✦ ' + e(p) + '</span>'; }).join('') + '</div></div></div>' },
+      { m: 'finale', bg: col, chiara: !!CHIARI[col], fermo: 1, h: aura('#ffffff', '#7b2ff7') +
+        '<div class="finale zum">' + scoppio(dentro, '#7b2ff7', '#ff8a1f', '#e6f53c') +
+        '<div><h4>Giocatori top</h4><ol>' + gioc.map(function (x, i) { return '<li><b>' + (i + 1) + '</b>' + e(x.nome) + '</li>'; }).join('') + '</ol></div>' +
+        '<div><h4>Partite top</h4><ol>' + (vl ? '<li><b>1</b>' + e(vl.risultato) + ' · ' + vl.giornata + 'ª</li>' : '') + (s.migliore.length ? '<li><b>✦</b>Migliore ' + volte(s.migliore.length) + '</li>' : '') + '<li><b>✦</b>Coppa ' + c.punti + (c.punti === 1 ? ' punto' : ' punti') + '</li></ol></div>' +
+        '<div><h4>Posizione</h4><p class="grande luce">' + s.posizione + 'ª · ' + s.punti + ' pt</p></div><div><h4>Tipo</h4><p class="grande" style="color:var(--oro)">' + e(tipo[0]) + '</p></div>' +
+        '<p class="firma"><img src="' + A + 'scudo-lega.png" alt="">' + e(t) + '<span>Riavvolto 2026</span></p></div>' +
+        '<div class="riga entra" style="justify-content:center"><button type="button" class="bottone" data-azione="breve">Il Riavvolto in breve</button><button type="button" class="bottone vuoto" data-azione="cambia">Un\'altra squadra</button><button type="button" class="bottone vuoto" data-azione="capo">Da capo</button></div>' }
+    ];
+  }
+
+  // ---------- Motore delle storie ----------
+  var palco = document.getElementById('palco'), box = document.getElementById('schede'), barre = document.getElementById('barre'), piede = document.getElementById('piede');
+  var ANTEPRIME = {};
+  fetch('brani/anteprime.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ANTEPRIME = j; if (ora >= 0 && !audio) { var m = momento; momento = ''; musica(m); } }).catch(function () {});
+  var brano = document.getElementById('brano'), branoNome = document.getElementById('brano-nome');
+  var schede = [], ora = -1, t0 = 0, fermo = false, partito = false, muto = false, audio = null, momento = '', resto = 0;
+  try { muto = localStorage.getItem('riavvolto-muto') === '1'; squadra = localStorage.getItem('riavvolto-squadra') || (JSON.parse(localStorage.getItem('fg') || '{}') || {}).team || ''; } catch (x) {}
+  var qs = new URLSearchParams(location.search).get('squadra'); if (qs) squadra = qs;
+  var bSuono = document.getElementById('suono'), bFerma = document.getElementById('ferma');
+  function segnaSuono() { bSuono.textContent = muto ? '✕' : '♪'; bSuono.setAttribute('aria-pressed', String(!muto)); bSuono.setAttribute('aria-label', muto ? 'Musica spenta' : 'Musica accesa'); }
+  segnaSuono();
+
+  function monta(lista) {
+    box.innerHTML = ''; barre.innerHTML = '';
+    schede = lista.map(function (d) {
+      var s = document.createElement('section');
+      s.className = 'scheda' + (d.chiara ? ' chiara' : '') + (d.centro ? ' centro' : '');
+      s.dataset.momento = d.m; s.dataset.sfondo = d.bg; if (d.fermo) s.dataset.fermo = '1'; if (d.scegli) s.dataset.scegli = '1';
+      s.innerHTML = d.h; box.appendChild(s);
+      var i = document.createElement('i'); i.appendChild(document.createElement('b')); barre.appendChild(i);
+      return s;
+    });
+  }
+  var giro = {};   // a che brano è arrivata ogni parte
+  function musica(m) {
+    if (m === momento) return;
+    momento = m; suona(m, giro[m] || 0);
+  }
+  function suona(m, n) {
+    var vecchio = audio; audio = null;
+    if (vecchio) sfuma(vecchio, 0, function () { vecchio.pause(); });
+    brano.classList.remove('si');
+    var l = lista(m), v = l[n];
+    var src = v && (v.sp ? ANTEPRIME[v.sp] : fileBrano(m, n));
+    if (!partito || muto || !v || !v.nome || !src) return;
+    var a = new Audio(src); a.loop = l.length < 2; a.volume = 0; a.preload = 'auto';
+    a.addEventListener('ended', function () { if (audio === a) { giro[m] = (n + 1) % l.length; suona(m, giro[m]); } });
+    a.addEventListener('loadedmetadata', function () { try { if (!v.sp) a.currentTime = v.da || 0; } catch (x) {} });
+    a.addEventListener('playing', function () {
+      if (audio !== a) return;
+      var p = v.nome.split(' · ');
+      branoNome.innerHTML = '<b>' + e(p[0]) + '</b>' + (p[1] ? ' · ' + e(p[1]) : ''); brano.classList.add('si');
+    });
+    a.addEventListener('error', function () { /* brano non ancora caricato: si va avanti in silenzio */ });
+    audio = a;
+    var p = a.play(); if (p && p.catch) p.catch(function () {});
+    sfuma(a, 1);
+  }
+  function sfuma(a, verso, fatto) {
+    var da = a.volume, inizio = performance.now();
+    (function passo(n) { var k = Math.min(1, (n - inizio) / 600); try { a.volume = da + (verso - da) * k; } catch (x) {} if (k < 1) requestAnimationFrame(passo); else if (fatto) fatto(); })(inizio);
+  }
+  function vai(n) {
+    n = Math.max(0, Math.min(schede.length - 1, n));
+    if (ora >= 0) schede[ora].classList.remove('su');
+    ora = n;
+    var s = schede[n];
+    s.style.display = 'none'; void s.offsetWidth; s.style.display = '';
+    s.classList.add('su');
+    palco.style.backgroundColor = s.dataset.sfondo;
+    piede.hidden = !partito || !!s.querySelector('button.bottone, [data-squadra]');
+    [].forEach.call(barre.children, function (b, i) { b.firstChild.style.transform = 'scaleX(' + (i < n ? 1 : 0) + ')'; });
+    [].forEach.call(s.querySelectorAll('[data-conta]'), function (c) { if (!calmo) conta(c); });
+    musica(branoDi(s));
+    // Tempo per leggere con calma (Gianluca, 4 dicembre): circa 3 parole al secondo, da 8 a 16 secondi.
+    durata = Math.min(16000, Math.max(DURATA, 3000 + s.textContent.split(/\s+/).length * 330));
+    t0 = performance.now(); resto = 0;
+  }
+  function conta(el) {
+    var fine = +el.dataset.conta, inizio = performance.now();
+    (function passo(n) { var k = Math.min(1, (n - inizio) / 1400); el.textContent = Math.round(fine * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(passo); })(inizio);
+  }
+  function ciclo(n) {
+    requestAnimationFrame(ciclo);
+    if (ora < 0 || fermo || !partito) return;
+    var s = schede[ora], b = barre.children[ora].firstChild;
+    if (s.dataset.fermo) { b.style.transform = 'scaleX(1)'; return; }
+    var k = Math.min(1, (n - t0) / durata);
+    b.style.transform = 'scaleX(' + k + ')';
+    if (k >= 1 && ora < schede.length - 1) vai(ora + 1);
+  }
+  function pausa(si) {
+    if (si === fermo) return;
+    fermo = si;
+    if (si) resto = performance.now() - t0; else t0 = performance.now() - resto;
+    palco.classList.toggle('pausa', si);
+    bFerma.textContent = si ? '▶' : '❚❚'; bFerma.setAttribute('aria-pressed', String(si)); bFerma.setAttribute('aria-label', si ? 'Riprendi' : 'Metti in pausa');
+    if (audio) { if (si) audio.pause(); else { var p = audio.play(); if (p && p.catch) p.catch(function () {}); } }
+  }
+  function indiceScegli() { for (var i = 0; i < schede.length; i++) if (schede[i].dataset.scegli) return i; return 0; }
+  function costruisci() { monta(lega().concat(squadra && D.squadre[squadra] ? tue(squadra) : [])); }
+  function scegli(t) {
+    squadra = t;
+    try { localStorage.setItem('riavvolto-squadra', t); } catch (x) {}
+    var u = new URL(location.href); u.searchParams.set('squadra', t); history.replaceState(null, '', u);
+    costruisci(); partito = true; ora = -1; vai(indiceScegli() + 1);
+  }
+  function parti() { partito = true; momento = ''; vai(1); }
+
+  // Tocchi: destra avanti, sinistra indietro, tenere premuto mette in pausa.
+  var tenuto = false, timer = 0, giu = false;
+  palco.addEventListener('pointerdown', function (ev) {
+    if (ev.target.closest('button')) return;
+    giu = true; tenuto = false;
+    timer = setTimeout(function () { tenuto = true; pausa(true); }, 250);
+  });
+  palco.addEventListener('pointerup', function (ev) {
+    if (ev.target.closest('button') || !giu) return;
+    giu = false; clearTimeout(timer);
+    if (tenuto) { pausa(false); return; }
+    if (!D) return;
+    if (!partito) { parti(); return; }
+    var r = palco.getBoundingClientRect();
+    if (ev.clientX - r.left < r.width / 3) vai(ora - 1);
+    else if (!schede[ora].dataset.scegli) vai(ora + 1);
+  });
+  palco.addEventListener('pointercancel', function () { giu = false; clearTimeout(timer); if (tenuto) pausa(false); });
+  palco.addEventListener('click', function (ev) {
+    var b = ev.target.closest('button'); if (!b || !D) return;
+    if (b.dataset.squadra) return scegli(b.dataset.squadra);
+    var a = b.dataset.azione;
+    if (a === 'parti') parti();
+    else if (a === 'mia') { partito = true; vai(indiceScegli() + 1); }
+    else if (a === 'cambia') vai(indiceScegli());
+    else if (a === 'capo') { momento = ''; vai(1); }
+    else if (a === 'prima') vai(ora - 1);
+    else if (a === 'dopo') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
+    else if (a === 'storia') condividiStoria();
+    else if (a === 'breve') breve();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (!D) return;
+    if (ev.key === 'ArrowRight') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
+    else if (ev.key === 'ArrowLeft') vai(ora - 1);
+    else if (ev.key === ' ' && !ev.target.closest('button')) { ev.preventDefault(); pausa(!fermo); }
+  });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) pausa(true); });
+  bFerma.addEventListener('click', function () { pausa(!fermo); });
+  // ✕: torna dove eri (Home Lega o Stadio); se la storia è stata aperta da un link, alla Home. Nell'app installata non c'è il tasto indietro.
+  document.getElementById('chiudi').addEventListener('click', function () {
+    if (document.referrer.indexOf(location.origin + '/') === 0 && history.length > 1) history.back(); else location.href = '../girrr/index.html';
+  });
+  bSuono.addEventListener('click', function () {
+    muto = !muto; segnaSuono();
+    try { localStorage.setItem('riavvolto-muto', muto ? '1' : '0'); } catch (x) {}
+    var m = momento; momento = ''; if (muto) { if (audio) { audio.pause(); audio = null; } brano.classList.remove('si'); momento = m; } else musica(m);
+  });
+  var avviso = document.getElementById('avviso');
+  function dici(t) { avviso.textContent = t; avviso.classList.add('si'); setTimeout(function () { avviso.classList.remove('si'); }, 2400); }
+  function link() { var u = new URL(location.href); u.hash = ''; if (squadra) u.searchParams.set('squadra', squadra); return u.href; }
+  function condividiLink() {
+    var dati = { title: 'Girrr Riavvolto 2026', text: squadra ? 'Il Girrr di ' + squadra + ' fin qui. E il tuo?' : 'Il Girrr fin qui. Riavvolgiamolo!', url: link() };
+    if (navigator.share) { navigator.share(dati).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(dati.url).then(function () { dici('Link copiato'); }, function () { dici(dati.url); });
+    else dici(dati.url);
+  }
+
+  // ---------- L'immagine da mandare nel gruppo (1080×1920), come la scheda riepilogo ----------
+  function carica(src) { return new Promise(function (ok) { var i = new Image(); i.onload = function () { ok(i); }; i.onerror = function () { ok(null); }; i.src = src; }); }
+  function stellaCanvas(x, cx, cy, n, r1, r2, ruota, colore) {
+    x.beginPath();
+    for (var i = 0; i < n * 2; i++) { var r = i % 2 ? r2 : r1, a = i / (n * 2) * Math.PI * 2 + ruota; x.lineTo(cx + r * Math.cos(a), cy + r * Math.sin(a)); }
+    x.closePath(); x.fillStyle = colore; x.fill();
+  }
+  function cartolina(t) {
+    var s = D.squadre[t];
+    var col = colore(t), tipo = TIPI[t], giallo = '#e6f53c';
+    var c = document.createElement('canvas'); c.width = 1080; c.height = 1920;
+    var x = c.getContext('2d');
+    function adatta(testo, px, peso, fam, max) { x.font = peso + ' ' + px + 'px ' + fam; while (x.measureText(testo).width > max && px > 24) { px -= 2; x.font = peso + ' ' + px + 'px ' + fam; } }
+    var font = document.fonts && document.fonts.load ? Promise.all(['900 80px Unbounded', '400 100px Anton', '800 40px Inter', '500 40px Inter'].map(function (f) { return document.fonts.load(f).catch(function () {}); })) : Promise.resolve();
+    return Promise.all([font, carica('../assets/loghi/scudo-lega.png')]).then(function (r) {
+      var scudo = r[1];
+      x.fillStyle = '#121016'; x.fillRect(0, 0, 1080, 1920);
+      var gr = x.createRadialGradient(900, 200, 50, 900, 200, 900); gr.addColorStop(0, col + 'aa'); gr.addColorStop(1, 'rgba(18,16,22,0)'); x.fillStyle = gr; x.fillRect(0, 0, 1080, 1920);
+      // Stella con lo stemma della squadra al centro
+      stellaCanvas(x, 540, 520, 16, 420, 250, 0, '#7b2ff7');
+      stellaCanvas(x, 540, 520, 12, 360, 230, .2, '#ff8a1f');
+      stellaCanvas(x, 540, 520, 9, 300, 200, .05, giallo);
+      x.beginPath(); x.arc(540, 520, 190, 0, Math.PI * 2); x.fillStyle = col; x.fill();
+      x.fillStyle = '#15110a'; x.textAlign = 'center'; adatta(iniziali(t), 170, '400', 'Anton', 300); x.fillText(iniziali(t), 540, 585);
+      x.textAlign = 'left';
+      adatta(t.toUpperCase(), 76, '900', 'Unbounded', 920); x.fillStyle = '#fff'; x.fillText(t.toUpperCase(), 80, 1060);
+      function colonna(px, titolo, righe) {
+        x.fillStyle = giallo; x.font = '500 42px Inter'; x.fillText(titolo, px, 1170);
+        righe.forEach(function (v, i) { x.fillStyle = giallo; x.font = '800 44px Inter'; x.fillText(String(i + 1), px, 1250 + i * 66); adatta(v, 44, '800', 'Inter', 390); x.fillText(v, px + 46, 1250 + i * 66); });
+      }
+      colonna(80, 'Giocatori top', s.giocatori.map(function (g) { return g.nome; }));
+      colonna(560, 'Partite top', [s.vittoria_piu_larga ? s.vittoria_piu_larga.risultato + ' · ' + s.vittoria_piu_larga.giornata + 'ª' : '—', 'Media ' + num(s.media), 'Coppa ' + s.coppa.punti + (s.coppa.punti === 1 ? ' punto' : ' punti')]);
+      x.fillStyle = giallo; x.font = '500 42px Inter'; x.fillText('Posizione', 80, 1530); x.fillText('Tipo di allenatore', 560, 1530);
+      adatta(s.posizione + 'ª · ' + s.punti + ' pt', 84, '900', 'Unbounded', 440); x.fillText(s.posizione + 'ª · ' + s.punti + ' pt', 80, 1630);
+      adatta(tipo[0], 56, '900', 'Unbounded', 440); x.fillText(tipo[0], 560, 1620);
+      if (scudo) x.drawImage(scudo, 80, 1740, 96, 110);
+      x.fillStyle = giallo; x.font = '800 40px Inter'; x.fillText('O Fant A Girrr', 196, 1812);
+      x.textAlign = 'right'; x.font = '800 34px Inter'; x.fillText('RIAVVOLTO 2026', 1000, 1812);
+      return file(c, 'girrr-riavvolto-' + slug(t));
+    });
+  }
+  function file(c, nome) {
+    return new Promise(function (ok) { c.toBlob(function (b) { ok(b && window.File ? new File([b], nome + '.png', { type: 'image/png' }) : null); }, 'image/png'); });
+  }
+  // Manda le immagini con il menu del telefono; dove non c'è (PC) le scarica.
+  function manda(files, testo) {
+    files = files.filter(Boolean);
+    if (!files.length) return dici('Immagine non riuscita');
+    if (navigator.canShare && navigator.canShare({ files: files })) { navigator.share({ files: files, title: 'Girrr Riavvolto', text: testo }).catch(function () {}); return; }
+    files.forEach(function (f, i) {
+      setTimeout(function () {
+        var a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click();
+        setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+      }, i * 400);
+    });
+    dici(files.length > 1 ? files.length + ' immagini salvate' : 'Immagine salvata');
+  }
+
+  // ---------- La singola storia come immagine (1080×1920) ----------
+  // Ricopia la scheda così come si vede: sfondo, aure, riquadri, stelle, immagini e parole nella loro posizione.
+  // Si disegna nel telefono, come «Condividi come immagine» del sito: nessuna libreria esterna.
+  function disegnaStoria(sc) {
+    var c = document.createElement('canvas'); c.width = 1080; c.height = 1920;
+    var x = c.getContext('2d'), P = palco.getBoundingClientRect();
+    var k = Math.min(1080 / P.width, 1920 / P.height), ox = (1080 - P.width * k) / 2, oy = (1920 - P.height * k) / 2;
+    function X(v) { return ox + (v - P.left) * k; }
+    function Y(v) { return oy + (v - P.top) * k; }
+    function trasparente(col) { return !col || col === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(col); }
+    function angolo(st, w) { var v = st.borderTopLeftRadius; return /%$/.test(v) ? parseFloat(v) / 100 * w : parseFloat(v) * k || 0; }
+    function scatola(el, st, disegna) {
+      // Dimensioni vere dell'elemento e rotazione dalla sua trasformazione (schede inclinate, copertine a ventaglio).
+      var r = el.getBoundingClientRect(), w = el.offsetWidth * k, h = el.offsetHeight * k, rot = 0;
+      var m = st.transform && st.transform !== 'none' && st.transform.match(/matrix\(([^)]+)\)/);
+      if (m) { var v = m[1].split(',').map(parseFloat); rot = Math.atan2(v[1], v[0]); }
+      if (!w || !h) { w = r.width * k; h = r.height * k; }
+      x.save(); x.translate(X(r.left + r.width / 2), Y(r.top + r.height / 2)); x.rotate(rot); disegna(-w / 2, -h / 2, w, h); x.restore();
+    }
+    function tondo(x0, y0, w, h, rr) { x.beginPath(); if (x.roundRect) x.roundRect(x0, y0, w, h, Math.min(rr, w / 2, h / 2)); else x.rect(x0, y0, w, h); }
+    x.fillStyle = sc.dataset.sfondo || '#121016'; x.fillRect(0, 0, 1080, 1920);
+    var tutti = [sc].concat([].slice.call(sc.querySelectorAll('*')));
+    tutti.forEach(function (el) {
+      if (el !== sc && el.closest('.senza-foto')) return;
+      var st = getComputedStyle(el), r = el.getBoundingClientRect();
+      if (!r.width || !r.height || st.display === 'none') return;
+      x.globalAlpha = Math.max(0, Math.min(1, parseFloat(st.opacity)));
+      if (el.parentNode && el.parentNode.classList && el.parentNode.classList.contains('aura')) {
+        var cx = X(r.left + r.width / 2), cy = Y(r.top + r.height / 2), rg = x.createRadialGradient(cx, cy, 0, cx, cy, r.width * k * .62);
+        rg.addColorStop(0, st.backgroundColor); rg.addColorStop(1, 'rgba(0,0,0,0)'); x.globalAlpha = .85; x.fillStyle = rg; x.fillRect(0, 0, 1080, 1920); x.globalAlpha = 1; return;
+      }
+      if (el.classList.contains('mazzo')) scatola(el, st, function (x0, y0, w, h) {
+        [['#7b2ff7', -6], ['#ffd166', 4]].forEach(function (q) { x.save(); x.translate(x0 + w / 2, y0 + h / 2); x.rotate(q[1] * Math.PI / 180); x.fillStyle = q[0]; tondo(-w / 2 + 6 * k, -h / 2 + 6 * k, w - 12 * k, h - 12 * k, 24 * k); x.fill(); x.restore(); });
+      });
+      var poligono = st.clipPath && st.clipPath.match(/polygon\(([^)]+)\)/);
+      if (!trasparente(st.backgroundColor)) scatola(el, st, function (x0, y0, w, h) {
+        x.fillStyle = st.backgroundColor;
+        if (poligono) {
+          x.beginPath(); poligono[1].split(',').forEach(function (p) { var q = p.trim().split(/\s+/).map(parseFloat); x.lineTo(x0 + q[0] / 100 * w, y0 + q[1] / 100 * h); }); x.closePath();
+        } else tondo(x0, y0, w, h, angolo(st, w));
+        x.fill();
+      });
+      var bl = parseFloat(st.borderLeftWidth);
+      if (bl > 1 && st.borderLeftStyle === 'solid' && !trasparente(st.borderLeftColor)) scatola(el, st, function (x0, y0, w, h) {
+        // Bordo tutto intorno (le pillole)
+        x.strokeStyle = st.borderLeftColor; x.lineWidth = bl * k; tondo(x0 + bl * k / 2, y0 + bl * k / 2, w - bl * k, h - bl * k, angolo(st, w)); x.stroke();
+      });
+      else ['Top', 'Bottom'].forEach(function (lato) {
+        var bw = parseFloat(st['border' + lato + 'Width']);
+        if (bw > 1 && st['border' + lato + 'Style'] === 'solid' && !trasparente(st['border' + lato + 'Color'])) {
+          x.fillStyle = st['border' + lato + 'Color']; x.fillRect(X(r.left), Y(lato === 'Top' ? r.top : r.bottom - bw), r.width * k, bw * k);
+        }
+      });
+      if (el.classList.contains('occhiello') && !el.closest('.centro')) { x.fillStyle = st.color; x.fillRect(X(r.left), Y(r.top + r.height / 2) - 1.5 * k, 22 * k, 3 * k); }
+      if (el.tagName === 'IMG' && el.complete && el.naturalWidth) scatola(el, st, function (x0, y0, w, h) {
+        var q = Math.min(w / el.naturalWidth, h / el.naturalHeight), copri = st.objectFit === 'cover';
+        if (copri) { q = Math.max(w / el.naturalWidth, h / el.naturalHeight); x.save(); tondo(x0, y0, w, h, angolo(st, w)); x.clip(); }
+        var iw = el.naturalWidth * q, ih = el.naturalHeight * q; x.drawImage(el, x0 + (w - iw) / 2, y0 + (h - ih) / 2, iw, ih);
+        if (copri) x.restore();
+      });
+      // Le parole dei testi, una per una dove il browser le ha messe.
+      var limite = st.overflow === 'hidden' ? r : null;
+      [].forEach.call(el.childNodes, function (n) {
+        if (n.nodeType !== 3 || !n.data.trim()) return;
+        var colore = st.color, re = /\S+/g, mm, rng = document.createRange();
+        if (trasparente(colore)) colore = '#cdf564';
+        x.font = st.fontStyle + ' ' + st.fontWeight + ' ' + parseFloat(st.fontSize) * k + 'px ' + st.fontFamily;
+        if ('letterSpacing' in x) x.letterSpacing = (parseFloat(st.letterSpacing) || 0) * k + 'px';
+        x.fillStyle = colore; x.textBaseline = 'middle'; x.textAlign = 'left';
+        x.shadowColor = st.textShadow && st.textShadow !== 'none' ? colore : 'transparent'; x.shadowBlur = st.textShadow && st.textShadow !== 'none' ? 24 : 0;
+        while ((mm = re.exec(n.data))) {
+          rng.setStart(n, mm.index); rng.setEnd(n, mm.index + mm[0].length);
+          var b = rng.getBoundingClientRect(); if (!b.width) continue;
+          if (limite && (b.right > limite.right + 1 || b.bottom > limite.bottom + 1)) continue;
+          var parola = st.textTransform === 'uppercase' ? mm[0].toUpperCase() : mm[0];
+          x.fillText(parola, X(b.left), Y(b.top + b.height / 2), b.width * k * 1.08);
+        }
+        x.shadowBlur = 0; x.shadowColor = 'transparent';
+      });
+      x.globalAlpha = 1;
+    });
+    if ('letterSpacing' in x) x.letterSpacing = '0px';
+    return carica('../assets/loghi/scudo-lega.png').then(function (scudo) {
+      var y = 1920 - 70, chiara = sc.classList.contains('chiara');
+      x.fillStyle = chiara ? '#15110a' : '#fff'; x.font = '800 30px Inter, sans-serif'; x.textBaseline = 'middle';
+      if (scudo) x.drawImage(scudo, 70, y - 30, 52, 60);
+      x.textAlign = 'left'; x.fillText('O Fant A Girrr', 136, y);
+      x.textAlign = 'right'; x.fillText('RIAVVOLTO 2026', 1010, y);
+      return c;
+    });
+  }
+  function condividiStoria() {
+    var sc = schede[ora]; if (!sc) return;
+    // Se la scheda sta ancora entrando, si aspetta che sia ferma al suo posto (le animazioni in pausa resterebbero a metà).
+    var attesa = calmo || fermo ? 0 : Math.max(0, 3200 - (performance.now() - t0));
+    setTimeout(function () {
+      var era = fermo; pausa(true);
+      disegnaStoria(sc).then(function (c) { return file(c, 'girrr-riavvolto-storia-' + (ora + 1)); })
+        .then(function (f) { manda([f], squadra ? 'Il Girrr di ' + squadra + ' fin qui' : 'Il Girrr fin qui'); if (!era) pausa(false); })
+        .catch(function () { condividiLink(); if (!era) pausa(false); });
+    }, attesa);
+  }
+  // Il Riavvolto in breve: due immagini, il riepilogo della lega e la cartolina della squadra scelta.
+  function breve() {
+    var finale = schede.filter(function (s) { return s.querySelector('.finale'); })[0];
+    var lista = [finale ? disegnaStoria(finale).then(function (c) { return file(c, 'girrr-riavvolto-lega'); }) : Promise.resolve(null)];
+    if (squadra && D.squadre[squadra]) lista.push(cartolina(squadra));
+    Promise.all(lista).then(function (f) { manda(f, squadra ? 'Il Girrr di ' + squadra + ' in breve. E il tuo?' : 'Il Girrr in breve'); }, function () { condividiLink(); });
+  }
+
+  // ---------- Avvio ----------
+  box.innerHTML = '<section class="scheda su"><p class="occhiello">Girrr Riavvolto</p><p class="testo" id="carico">Carico la stagione…</p></section>';
+  fetch('dati.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
+    D = d;
+    if (squadra && !D.squadre[squadra]) squadra = '';
+    costruisci(); vai(0);
+    // Dalla Home (copertine del Riavvolto): ?parte=tua apre la parte della squadra, ?parte=breve il suo riepilogo.
+    var parte = new URLSearchParams(location.search).get('parte');
+    if (parte === 'tua' || parte === 'breve') {
+      partito = true;
+      if (!squadra) vai(indiceScegli());
+      else if (parte === 'tua') vai(indiceScegli() + 1);
+      else vai(schede.length - 1);
+    }
+    requestAnimationFrame(ciclo);
+  }).catch(function () {
+    var c = document.getElementById('carico'); if (c) c.textContent = 'Non riesco a caricare i dati della stagione. Riprova tra poco.';
+  });
+})();
+</script>
+</body>
+</html>
