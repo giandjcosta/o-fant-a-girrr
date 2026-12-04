@@ -1,0 +1,1138 @@
+{
+ "alla_giornata": 9,
+ "formazione_mancante": true,
+ "generale": {
+  "giornate": 9,
+  "partite": 45,
+  "partite_tutte": 45,
+  "gol": 197,
+  "gol_tutte": 197,
+  "pareggi": 11,
+  "classifica": [
+   [
+    "Mariana Coneja",
+    19
+   ],
+   [
+    "Grodah",
+    18
+   ],
+   [
+    "AFA SELECCION",
+    15
+   ],
+   [
+    "Oranje VC",
+    15
+   ],
+   [
+    "stif dc",
+    14
+   ],
+   [
+    "The Blue brothers",
+    14
+   ],
+   [
+    "Real Madrink",
+    10
+   ],
+   [
+    "Apo team",
+    7
+   ],
+   [
+    "Atletico ma non troppo",
+    7
+   ],
+   [
+    "WOA",
+    5
+   ]
+  ],
+  "capolista": "Mariana Coneja",
+  "attacco": {
+   "gol": 27,
+   "squadre": [
+    "Grodah"
+   ]
+  },
+  "difesa": {
+   "gol": 14,
+   "squadre": [
+    "The Blue brothers"
+   ]
+  },
+  "goleade": [
+   {
+    "giornata": 8,
+    "competizione": "campionato",
+    "squadra_casa": "stif dc",
+    "squadra_trasferta": "The Blue brothers",
+    "risultato": "1-7",
+    "fantapunti": 68.5,
+    "fantapunti_avversario": 96.5,
+    "esito": "P",
+    "avversario": "The Blue brothers",
+    "squadra": "stif dc"
+   },
+   {
+    "giornata": 5,
+    "competizione": "campionato",
+    "squadra_casa": "Atletico ma non troppo",
+    "squadra_trasferta": "AFA SELECCION",
+    "risultato": "0-6",
+    "fantapunti": 61,
+    "fantapunti_avversario": 92,
+    "esito": "P",
+    "avversario": "AFA SELECCION",
+    "squadra": "Atletico ma non troppo"
+   },
+   {
+    "giornata": 8,
+    "competizione": "campionato",
+    "squadra_casa": "Real Madrink",
+    "squadra_trasferta": "Grodah",
+    "risultato": "2-7",
+    "fantapunti": 73.5,
+    "fantapunti_avversario": 99.5,
+    "esito": "P",
+    "avversario": "Grodah",
+    "squadra": "Real Madrink"
+   }
+  ],
+  "piu_alto": {
+   "squadra": "Grodah",
+   "fantapunti": 99.5,
+   "giornata": 8,
+   "competizione": "campionato",
+   "risultato": "2-7",
+   "casa": "Real Madrink",
+   "trasferta": "Grodah"
+  },
+  "piu_basso": {
+   "squadra": "The Blue brothers",
+   "fantapunti": 57.5,
+   "giornata": 4,
+   "competizione": "campionato",
+   "risultato": "0-4",
+   "casa": "The Blue brothers",
+   "trasferta": "Grodah"
+  },
+  "derby": {
+   "giocati": 8,
+   "gol": 35
+  }
+ },
+ "squadre": {
+  "Mariana Coneja": {
+   "posizione": 1,
+   "punti": 19,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 6,
+    "pareggi": 1,
+    "sconfitte": 2,
+    "gol_fatti": 26,
+    "gol_subiti": 20,
+    "punti": 19
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 3,
+    "pareggi": 1,
+    "sconfitte": 0,
+    "gol_fatti": 12,
+    "gol_subiti": 5,
+    "punti": 10
+   },
+   "vittoria_piu_larga": {
+    "giornata": 6,
+    "competizione": "campionato",
+    "squadra_casa": "Real Madrink",
+    "squadra_trasferta": "Mariana Coneja",
+    "risultato": "0-4",
+    "fantapunti": 81.5,
+    "fantapunti_avversario": 63.5,
+    "esito": "V",
+    "avversario": "Real Madrink"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 5,
+    "competizione": "campionato",
+    "squadra_casa": "Mariana Coneja",
+    "squadra_trasferta": "stif dc",
+    "risultato": "1-4",
+    "fantapunti": 66,
+    "fantapunti_avversario": 83.5,
+    "esito": "P",
+    "avversario": "stif dc"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 2,
+     "dalla": 3,
+     "alla": 4
+    },
+    "imbattibilita": {
+     "partite": 4,
+     "dalla": 1,
+     "alla": 4
+    },
+    "senza_vittorie": {
+     "partite": 1,
+     "dalla": 2,
+     "alla": 2
+    },
+    "senza_gol": {
+     "partite": 1,
+     "dalla": 2,
+     "alla": 2
+    }
+   },
+   "derby": {
+    "giocate": 0,
+    "vittorie": 0,
+    "pareggi": 0,
+    "sconfitte": 0,
+    "gol_fatti": 0,
+    "gol_subiti": 0
+   },
+   "media": 76.5,
+   "media_posto": 3,
+   "migliore": [
+    3,
+    4,
+    6,
+    7
+   ],
+   "cucchiaio": [
+    2
+   ],
+   "giocatori": [
+    {
+     "nome": "Pulisic",
+     "ruolo": "C",
+     "fantapunti": 60.0,
+     "presenze": 7
+    },
+    {
+     "nome": "Sucic P.",
+     "ruolo": "C",
+     "fantapunti": 54.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Njie",
+     "ruolo": "C",
+     "fantapunti": 54.5,
+     "presenze": 7
+    }
+   ]
+  },
+  "Grodah": {
+   "posizione": 2,
+   "punti": 18,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 6,
+    "pareggi": 0,
+    "sconfitte": 3,
+    "gol_fatti": 27,
+    "gol_subiti": 15,
+    "punti": 18
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 1,
+    "pareggi": 2,
+    "sconfitte": 1,
+    "gol_fatti": 10,
+    "gol_subiti": 10,
+    "punti": 5
+   },
+   "vittoria_piu_larga": {
+    "giornata": 8,
+    "competizione": "campionato",
+    "squadra_casa": "Real Madrink",
+    "squadra_trasferta": "Grodah",
+    "risultato": "2-7",
+    "fantapunti": 99.5,
+    "fantapunti_avversario": 73.5,
+    "esito": "V",
+    "avversario": "Real Madrink"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 1,
+    "competizione": "campionato",
+    "squadra_casa": "Mariana Coneja",
+    "squadra_trasferta": "Grodah",
+    "risultato": "3-2",
+    "fantapunti": 71,
+    "fantapunti_avversario": 80.5,
+    "esito": "P",
+    "avversario": "Mariana Coneja"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 3,
+     "dalla": 4,
+     "alla": 6
+    },
+    "imbattibilita": {
+     "partite": 3,
+     "dalla": 4,
+     "alla": 6
+    },
+    "senza_vittorie": {
+     "partite": 1,
+     "dalla": 1,
+     "alla": 1
+    },
+    "senza_gol": {
+     "partite": 0,
+     "dalla": null,
+     "alla": null
+    }
+   },
+   "derby": {
+    "giocate": 3,
+    "vittorie": 3,
+    "pareggi": 0,
+    "sconfitte": 0,
+    "gol_fatti": 11,
+    "gol_subiti": 3
+   },
+   "media": 78.0,
+   "media_posto": 1,
+   "migliore": [
+    8
+   ],
+   "cucchiaio": [],
+   "giocatori": [
+    {
+     "nome": "Osmajic",
+     "ruolo": "A",
+     "fantapunti": 66.0,
+     "presenze": 8
+    },
+    {
+     "nome": "Thuram",
+     "ruolo": "A",
+     "fantapunti": 65.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Ramon",
+     "ruolo": "D",
+     "fantapunti": 60.5,
+     "presenze": 8
+    }
+   ]
+  },
+  "AFA SELECCION": {
+   "posizione": 3,
+   "punti": 15,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 4,
+    "pareggi": 3,
+    "sconfitte": 2,
+    "gol_fatti": 26,
+    "gol_subiti": 17,
+    "punti": 15
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 2,
+    "pareggi": 1,
+    "sconfitte": 1,
+    "gol_fatti": 11,
+    "gol_subiti": 8,
+    "punti": 7
+   },
+   "vittoria_piu_larga": {
+    "giornata": 5,
+    "competizione": "campionato",
+    "squadra_casa": "Atletico ma non troppo",
+    "squadra_trasferta": "AFA SELECCION",
+    "risultato": "0-6",
+    "fantapunti": 92,
+    "fantapunti_avversario": 61,
+    "esito": "V",
+    "avversario": "Atletico ma non troppo"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 4,
+    "competizione": "campionato",
+    "squadra_casa": "AFA SELECCION",
+    "squadra_trasferta": "Mariana Coneja",
+    "risultato": "4-5",
+    "fantapunti": 82,
+    "fantapunti_avversario": 86,
+    "esito": "P",
+    "avversario": "Mariana Coneja"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 1,
+     "dalla": 1,
+     "alla": 1
+    },
+    "imbattibilita": {
+     "partite": 3,
+     "dalla": 1,
+     "alla": 3
+    },
+    "senza_vittorie": {
+     "partite": 2,
+     "dalla": 6,
+     "alla": 7
+    },
+    "senza_gol": {
+     "partite": 0,
+     "dalla": null,
+     "alla": null
+    }
+   },
+   "derby": {
+    "giocate": 0,
+    "vittorie": 0,
+    "pareggi": 0,
+    "sconfitte": 0,
+    "gol_fatti": 0,
+    "gol_subiti": 0
+   },
+   "media": 77.444,
+   "media_posto": 2,
+   "migliore": [
+    5,
+    9
+   ],
+   "cucchiaio": [],
+   "giocatori": [
+    {
+     "nome": "Krstovic",
+     "ruolo": "A",
+     "fantapunti": 80.0,
+     "presenze": 8
+    },
+    {
+     "nome": "Calò",
+     "ruolo": "C",
+     "fantapunti": 62.0,
+     "presenze": 7
+    },
+    {
+     "nome": "Paz N.",
+     "ruolo": "C",
+     "fantapunti": 56.0,
+     "presenze": 6
+    }
+   ]
+  },
+  "Oranje VC": {
+   "posizione": 4,
+   "punti": 15,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 4,
+    "pareggi": 3,
+    "sconfitte": 2,
+    "gol_fatti": 19,
+    "gol_subiti": 17,
+    "punti": 15
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 1,
+    "pareggi": 1,
+    "sconfitte": 2,
+    "gol_fatti": 6,
+    "gol_subiti": 9,
+    "punti": 4
+   },
+   "vittoria_piu_larga": {
+    "giornata": 1,
+    "competizione": "campionato",
+    "squadra_casa": "Atletico ma non troppo",
+    "squadra_trasferta": "Oranje VC",
+    "risultato": "1-5",
+    "fantapunti": 89,
+    "fantapunti_avversario": 67.5,
+    "esito": "V",
+    "avversario": "Atletico ma non troppo"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 5,
+    "competizione": "campionato",
+    "squadra_casa": "The Blue brothers",
+    "squadra_trasferta": "Oranje VC",
+    "risultato": "3-0",
+    "fantapunti": 60,
+    "fantapunti_avversario": 76,
+    "esito": "P",
+    "avversario": "The Blue brothers"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 2,
+     "dalla": 7,
+     "alla": 8
+    },
+    "imbattibilita": {
+     "partite": 4,
+     "dalla": 6,
+     "alla": 9
+    },
+    "senza_vittorie": {
+     "partite": 3,
+     "dalla": 4,
+     "alla": 6
+    },
+    "senza_gol": {
+     "partite": 1,
+     "dalla": 2,
+     "alla": 2
+    }
+   },
+   "derby": {
+    "giocate": 2,
+    "vittorie": 0,
+    "pareggi": 1,
+    "sconfitte": 1,
+    "gol_fatti": 1,
+    "gol_subiti": 4
+   },
+   "media": 73.0,
+   "media_posto": 6,
+   "migliore": [
+    1
+   ],
+   "cucchiaio": [
+    5
+   ],
+   "giocatori": [
+    {
+     "nome": "Zalewski",
+     "ruolo": "C",
+     "fantapunti": 55.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Kvernadze",
+     "ruolo": "A",
+     "fantapunti": 47.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Frattesi",
+     "ruolo": "C",
+     "fantapunti": 47.0,
+     "presenze": 7
+    }
+   ]
+  },
+  "stif dc": {
+   "posizione": 5,
+   "punti": 14,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 4,
+    "pareggi": 2,
+    "sconfitte": 3,
+    "gol_fatti": 20,
+    "gol_subiti": 21,
+    "punti": 14
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 2,
+    "pareggi": 1,
+    "sconfitte": 1,
+    "gol_fatti": 10,
+    "gol_subiti": 9,
+    "punti": 7
+   },
+   "vittoria_piu_larga": {
+    "giornata": 4,
+    "competizione": "campionato",
+    "squadra_casa": "stif dc",
+    "squadra_trasferta": "Apo team",
+    "risultato": "4-1",
+    "fantapunti": 82.5,
+    "fantapunti_avversario": 67,
+    "esito": "V",
+    "avversario": "Apo team"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 8,
+    "competizione": "campionato",
+    "squadra_casa": "stif dc",
+    "squadra_trasferta": "The Blue brothers",
+    "risultato": "1-7",
+    "fantapunti": 68.5,
+    "fantapunti_avversario": 96.5,
+    "esito": "P",
+    "avversario": "The Blue brothers"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 2,
+     "dalla": 4,
+     "alla": 5
+    },
+    "imbattibilita": {
+     "partite": 4,
+     "dalla": 2,
+     "alla": 5
+    },
+    "senza_vittorie": {
+     "partite": 2,
+     "dalla": 8,
+     "alla": 9
+    },
+    "senza_gol": {
+     "partite": 0,
+     "dalla": null,
+     "alla": null
+    }
+   },
+   "derby": {
+    "giocate": 0,
+    "vittorie": 0,
+    "pareggi": 0,
+    "sconfitte": 0,
+    "gol_fatti": 0,
+    "gol_subiti": 0
+   },
+   "media": 74.5,
+   "media_posto": 5,
+   "migliore": [],
+   "cucchiaio": [
+    8
+   ],
+   "giocatori": [
+    {
+     "nome": "Noslin",
+     "ruolo": "A",
+     "fantapunti": 70.5,
+     "presenze": 8
+    },
+    {
+     "nome": "Douvikas",
+     "ruolo": "A",
+     "fantapunti": 62.0,
+     "presenze": 7
+    },
+    {
+     "nome": "De Ketelaere",
+     "ruolo": "A",
+     "fantapunti": 55.0,
+     "presenze": 7
+    }
+   ]
+  },
+  "The Blue brothers": {
+   "posizione": 6,
+   "punti": 14,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 4,
+    "pareggi": 2,
+    "sconfitte": 3,
+    "gol_fatti": 18,
+    "gol_subiti": 14,
+    "punti": 14
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 1,
+    "pareggi": 2,
+    "sconfitte": 1,
+    "gol_fatti": 5,
+    "gol_subiti": 5,
+    "punti": 5
+   },
+   "vittoria_piu_larga": {
+    "giornata": 8,
+    "competizione": "campionato",
+    "squadra_casa": "stif dc",
+    "squadra_trasferta": "The Blue brothers",
+    "risultato": "1-7",
+    "fantapunti": 96.5,
+    "fantapunti_avversario": 68.5,
+    "esito": "V",
+    "avversario": "stif dc"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 4,
+    "competizione": "campionato",
+    "squadra_casa": "The Blue brothers",
+    "squadra_trasferta": "Grodah",
+    "risultato": "0-4",
+    "fantapunti": 57.5,
+    "fantapunti_avversario": 83.5,
+    "esito": "P",
+    "avversario": "Grodah"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 2,
+     "dalla": 8,
+     "alla": 9
+    },
+    "imbattibilita": {
+     "partite": 3,
+     "dalla": 7,
+     "alla": 9
+    },
+    "senza_vittorie": {
+     "partite": 2,
+     "dalla": 1,
+     "alla": 2
+    },
+    "senza_gol": {
+     "partite": 1,
+     "dalla": 2,
+     "alla": 2
+    }
+   },
+   "derby": {
+    "giocate": 4,
+    "vittorie": 1,
+    "pareggi": 0,
+    "sconfitte": 3,
+    "gol_fatti": 6,
+    "gol_subiti": 11
+   },
+   "media": 72.167,
+   "media_posto": 7,
+   "migliore": [],
+   "cucchiaio": [
+    4
+   ],
+   "giocatori": [
+    {
+     "nome": "Varela G.",
+     "ruolo": "A",
+     "fantapunti": 72.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Malen",
+     "ruolo": "A",
+     "fantapunti": 70.0,
+     "presenze": 6
+    },
+    {
+     "nome": "Zaniolo",
+     "ruolo": "C",
+     "fantapunti": 44.5,
+     "presenze": 6
+    }
+   ]
+  },
+  "Real Madrink": {
+   "posizione": 7,
+   "punti": 10,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 2,
+    "pareggi": 4,
+    "sconfitte": 3,
+    "gol_fatti": 15,
+    "gol_subiti": 23,
+    "punti": 10
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 0,
+    "pareggi": 3,
+    "sconfitte": 1,
+    "gol_fatti": 6,
+    "gol_subiti": 9,
+    "punti": 3
+   },
+   "vittoria_piu_larga": {
+    "giornata": 1,
+    "competizione": "campionato",
+    "squadra_casa": "Real Madrink",
+    "squadra_trasferta": "WOA",
+    "risultato": "3-2",
+    "fantapunti": 78,
+    "fantapunti_avversario": 74.5,
+    "esito": "V",
+    "avversario": "WOA"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 8,
+    "competizione": "campionato",
+    "squadra_casa": "Real Madrink",
+    "squadra_trasferta": "Grodah",
+    "risultato": "2-7",
+    "fantapunti": 73.5,
+    "fantapunti_avversario": 99.5,
+    "esito": "P",
+    "avversario": "Grodah"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 1,
+     "dalla": 1,
+     "alla": 1
+    },
+    "imbattibilita": {
+     "partite": 5,
+     "dalla": 1,
+     "alla": 5
+    },
+    "senza_vittorie": {
+     "partite": 5,
+     "dalla": 2,
+     "alla": 6
+    },
+    "senza_gol": {
+     "partite": 1,
+     "dalla": 6,
+     "alla": 6
+    }
+   },
+   "derby": {
+    "giocate": 0,
+    "vittorie": 0,
+    "pareggi": 0,
+    "sconfitte": 0,
+    "gol_fatti": 0,
+    "gol_subiti": 0
+   },
+   "media": 71.444,
+   "media_posto": 9,
+   "migliore": [],
+   "cucchiaio": [
+    6
+   ],
+   "giocatori": [
+    {
+     "nome": "Politano",
+     "ruolo": "C",
+     "fantapunti": 50.0,
+     "presenze": 7
+    },
+    {
+     "nome": "Floriani Mussolini",
+     "ruolo": "D",
+     "fantapunti": 47.0,
+     "presenze": 7
+    },
+    {
+     "nome": "Adopo",
+     "ruolo": "C",
+     "fantapunti": 43.5,
+     "presenze": 7
+    }
+   ]
+  },
+  "Apo team": {
+   "posizione": 8,
+   "punti": 7,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 1,
+    "pareggi": 4,
+    "sconfitte": 4,
+    "gol_fatti": 15,
+    "gol_subiti": 21,
+    "punti": 7
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 0,
+    "pareggi": 1,
+    "sconfitte": 3,
+    "gol_fatti": 5,
+    "gol_subiti": 10,
+    "punti": 1
+   },
+   "vittoria_piu_larga": {
+    "giornata": 1,
+    "competizione": "campionato",
+    "squadra_casa": "Apo team",
+    "squadra_trasferta": "The Blue brothers",
+    "risultato": "3-1",
+    "fantapunti": 77,
+    "fantapunti_avversario": 70.5,
+    "esito": "V",
+    "avversario": "The Blue brothers"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 4,
+    "competizione": "campionato",
+    "squadra_casa": "stif dc",
+    "squadra_trasferta": "Apo team",
+    "risultato": "4-1",
+    "fantapunti": 67,
+    "fantapunti_avversario": 82.5,
+    "esito": "P",
+    "avversario": "stif dc"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 1,
+     "dalla": 1,
+     "alla": 1
+    },
+    "imbattibilita": {
+     "partite": 2,
+     "dalla": 1,
+     "alla": 2
+    },
+    "senza_vittorie": {
+     "partite": 8,
+     "dalla": 2,
+     "alla": 9
+    },
+    "senza_gol": {
+     "partite": 1,
+     "dalla": 3,
+     "alla": 3
+    }
+   },
+   "derby": {
+    "giocate": 4,
+    "vittorie": 1,
+    "pareggi": 2,
+    "sconfitte": 1,
+    "gol_fatti": 8,
+    "gol_subiti": 8
+   },
+   "media": 72.167,
+   "media_posto": 8,
+   "migliore": [
+    2
+   ],
+   "cucchiaio": [],
+   "giocatori": [
+    {
+     "nome": "Mora",
+     "ruolo": "C",
+     "fantapunti": 61.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Cambiaghi",
+     "ruolo": "C",
+     "fantapunti": 55.0,
+     "presenze": 8
+    },
+    {
+     "nome": "De Bruyne",
+     "ruolo": "C",
+     "fantapunti": 52.0,
+     "presenze": 7
+    }
+   ]
+  },
+  "Atletico ma non troppo": {
+   "posizione": 9,
+   "punti": 7,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 2,
+    "pareggi": 1,
+    "sconfitte": 6,
+    "gol_fatti": 9,
+    "gol_subiti": 22,
+    "punti": 7
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 2,
+    "pareggi": 0,
+    "sconfitte": 2,
+    "gol_fatti": 5,
+    "gol_subiti": 6,
+    "punti": 6
+   },
+   "vittoria_piu_larga": {
+    "giornata": 6,
+    "competizione": "campionato",
+    "squadra_casa": "stif dc",
+    "squadra_trasferta": "Atletico ma non troppo",
+    "risultato": "1-3",
+    "fantapunti": 76.5,
+    "fantapunti_avversario": 68,
+    "esito": "V",
+    "avversario": "stif dc"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 5,
+    "competizione": "campionato",
+    "squadra_casa": "Atletico ma non troppo",
+    "squadra_trasferta": "AFA SELECCION",
+    "risultato": "0-6",
+    "fantapunti": 61,
+    "fantapunti_avversario": 92,
+    "esito": "P",
+    "avversario": "AFA SELECCION"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 1,
+     "dalla": 4,
+     "alla": 4
+    },
+    "imbattibilita": {
+     "partite": 1,
+     "dalla": 4,
+     "alla": 4
+    },
+    "senza_vittorie": {
+     "partite": 3,
+     "dalla": 1,
+     "alla": 3
+    },
+    "senza_gol": {
+     "partite": 1,
+     "dalla": 3,
+     "alla": 3
+    }
+   },
+   "derby": {
+    "giocate": 0,
+    "vittorie": 0,
+    "pareggi": 0,
+    "sconfitte": 0,
+    "gol_fatti": 0,
+    "gol_subiti": 0
+   },
+   "media": 67.611,
+   "media_posto": 10,
+   "migliore": [],
+   "cucchiaio": [
+    1,
+    3,
+    7,
+    9
+   ],
+   "giocatori": [
+    {
+     "nome": "Kolo Muani",
+     "ruolo": "A",
+     "fantapunti": 50.5,
+     "presenze": 8
+    },
+    {
+     "nome": "Fabbian",
+     "ruolo": "C",
+     "fantapunti": 49.0,
+     "presenze": 7
+    },
+    {
+     "nome": "Laurientè",
+     "ruolo": "A",
+     "fantapunti": 47.0,
+     "presenze": 7
+    }
+   ]
+  },
+  "WOA": {
+   "posizione": 10,
+   "punti": 5,
+   "bilancio": {
+    "giocate": 9,
+    "vittorie": 1,
+    "pareggi": 2,
+    "sconfitte": 6,
+    "gol_fatti": 22,
+    "gol_subiti": 27,
+    "punti": 5
+   },
+   "coppa": {
+    "giocate": 4,
+    "vittorie": 2,
+    "pareggi": 0,
+    "sconfitte": 2,
+    "gol_fatti": 9,
+    "gol_subiti": 8,
+    "punti": 6
+   },
+   "vittoria_piu_larga": {
+    "giornata": 6,
+    "competizione": "campionato",
+    "squadra_casa": "WOA",
+    "squadra_trasferta": "The Blue brothers",
+    "risultato": "4-2",
+    "fantapunti": 81,
+    "fantapunti_avversario": 74.5,
+    "esito": "V",
+    "avversario": "The Blue brothers"
+   },
+   "sconfitta_piu_pesante": {
+    "giornata": 5,
+    "competizione": "campionato",
+    "squadra_casa": "Grodah",
+    "squadra_trasferta": "WOA",
+    "risultato": "4-2",
+    "fantapunti": 75,
+    "fantapunti_avversario": 81,
+    "esito": "P",
+    "avversario": "Grodah"
+   },
+   "serie": {
+    "vittorie": {
+     "partite": 1,
+     "dalla": 6,
+     "alla": 6
+    },
+    "imbattibilita": {
+     "partite": 1,
+     "dalla": 2,
+     "alla": 2
+    },
+    "senza_vittorie": {
+     "partite": 5,
+     "dalla": 1,
+     "alla": 5
+    },
+    "senza_gol": {
+     "partite": 0,
+     "dalla": null,
+     "alla": null
+    }
+   },
+   "derby": {
+    "giocate": 3,
+    "vittorie": 1,
+    "pareggi": 1,
+    "sconfitte": 1,
+    "gol_fatti": 9,
+    "gol_subiti": 9
+   },
+   "media": 75.444,
+   "media_posto": 4,
+   "migliore": [],
+   "cucchiaio": [],
+   "giocatori": [
+    {
+     "nome": "Isaksen",
+     "ruolo": "C",
+     "fantapunti": 76.5,
+     "presenze": 8
+    },
+    {
+     "nome": "Soulè",
+     "ruolo": "A",
+     "fantapunti": 59.5,
+     "presenze": 7
+    },
+    {
+     "nome": "Rabiot",
+     "ruolo": "C",
+     "fantapunti": 51.0,
+     "presenze": 5
+    }
+   ]
+  }
+ }
+}
