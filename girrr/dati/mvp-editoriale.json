@@ -128,7 +128,7 @@
         "red": 1,
         "score": 23.2,
         "team": "Grodah",
-        "total": 50.0,
+        "total": 48.0,
         "umani": 0
       },
       {
@@ -138,11 +138,11 @@
         "humanCount": 1,
         "op": "Atletico ma non troppo",
         "opPos": 9,
-        "personaggi": 4,
+        "personaggi": 6,
         "red": 0,
         "score": 24.1,
         "team": "Mariana Coneja",
-        "total": 40.0,
+        "total": 44.0,
         "umani": 1
       },
       {
@@ -156,7 +156,7 @@
         "red": 0,
         "score": 12.3,
         "team": "The Blue brothers",
-        "total": 10.0,
+        "total": 8.0,
         "umani": 0
       }
     ],
@@ -202,6 +202,16 @@
         "autore": "Il Mago della Cabala",
         "motivo": "Il Mago della Cabala segue i numeri: premia la partita con più gol: 3–1 contro Apo team.",
         "scelta": "Grodah"
+      },
+      {
+        "autore": "Il Tassista",
+        "motivo": "Il Tassista premia la vittoria in trasferta, poi il margine: 2–0 contro Atletico ma non troppo.",
+        "scelta": "Mariana Coneja"
+      },
+      {
+        "autore": "Arbitro in Pensione",
+        "motivo": "Arbitro in Pensione premia il risultato più netto, poi la porta più pulita: 2–0 contro Atletico ma non troppo.",
+        "scelta": "Mariana Coneja"
       }
     ],
     "personaggi_totali": 11,
