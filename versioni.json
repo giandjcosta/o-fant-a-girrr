@@ -6,7 +6,7 @@
       "data": "2026-12-04",
       "tipo": "medio",
       "titolo": "La stagione riavvolta a storie",
-      "messaggio": "⚽ **O Girrr 6.10 è online!** In cima alla Home trovi il Girrr Riavvolto: la stagione fin qui raccontata a storie, ognuna con la sua colonna sonora. Tocca a destra per andare avanti, a sinistra per tornare indietro, tieni premuto per fermarti. Poi scegli la tua squadra e rivivi la tua stagione: i giocatori top, la vittoria più bella, la tua Curva e il tuo tipo di allenatore. Ogni storia si condivide con un tocco, oppure tutto il Riavvolto in breve. Buona giornata a tutti! ⚽",
+      "messaggio": "⚽ **O Girrr 6.10 è online!** In cima alla Home trovi il Girrr Riavvolto: la stagione fin qui raccontata a storie, ognuna con la sua colonna sonora. Tocca a destra per andare avanti, a sinistra per tornare indietro, tieni premuto per fermarti. Poi, se sei entrato con il codice della tua squadra, rivivi la tua stagione: i giocatori top, la vittoria più bella, la tua Curva e il tuo tipo di allenatore. Ogni storia si condivide con un tocco, oppure tutto il Riavvolto in breve. Buona giornata a tutti! ⚽",
       "novita": [
         {
           "area": "Home",
@@ -18,8 +18,8 @@
           "area": "Riavvolto",
           "voci": [
             "La stagione fino alla 9ª giornata in storie: tocco a destra avanti, a sinistra indietro, tenendo premuto si ferma; su PC frecce e tastiera, la ✕ chiude.",
-            "Un brano per ogni momento della lega e per ogni squadra, dall'anteprima di Spotify; il tasto ♪ spegne la musica.",
-            "La parte della tua squadra: posizione, giocatori top con i Fantapunti, partita più bella e più dura, media, Curva e tipo di allenatore."
+            "Un brano per ogni momento della lega e per ogni squadra, dall'anteprima di Spotify, che prosegue da sola quando le storie vanno avanti; il tasto ♪ spegne la musica.",
+            "La parte della tua squadra, per chi è entrato con il suo codice: posizione, giocatori top con i Fantapunti, partita più bella e più dura, media, Curva e tipo di allenatore."
           ]
         },
         {

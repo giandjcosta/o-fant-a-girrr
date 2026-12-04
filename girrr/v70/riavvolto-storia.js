@@ -10,7 +10,9 @@
   var DOVE = new URL('../../riavvolto/', base).href;   // sul sito la storia sta in riavvolto/, alla radice
   var stadio = /\/stadio\//.test(location.pathname);
   var visto = false, squadra = '';
-  try { visto = localStorage.getItem('girrr-riavvolto-visto') === '1'; squadra = (JSON.parse(localStorage.getItem('fg') || '{}') || {}).team || ''; } catch (e) {}
+  var fg = {};
+  try { visto = localStorage.getItem('girrr-riavvolto-visto') === '1'; fg = JSON.parse(localStorage.getItem('fg') || '{}') || {}; } catch (e) {}
+  squadra = fg.team && fg.code ? fg.team : '';   // solo chi è entrato con il codice; sotto si controlla che sia quello giusto
   var acc = stadio ? 'var(--girrr-oro,#ffd166)' : 'var(--girrr-rosso,#d62839)';
   var ang = stadio ? '12px' : '4px 14px 14px 4px';
   var css = 'body[data-v53="home"] .wrap>.rv-sezione{order:1!important}' + /* le skin mettono in fondo i blocchi che non conoscono (order:20): il Riavvolto resta sotto l’avviso */
@@ -41,9 +43,18 @@
   function E(t) { return String(t).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function link(parte) {
     var q = [];
-    if (squadra) q.push('squadra=' + encodeURIComponent(squadra));
     if (parte) q.push('parte=' + parte);
     return DOVE + (q.length ? '?' + q.join('&') : '');
+  }
+  function carta2(t) { return (t ? 'Il Girrr di ' + E(t) : 'La tua squadra') + '</b></span><small>' + (t ? 'La tua stagione, in sette storie.' : 'Entra con il tuo codice e guarda la tua stagione.'); }
+  // Il codice si controlla come nel resto della Home (hshF e lock di data.json); nel Lab vale il codice di prova.
+  function hshF(t) { var h = 2166136261, i; for (i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+  function controlla(sez) {
+    if (!squadra || (/\/lab\//.test(location.pathname) && fg.code === 'codice-solo-del-test')) return;
+    fetch(new URL('../../data.json', base).href).then(function (r) { return r.json(); }).then(function (d) {
+      if (d.lock && hshF(squadra + '|' + String(fg.code).toUpperCase()) === d.lock[squadra]) return;
+      squadra = ''; var c = sez.querySelectorAll('.rv-carta')[1]; if (c) c.innerHTML = '<span class="rv-cop rv-c2"><b>' + carta2('') + '</small>';
+    }).catch(function () {});
   }
   function metti() {
     var hero = document.querySelector('.hero');
@@ -56,7 +67,7 @@
       '<span><small style="color:' + acc + '">Scopri di più</small><strong>Il tuo Riavvolto 2026</strong></span></a>' +
       '<div class="rv-fila">' +
       '<a class="rv-carta" href="' + link('') + '"><span class="rv-cop rv-c1">' + (visto ? '' : '<span class="rv-nuovo">Nuovo</span>') + '<b>Le tue<br>storie</b></span><small>Rivivi la stagione fin qui.</small></a>' +
-      '<a class="rv-carta" href="' + link('tua') + '"><span class="rv-cop rv-c2"><b>' + (squadra ? 'Il Girrr di ' + E(squadra) : 'La tua squadra') + '</b></span><small>' + (squadra ? 'La tua stagione, in sette storie.' : 'Scegli la squadra e guarda la sua stagione.') + '</small></a>' +
+      '<a class="rv-carta" href="' + link('tua') + '"><span class="rv-cop rv-c2"><b>' + carta2(squadra) + '</small></a>' +
       '<a class="rv-carta" href="' + link('breve') + '"><span class="rv-cop rv-c3"><b>In breve</b><i aria-hidden="true">2026</i></span><small>Il riepilogo da mandare nel gruppo.</small></a>' +
       '</div>';
     [].forEach.call(sez.querySelectorAll('a'), function (a) { a.addEventListener('click', function () { try { localStorage.setItem('girrr-riavvolto-visto', '1'); } catch (e) {} }); });
@@ -64,6 +75,7 @@
     var dopo = hero.nextElementSibling && hero.nextElementSibling.classList.contains('vv-avviso') ? hero.nextElementSibling : hero;
     dopo.parentNode.insertBefore(sez, dopo.nextSibling);
     requestAnimationFrame(function () { requestAnimationFrame(function () { sez.classList.add('su'); }); });
+    controlla(sez);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', metti); else metti();
 })();
