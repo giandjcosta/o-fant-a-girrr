@@ -647,7 +647,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     musica(branoDi(s), +s.dataset.brano);
     // Cambiare storia toglie la pausa (anche quella messa da Condividi): prima la storia restava ferma e il brano girava
     // sempre uguale (segnalazione di Gianluca, 4 dicembre).
-    if (fermo) pausa(false);
+    if (fermo) pausa(false); else schermo();
   }
   function conta(el) {
     var fine = +el.dataset.conta, inizio = performance.now();
@@ -669,6 +669,17 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     palco.classList.toggle('pausa', si);
     bFerma.textContent = si ? '▶' : '❚❚'; bFerma.setAttribute('aria-pressed', String(si)); bFerma.setAttribute('aria-label', si ? 'Riprendi' : 'Metti in pausa');
     if (audio) { if (si) audio.pause(); else { var p = audio.play(); if (p && p.catch) p.catch(function () {}); } }
+    schermo();
+  }
+  // Schermo acceso finché le storie vanno da sole (Gianluca, 4 dicembre: il telefono si spegneva a metà). In pausa, sull'ultima
+  // storia o su una che aspetta un tocco, il telefono torna a spegnersi da solo. Dove il browser non lo sa fare, niente cambia.
+  var blocco = null, chiedo = false;
+  function schermo() {
+    var s = schede[ora], serve = partito && !fermo && !document.hidden && s && !s.dataset.fermo && ora < schede.length - 1;
+    if (serve && !blocco && !chiedo && navigator.wakeLock) {
+      chiedo = true;
+      navigator.wakeLock.request('screen').then(function (b) { chiedo = false; blocco = b; b.addEventListener('release', function () { if (blocco === b) blocco = null; }); schermo(); }, function () { chiedo = false; });
+    } else if (!serve && blocco) { var b = blocco; blocco = null; b.release().catch(function () {}); }
   }
   var nLega = 0;   // la parte personale (o l'invito a entrare) comincia dopo le storie della lega
   function costruisci() { var l = lega(); nLega = squadra ? l.length : l.length - 1; monta(l.concat(squadra ? tue(squadra) : [])); }
@@ -712,7 +723,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     else if (ev.key === ' ' && !ev.target.closest('button')) { ev.preventDefault(); pausa(!fermo); }
     else if (ev.key === 'Escape') chiudi();
   });
-  document.addEventListener('visibilitychange', function () { if (document.hidden) pausa(true); });
+  document.addEventListener('visibilitychange', function () { if (document.hidden) pausa(true); schermo(); });
   bFerma.addEventListener('click', function () { pausa(!fermo); });
   // Chiudere: torna alla Home da cui si è entrati (Lega o Stadio), altrimenti a quella della Lega. Niente history.back():
   // nell'app installata su iPhone la ✕ non tornava indietro (segnalazione di Gianluca, 4 dicembre).
