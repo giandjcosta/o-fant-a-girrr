@@ -63,36 +63,41 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Giocatore | Squadra | Motivo | Rientro | Giornata |
 |---|---|---|---|---|
 | Carnesecchi | Atalanta | Lesione del menisco mediale del ginocchio sinistro | Inizio gennaio | Salta |
-| Raspadori | Atalanta | Infortunio | Seconda metà di dicembre | Salta |
-| Holm | Bologna | Problema al tendine della coscia destra | Fine febbraio | Salta |
-| Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | In dubbio |
-| Kean | Como | Problema osseo alla gamba destra | Da valutare | In dubbio |
-| Viery | Fiorentina | Infortunio | Metà dicembre | Salta |
-| Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Da valutare | In dubbio |
+| Raspadori | Atalanta | Infortunio | Prossimo turno | In dubbio |
+| De Ketelaere | Atalanta | Contusione al ginocchio | Prossimo turno | In dubbio |
+| Holm | Bologna | Problema al tendine della coscia destra | Tra marzo e aprile | Salta |
+| Rodriguez Je. | Como | Problema muscolare al quadricipite alto | Seconda metà di dicembre | Salta |
+| Kean | Como | Problema osseo alla gamba destra | Gennaio 2027 | Salta |
+| Viery | Fiorentina | Infortunio | Seconda metà di dicembre | Salta |
+| De Gea | Fiorentina | Problema al polpaccio | Prossimo turno | Salta |
+| Kvernadze | Frosinone | Risentimento del muscolo peroneo lungo di sinistra | Prossimo turno | Salta |
 | Baldanzi | Genoa | Infortunio | Da valutare | In dubbio |
-| Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Da valutare | Salta |
+| Colombo | Genoa | Lesione del legamento crociato anteriore del ginocchio | Stagione finita | Salta |
 | Ostigard | Genoa | Problema fisico | Da valutare | In dubbio |
-| Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Metà dicembre | Salta |
+| Bastoni | Inter | Risentimento al quadricipite della coscia sinistra | Seconda metà di dicembre | Salta |
 | Calhanoglu | Inter | Risentimento muscolare ai flessori della coscia destra | Seconda metà di dicembre | Salta |
 | Grabara | Juventus | Lesione al crociato anteriore del ginocchio destro | Da aprile | Salta |
-| Yildiz | Juventus | Problema al piede | Seconda metà di dicembre | Salta |
+| Yildiz | Juventus | Problema al piede | Fine dicembre | Salta |
 | Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
 | Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
-| Marusic | Lazio | Fastidio muscolare alla gamba | Inizio gennaio | Salta |
+| Marusic | Lazio | Fastidio muscolare alla gamba | Seconda metà di dicembre | Salta |
 | Taylor K. | Lazio | Infortunio | Da valutare | In dubbio |
-| Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
-| Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
+| Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Seconda metà di dicembre | Salta |
+| Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Fine gennaio | Salta |
 | Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
-| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Da gennaio | Salta |
-| Buongiorno | Napoli | Operato nella seconda metà di luglio al | Fine dicembre | Salta |
+| Bartesaghi | Milan | Peritendinite alla gamba destra | Prossimo turno | In dubbio |
+| Pavlovic | Milan | Problema renale | Prossimo turno | In dubbio |
+| Meret | Napoli | Frattura della quinta vertebra lombare e ipotizziamo | Seconda metà di gennaio | Salta |
+| Buongiorno | Napoli | Operato nella seconda metà di luglio al | Gennaio 2027 | Salta |
 | Lobotka | Napoli | Lesione della sindesmosi tibio-peroneale senza instabilità | Seconda metà di dicembre | Salta |
-| Vergara | Napoli | Lesione di alto grado del bicipite femorale | Da febbraio | Salta |
-| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
-| Romero D. | Parma | Lussazione acromion-claveare della spalla destra | Metà dicembre | Salta |
+| Vergara | Napoli | Lesione di alto grado del bicipite femorale | Inizio marzo | Salta |
+| Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Fine dicembre | Salta |
+| Romero D. | Parma | Lussazione acromion-claveare della spalla destra | Seconda metà di dicembre | Salta |
 | Rensch | Roma | Lesione di primo grado dell'adduttore lungo di | Seconda metà di dicembre | Salta |
-| Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Da valutare | Salta |
+| Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Stagione finita | Salta |
 | Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
-| Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
+| Cacciamani | Torino | Infortunio | Prossimo turno | Salta |
+| Belghali | Torino | Infiammazione al ginocchio | Prossimo turno | Salta |
 | Gueye | Udinese | Problema alla caviglia a fine settembre | Fine gennaio | Salta |
 | Davis K. | Udinese | Noie muscolari all'adduttore e | Da valutare | In dubbio |
 
@@ -138,7 +143,7 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Robinson J. | Monza | Titolare | Roma (T) | 73 |
 | Lontani | Parma | Riserva, ballottaggio | Frosinone (T) | 50 |
 | N'Dri | Lecce | Titolare, ballottaggio | Atalanta (C) | 44 |
-| Fatah | Lecce | Riserva, ballottaggio | Atalanta (C) | 41 |
+| Fatah | Lecce | In dubbio | Atalanta (C) | 41 |
 
 ## Correzioni da controllare
 
