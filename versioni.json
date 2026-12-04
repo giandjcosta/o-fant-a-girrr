@@ -2,6 +2,35 @@
   "nota": "Fonte unica della pagina Versioni (girrr/versioni.html e stadio/girrr/versioni.html). A ogni rilascio si aggiunge la versione in cima con rilascio/versioni/aggiungi.py. Numeri: correzione minore = terza cifra (5.6.1), aggiornamento medio = seconda cifra (5.7.0), aggiornamento grande = prima cifra (6.0). Dove manca la storia: «Dato non conservato». Le versioni 1.0-4.5 e il Mercato Scambi vengono dai messaggi recuperati da Claude chat (9 novembre 2026), date controllate con i commit del sito. Il campo «nota» e «altre_varianti» non si mostrano nella pagina.",
   "versioni": [
     {
+      "v": "6.10.1",
+      "data": "2026-12-04",
+      "tipo": "minore",
+      "titolo": "La Curva resta dove la leggi",
+      "messaggio": "🔧 **O Girrr 6.10.1 è online!**\n\nNella Curva la pagina non salta più in alto quando metti o togli un like, né quando arrivano cori nuovi o le immagini: resti sul coro che stavi leggendo. Nel Riavvolto ogni storia ha la sua canzone, anche se torni indietro, e lo schermo resta acceso mentre le storie vanno da sole. Per chiudere scorri in su o in giù.\n\nBuona giornata a tutti! ⚽",
+      "novita": [
+        {
+          "area": "Curva",
+          "voci": [
+            "Mettendo o togliendo un like, all'arrivo di cori nuovi e delle immagini la pagina resta sul coro che stavi leggendo, anche su iPhone."
+          ]
+        },
+        {
+          "area": "Riavvolto",
+          "voci": [
+            "Ogni storia ha sempre la stessa canzone, anche andando avanti e indietro, e il brano cambia solo tra una storia e l'altra.",
+            "Lo schermo resta acceso mentre le storie vanno da sole; in pausa o sull'ultima storia torna a spegnersi da solo.",
+            "Si chiude scorrendo in su o in giù, con la storia che si stringe in un cerchio; la ✕ resta su PC e TV."
+          ]
+        },
+        {
+          "area": "Condividi",
+          "voci": [
+            "Mentre è aperta la finestra di condivisione storia e musica si fermano, poi ripartono."
+          ]
+        }
+      ]
+    },
+    {
       "v": "6.10",
       "data": "2026-12-04",
       "tipo": "medio",
