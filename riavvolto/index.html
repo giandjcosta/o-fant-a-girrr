@@ -24,17 +24,21 @@
   --t:'Inter',system-ui,sans-serif;--w:'Unbounded','Arial Black',system-ui,sans-serif;--n:'Anton',Impact,'Arial Narrow',sans-serif;--l:'Lobster',Georgia,cursive}
 *{box-sizing:border-box;margin:0}
 html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflow:hidden;-webkit-tap-highlight-color:transparent}
-.palco{position:relative;width:100%;max-width:480px;height:100dvh;margin:0 auto;overflow:hidden;background:var(--notte);touch-action:manipulation;user-select:none;-webkit-user-select:none;transition:background-color .5s ease}
+.palco{position:relative;width:100%;max-width:480px;height:100dvh;margin:0 auto;overflow:hidden;background:var(--notte);touch-action:none;user-select:none;-webkit-user-select:none;transition:background-color .5s ease}
 @media (min-width:600px){.palco{height:min(100dvh,860px);top:50%;transform:translateY(-50%);border-radius:24px;box-shadow:0 30px 80px rgba(0,0,0,.6)}}
 .palco::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.13;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E")}
 .barre{position:absolute;z-index:6;top:max(10px,env(safe-area-inset-top));left:10px;right:10px;display:flex;gap:3px}
-.barre i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.28);overflow:hidden}
+.barre i{flex:1;height:3px;border-radius:3px;background:#77737f;box-shadow:0 0 0 .5px rgba(0,0,0,.35);overflow:hidden}
 .barre i b{display:block;height:100%;background:#fff;transform:scaleX(0);transform-origin:left}
 .testa{position:absolute;z-index:6;top:calc(max(10px,env(safe-area-inset-top)) + 12px);left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font:800 12px var(--t);letter-spacing:.04em}
 .testa .logo{display:flex;align-items:center;gap:6px;flex:none}
 .testa .logo img{width:24px;height:24px;object-fit:contain}
 .testa button{background:rgba(0,0,0,.55);color:#fff;border:0;border-radius:999px;width:36px;height:36px;font-size:15px;cursor:pointer;}
 .testa .tasti{display:flex;gap:6px;flex:none}
+#chiudi{display:none}
+@media (hover:hover) and (pointer:fine){#chiudi{display:inline-block}}
+/* Scorrendo in su o in giù la storia si chiude in un cerchio che si stringe dal punto toccato (Gianluca, 4 dicembre) */
+.palco.via{transition:clip-path .45s cubic-bezier(.22,.61,.36,1),transform .45s cubic-bezier(.22,.61,.36,1)}
 .brano{display:none;min-width:0;align-items:center;gap:7px;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.55);;font:500 12px var(--t);white-space:nowrap;overflow:hidden}
 .brano.si{display:flex}
 .brano b{font-weight:800}
@@ -165,7 +169,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
 .stemma{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font:400 15px var(--n);color:#15110a;box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
 /* Riepilogo finale, come la scheda da condividere */
 .finale{background:#121016;color:#fff;border-radius:22px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.finale .scoppio{grid-column:1/-1;width:min(40vw,150px)}
+.finale .scoppio{grid-column:1/-1;width:min(40vw,150px)}.finale .scoppio>.dentro{font-size:clamp(26px,9vw,44px)}
 .finale h4{font:800 12px var(--t);opacity:.75;margin-bottom:3px}
 .finale ol{list-style:none;padding:0;font:800 13px/1.45 var(--t)}
 .finale ol li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -187,13 +191,15 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   .risultato{padding:7px 12px}.risultato strong{font-size:24px}
   .tre div{padding:7px 4px}.tre strong{font-size:24px}.squadre button{padding:5px 6px}.stemma{width:28px;height:28px;font-size:13px}
   .scoppio{width:min(46vw,180px)}.collage{height:min(48vh,300px)}.copertine{height:min(40vh,240px)}
-  .finale{padding:12px;gap:6px 12px}.finale .scoppio{width:96px}.finale ol{font-size:12px;line-height:1.35}.tipo{padding:14px}.tipo p:not(.titolo){font-size:14px}
+  .finale{padding:12px;gap:6px 12px}.finale .scoppio{width:96px}.finale .scoppio>.dentro{font-size:26px}.finale ol{font-size:12px;line-height:1.35}.tipo{padding:14px}.tipo p:not(.titolo){font-size:14px}
   .piede button{padding:8px 16px;font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
   .su .aura i,.su .vola,.su .orbita,.su .stella,.su .entra,.su .zum,.su .parole span,.brano .eq i,.su .scoppio>.s,.su .copertine img{animation:none!important}
   .scheda,.palco{transition:none}
 }
+/* Cambio di pagina con la stessa dissolvenza del sito (girrr/v55/ui.css), niente con «riduci movimento» */
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,.61,.36,1)}}
 </style>
 </head>
 <body>
@@ -205,6 +211,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     <span class="tasti">
       <button type="button" id="suono" aria-label="Musica accesa" aria-pressed="true">♪</button>
       <button type="button" id="ferma" aria-label="Metti in pausa" aria-pressed="false">❚❚</button>
+      <button type="button" id="chiudi" aria-label="Chiudi e torna alla Home">✕</button>
     </span>
   </div>
   <div id="schede"></div>
@@ -231,8 +238,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     coppa: { nome: 'We Are the Champions · Queen', sp: '0saBeiGcu2dECTvAknHPzL' },       // la Coppa
     // Un brano per momento della lega (Gianluca, 4 dicembre: GTA VI, funk brasiliano, Bad Bunny, rock, stadio): l'anteprima
     // dura quanto le 2-5 storie del momento, così non si ripete. I momenti senza riga usano il brano della lega.
-    gol: [{ nome: 'Gol · Sfera Ebbasta e Guè', sp: '1F4ARcz5U9kgtcjpcYNzTH' },                     // Gianluca, 4 dicembre
-      { nome: 'Ô Neymar · Mc Jajau e Mc Rose da Treta', sp: '6dLPCX6BM0ek83zTjrnw86' }],           // funk brasiliano per 197 gol
+    gol: { nome: 'Gol · Sfera Ebbasta e Guè', sp: '1F4ARcz5U9kgtcjpcYNzTH' },                      // Gianluca, 4 dicembre: solo questo
     curva: [{ nome: 'DtMF · Bad Bunny', sp: '3sK8wGT43QFpWrvNQsrQya' },                              // «Debí tirar más fotos»: le foto della Curva
       { nome: 'Sorry Scusa Lo Siento · Pinguini Tattici Nucleari', sp: '6Y1SibRCnVlbaa7dS8slzr' }],  // le scuse dopo gli sfottò
     conferenze: { nome: 'Che fastidio! · Ditonellapiaga', sp: '1k3pzheXrbtHgvvOsQeMkU' },           // le polemiche in conferenza
@@ -338,7 +344,8 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     return '<div class="scoppio zum">' +
       '<i class="s" style="background:' + c1 + ';clip-path:' + punte(14, 34) + '"></i>' +
       '<i class="s" style="background:' + c2 + ';clip-path:' + punte(10, 30, .3) + ';inset:9%"></i>' +
-      '<i class="s" style="background:' + c3 + ';clip-path:' + punte(8, 33, .1) + ';inset:20%"></i>' + dentro + '</div>';
+      // Con il cerchio della squadra in mezzo la terza corona spuntava appena oltre il bordo, a puntine (Gianluca, 4 dicembre): solo due corone.
+      (/class="dentro"/.test(dentro) ? '' : '<i class="s" style="background:' + c3 + ';clip-path:' + punte(8, 33, .1) + ';inset:20%"></i>') + dentro + '</div>';
   }
   function post(chi, quando, testo, cls) { return '<div class="post ' + (cls || 'entra') + '"><p class="chi">' + e(chi) + (quando ? ' <time>' + e(quando) + '</time>' : '') + '</p><p>' + e(testo) + '</p></div>'; }
   function risultato(p, noi) {
@@ -371,7 +378,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
         '<p class="testo entra">' + ra + ' giornate in modalità Fantacalcio. Con la colonna sonora giusta.</p>' +
         '<p class="riga entra"><button type="button" class="bottone" data-azione="parti">Tocca per partire ▶</button>' +
         (squadra ? '<button type="button" class="bottone vuoto" data-azione="mia">Vai a ' + e(squadra) + '</button>' : '') + '</p>' +
-        '<p class="piccolo entra">Meglio con l\'audio. Tocca a destra per andare avanti, tieni premuto per fermarti.</p>' },
+        '<p class="piccolo entra">Meglio con l\'audio. Tocca a destra per andare avanti, tieni premuto per fermarti, scorri in giù per tornare alla Home.</p>' },
       { m: 'apertura', bg: '#141018', centro: 1, h: aura('#3d1d6e', '#7b2ff7') +
         vola(A + 'scudo-coppa.png', 'width:120px;left:-14px;top:84px', -14) + vola('../girrr/albo-alloro.png', 'width:150px;right:-20px;top:96px', 10) +
         vola(A + 'stagione-campionato.png', 'width:120px;left:6px;bottom:40px', -8) + vola(A + 'logo-tv-girrr-sport-live.png', 'width:160px;right:-10px;bottom:76px', 6) +
@@ -571,17 +578,21 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
       return s;
     });
   }
-  var giro = {};   // a che brano è arrivata ogni parte
+  var giro = {}, storieBrano = 0;   // a che brano è arrivata ogni parte; per quante storie suona quello di adesso
+  // Una canzone per storia, mai due nella stessa (Gianluca, 4 dicembre): il brano cambia solo quando cambia la storia.
+  // Uno stesso brano dura al massimo due storie, o meno se l'anteprima finirebbe prima della fine della storia.
   function musica(m) {
-    if (m === momento) return;
-    momento = m; suona(m, giro[m] || 0);
+    if (m !== momento) { momento = m; storieBrano = 1; suona(m, giro[m] || 0); return; }
+    var c = inCorso; storieBrano++;
+    if (!c || c.l.length < 2) return;
+    var resta = (lettore.duration || 30) - lettore.currentTime;
+    if (storieBrano > 2 || resta * 1000 < durata) { storieBrano = 1; giro[m] = (c.n + 1) % c.l.length; suona(m, giro[m]); }
   }
   // Un lettore solo per tutto il Riavvolto (4 dicembre, segnalazione di Gianluca): su iPhone Safari un audio parte senza un tocco
   // solo se quel lettore è già partito una volta con un tocco. Con un lettore nuovo per ogni brano, le storie che vanno avanti
   // da sole restavano mute; così il primo tocco lo sblocca e i cambi di brano dopo funzionano anche senza toccare.
   var lettore = new Audio(), giri = 0, inCorso = null;
   lettore.preload = 'auto';
-  lettore.addEventListener('ended', function () { var c = inCorso; if (audio === lettore && c) { giro[c.m] = (c.n + 1) % c.l.length; suona(c.m, giro[c.m]); } });
   lettore.addEventListener('loadedmetadata', function () { var c = inCorso; try { if (c && !c.v.sp) lettore.currentTime = c.v.da || 0; } catch (x) {} });
   lettore.addEventListener('playing', function () {
     var c = inCorso; if (audio !== lettore || !c) return;
@@ -598,7 +609,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
       if (g !== giri) return;
       if (!partito || muto || !v || !v.nome || !src) { lettore.pause(); inCorso = null; return; }
       inCorso = { m: m, n: n, v: v, l: l }; audio = lettore;
-      lettore.loop = l.length < 2; lettore.volume = 0; lettore.src = src;
+      lettore.loop = true; lettore.volume = 0; lettore.src = src;
       var p = lettore.play(); if (p && p.catch) p.catch(function () {});
       sfuma(lettore, 1);
     }
@@ -625,10 +636,13 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     piede.hidden = !partito || !!s.querySelector('.bottone, [data-squadra]');
     [].forEach.call(barre.children, function (b, i) { b.firstChild.style.transform = 'scaleX(' + (i < n ? 1 : 0) + ')'; });
     [].forEach.call(s.querySelectorAll('[data-conta]'), function (c) { if (!calmo) conta(c); });
-    musica(branoDi(s));
     // Tempo per leggere con calma (Gianluca, 4 dicembre): circa 3 parole al secondo, da 8 a 16 secondi.
     durata = Math.min(16000, Math.max(DURATA, 3000 + s.textContent.split(/\s+/).length * 330));
     t0 = performance.now(); resto = 0;
+    musica(branoDi(s));
+    // Cambiare storia toglie la pausa (anche quella messa da Condividi): prima la storia restava ferma e il brano girava
+    // sempre uguale (segnalazione di Gianluca, 4 dicembre).
+    if (fermo) pausa(false);
   }
   function conta(el) {
     var fine = +el.dataset.conta, inizio = performance.now();
@@ -660,12 +674,13 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   var tenuto = false, timer = 0, giu = false;
   palco.addEventListener('pointerdown', function (ev) {
     if (ev.target.closest('button, a')) return;
-    giu = true; tenuto = false;
+    giu = { x: ev.clientX, y: ev.clientY }; tenuto = false; tira = null;
     timer = setTimeout(function () { tenuto = true; pausa(true); }, 250);
   });
   palco.addEventListener('pointerup', function (ev) {
-    if (ev.target.closest('button, a') || !giu) return;
+    if (!giu || (!tira && ev.target.closest('button, a'))) return;
     giu = false; clearTimeout(timer);
+    if (lascia()) return;
     if (tenuto) { pausa(false); return; }
     if (!D) return;
     if (!partito) { parti(); return; }
@@ -673,7 +688,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     if (ev.clientX - r.left < r.width / 3) vai(ora - 1);
     else if (!schede[ora].dataset.scegli) vai(ora + 1);
   });
-  palco.addEventListener('pointercancel', function () { giu = false; clearTimeout(timer); if (tenuto) pausa(false); });
+  palco.addEventListener('pointercancel', function () { giu = false; clearTimeout(timer); if (lascia()) return; if (tenuto) pausa(false); });
   palco.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b || !D) return;
     var a = b.dataset.azione;
@@ -690,9 +705,53 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     if (ev.key === 'ArrowRight') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
     else if (ev.key === 'ArrowLeft') vai(ora - 1);
     else if (ev.key === ' ' && !ev.target.closest('button')) { ev.preventDefault(); pausa(!fermo); }
+    else if (ev.key === 'Escape') chiudi();
   });
   document.addEventListener('visibilitychange', function () { if (document.hidden) pausa(true); });
   bFerma.addEventListener('click', function () { pausa(!fermo); });
+  // Chiudere: torna alla Home da cui si è entrati (Lega o Stadio), altrimenti a quella della Lega. Niente history.back():
+  // nell'app installata su iPhone la ✕ non tornava indietro (segnalazione di Gianluca, 4 dicembre).
+  function casa() {
+    var r = document.referrer;
+    return r.indexOf(location.origin + '/') === 0 && /\/girrr\/[^/]*$/.test(r.split(/[?#]/)[0]) ? r : new URL('../girrr/index.html', location.href).href;
+  }
+  var chiuso = false;
+  function chiudi() { if (chiuso) return; chiuso = true; pausa(true); location.replace(casa()); }
+  document.getElementById('chiudi').addEventListener('click', chiudi);
+  // Scorrere in su o in giù: la storia si stringe in un cerchio attorno al dito e scivola via; lasciando prima di metà strada torna com'era.
+  var tira = null, largo = matchMedia('(min-width:600px)');   // su PC la storia è centrata con translateY(-50%)
+  function raggio(x, y) { var w = palco.clientWidth, h = palco.clientHeight; return Math.hypot(Math.max(x, w - x), Math.max(y, h - y)); }
+  palco.addEventListener('pointermove', function (ev) {
+    if (!giu || chiuso) return;
+    var dx = ev.clientX - giu.x, dy = ev.clientY - giu.y;
+    if (!tira) {
+      if (Math.abs(dy) < 14 || Math.abs(dy) < Math.abs(dx)) return;
+      clearTimeout(timer); tira = { x: giu.x - palco.getBoundingClientRect().left, y: giu.y - palco.getBoundingClientRect().top, era: tenuto ? false : fermo };
+      tira.r = raggio(tira.x, tira.y); pausa(true); try { palco.setPointerCapture(ev.pointerId); } catch (x) {} palco.classList.remove('via');
+    }
+    var k = Math.min(1, Math.abs(dy) / (palco.clientHeight * .6));
+    tira.k = k; tira.dy = dy;
+    palco.style.clipPath = 'circle(' + Math.round(tira.r * (1 - k * .85)) + 'px at ' + tira.x + 'px ' + tira.y + 'px)';
+    palco.style.transform = ((largo.matches ? 'translateY(-50%) ' : '')) + 'translateY(' + Math.round(dy * .5) + 'px)';
+  });
+  function lascia() {
+    var t = tira; tira = null; if (!t) return false;
+    var base = (largo.matches ? 'translateY(-50%) ' : '');
+    palco.classList.add('via');
+    if (t.k > .3) {
+      palco.style.clipPath = 'circle(0px at ' + t.x + 'px ' + t.y + 'px)';
+      palco.style.transform = base + 'translateY(' + (t.dy > 0 ? '' : '-') + '110%)';
+      setTimeout(chiudi, calmo ? 0 : 420);
+    } else {
+      palco.style.clipPath = 'circle(' + Math.round(t.r) + 'px at ' + t.x + 'px ' + t.y + 'px)';
+      palco.style.transform = '';
+      setTimeout(function () { palco.classList.remove('via'); palco.style.clipPath = ''; }, 460);
+      if (!t.era) pausa(false);
+    }
+    return true;
+  }
+  // Tornando indietro dalla Home (bfcache) la storia era già chiusa: si rimette a posto.
+  addEventListener('pageshow', function (ev) { if (ev.persisted) { chiuso = false; palco.classList.remove('via'); palco.style.clipPath = palco.style.transform = ''; } });
   bSuono.addEventListener('click', function () {
     muto = !muto; segnaSuono();
     try { localStorage.setItem('riavvolto-muto', muto ? '1' : '0'); } catch (x) {}
@@ -703,9 +762,9 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   function link() { var u = new URL(location.href); u.hash = ''; u.search = ''; return u.href; }
   function condividiLink() {
     var dati = { title: 'Girrr Riavvolto 2026', text: squadra ? 'Il Girrr di ' + squadra + ' fin qui. E il tuo?' : 'Il Girrr fin qui. Riavvolgiamolo!', url: link() };
-    if (navigator.share) { navigator.share(dati).catch(function () {}); return; }
-    if (navigator.clipboard) navigator.clipboard.writeText(dati.url).then(function () { dici('Link copiato'); }, function () { dici(dati.url); });
-    else dici(dati.url);
+    if (navigator.share) return navigator.share(dati).catch(function () {});
+    if (navigator.clipboard) return navigator.clipboard.writeText(dati.url).then(function () { dici('Link copiato'); }, function () { dici(dati.url); });
+    dici(dati.url); return Promise.resolve();
   }
 
   // ---------- L'immagine da mandare nel gruppo (1080×1920), come la scheda riepilogo ----------
@@ -755,8 +814,9 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   // Manda le immagini con il menu del telefono; dove non c'è (PC) le scarica.
   function manda(files, testo) {
     files = files.filter(Boolean);
-    if (!files.length) return dici('Immagine non riuscita');
-    if (navigator.canShare && navigator.canShare({ files: files })) { navigator.share({ files: files, title: 'Girrr Riavvolto', text: testo }).catch(function () {}); return; }
+    if (!files.length) { dici('Immagine non riuscita'); return Promise.resolve(); }
+    // La promessa finisce quando si chiude la finestra di condivisione di Android o di iPhone (inviato o annullato).
+    if (navigator.canShare && navigator.canShare({ files: files })) return navigator.share({ files: files, title: 'Girrr Riavvolto', text: testo }).catch(function () {});
     files.forEach(function (f, i) {
       setTimeout(function () {
         var a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click();
@@ -764,6 +824,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
       }, i * 400);
     });
     dici(files.length > 1 ? files.length + ' immagini salvate' : 'Immagine salvata');
+    return Promise.resolve();
   }
 
   // ---------- La singola storia come immagine (1080×1920) ----------
@@ -862,18 +923,21 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     // Se la scheda sta ancora entrando, si aspetta che sia ferma al suo posto (le animazioni in pausa resterebbero a metà).
     var attesa = calmo || fermo ? 0 : Math.max(0, 3200 - (performance.now() - t0));
     setTimeout(function () {
-      var era = fermo; pausa(true);
+      var fine = ferma();
       disegnaStoria(sc).then(function (c) { return file(c, 'girrr-riavvolto-storia-' + (ora + 1)); })
-        .then(function (f) { manda([f], squadra ? 'Il Girrr di ' + squadra + ' fin qui' : 'Il Girrr fin qui'); if (!era) pausa(false); })
-        .catch(function () { condividiLink(); if (!era) pausa(false); });
+        .then(function (f) { return manda([f], squadra ? 'Il Girrr di ' + squadra + ' fin qui' : 'Il Girrr fin qui'); })
+        .catch(function () { return condividiLink(); }).then(fine);
     }, attesa);
   }
   // Il Riavvolto in breve: due immagini, il riepilogo della lega e la cartolina della squadra scelta.
+  // Mentre c'è la finestra di condivisione storia e musica restano ferme; chiusa la finestra ripartono, se prima andavano (Gianluca, 4 dicembre).
+  function ferma() { var era = fermo; pausa(true); return function () { if (!era && !chiuso) pausa(false); }; }
   function breve() {
+    var fine = ferma();
     var finale = schede.filter(function (s) { return s.querySelector('.finale'); })[0];
     var lista = [finale ? disegnaStoria(finale).then(function (c) { return file(c, 'girrr-riavvolto-lega'); }) : Promise.resolve(null)];
     if (squadra && D.squadre[squadra]) lista.push(cartolina(squadra));
-    Promise.all(lista).then(function (f) { manda(f, squadra ? 'Il Girrr di ' + squadra + ' in breve. E il tuo?' : 'Il Girrr in breve'); }, function () { condividiLink(); });
+    Promise.all(lista).then(function (f) { return manda(f, squadra ? 'Il Girrr di ' + squadra + ' in breve. E il tuo?' : 'Il Girrr in breve'); }, function () { return condividiLink(); }).then(fine);
   }
 
   // ---------- Avvio ----------
