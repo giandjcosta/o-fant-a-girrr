@@ -128,7 +128,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
 .risultato span:last-child{text-align:right}
 .risultato strong{font:900 30px/1 var(--w);white-space:nowrap;letter-spacing:-.03em}
 .risultato span.noi{color:var(--lime)}
-.bottone{appearance:none;border:0;border-radius:999px;padding:13px 20px;font:800 15px var(--t);cursor:pointer;background:var(--lime);color:#121016}
+.bottone{appearance:none;display:inline-block;text-decoration:none;border:0;border-radius:999px;padding:13px 20px;font:800 15px var(--t);cursor:pointer;background:var(--lime);color:#121016}
 .bottone.vuoto{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
 .bottone:focus-visible,.squadre button:focus-visible,.testa button:focus-visible,.piede button:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
 .riga{display:flex;gap:8px;flex-wrap:wrap}
@@ -194,8 +194,6 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   .su .aura i,.su .vola,.su .orbita,.su .stella,.su .entra,.su .zum,.su .parole span,.brano .eq i,.su .scoppio>.s,.su .copertine img{animation:none!important}
   .scheda,.palco{transition:none}
 }
-/* Cambio di pagina con la stessa dissolvenza del sito (girrr/v55/ui.css), niente con «riduci movimento» */
-@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}::view-transition-old(root),::view-transition-new(root){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,.61,.36,1)}}
 </style>
 </head>
 <body>
@@ -207,7 +205,6 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     <span class="tasti">
       <button type="button" id="suono" aria-label="Musica accesa" aria-pressed="true">♪</button>
       <button type="button" id="ferma" aria-label="Metti in pausa" aria-pressed="false">❚❚</button>
-      <button type="button" id="chiudi" aria-label="Chiudi e torna alla Home">✕</button>
     </span>
   </div>
   <div id="schede"></div>
@@ -485,9 +482,10 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
         '<div><h4>Gol segnati</h4><p class="grande luce">' + g.gol + '</p></div><div><h4>Capolista</h4><p class="grande" style="color:var(--oro)">' + e(g.capolista) + '</p></div>' +
         '<p class="firma"><img src="' + A + 'scudo-lega.png" alt="">O Fant A Girrr<span>Riavvolto 2026</span></p></div>' +
         '<p class="largo entra senza-foto" style="color:#15110a;text-align:center">E adesso tocca a te.</p>' },
-      { m: 'tuo', bg: '#0f0f12', fermo: 1, scegli: 1, h: aura('#7b2ff7', '#1ed760') +
-        '<p class="occhiello entra" style="color:var(--lime)">Il tuo Girrr</p><h2 class="titolo entra">Scegli la tua squadra</h2>' +
-        '<div class="squadre entra">' + cl.map(function (r) { return '<button type="button" data-squadra="' + e(r[0]) + '" aria-pressed="' + (r[0] === squadra) + '">' + stemma(r[0]) + '<span>' + e(r[0]) + '</span></button>'; }).join('') + '</div>' }
+      squadra ? null : { m: 'tuo', bg: '#0f0f12', fermo: 1, scegli: 1, centro: 1, h: aura('#7b2ff7', '#1ed760') +
+        '<p class="occhiello entra" style="color:var(--lime)">Il tuo Girrr</p><h2 class="titolo entra">E la tua squadra?</h2>' +
+        '<p class="testo entra">Entra con il codice della tua squadra: qui trovi la tua stagione, i tuoi giocatori top e il tuo tipo di allenatore.</p>' +
+        '<p class="riga entra"><a class="bottone" href="../girrr/index.html">Vai alla Home</a></p>' }
     ].filter(Boolean);
   }
 
@@ -537,7 +535,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
         '<div><h4>Partite top</h4><ol>' + (vl ? '<li><b>1</b>' + e(vl.risultato) + ' · ' + vl.giornata + 'ª</li>' : '') + (s.migliore.length ? '<li><b>✦</b>Migliore ' + volte(s.migliore.length) + '</li>' : '') + '<li><b>✦</b>Coppa ' + c.punti + (c.punti === 1 ? ' punto' : ' punti') + '</li></ol></div>' +
         '<div><h4>Posizione</h4><p class="grande luce">' + s.posizione + 'ª · ' + s.punti + ' pt</p></div><div><h4>Tipo</h4><p class="grande" style="color:var(--oro)">' + e(tipo[0]) + '</p></div>' +
         '<p class="firma"><img src="' + A + 'scudo-lega.png" alt="">' + e(t) + '<span>Riavvolto 2026</span></p></div>' +
-        '<div class="riga entra" style="justify-content:center"><button type="button" class="bottone" data-azione="breve">Il Riavvolto in breve</button><button type="button" class="bottone vuoto" data-azione="cambia">Un\'altra squadra</button><button type="button" class="bottone vuoto" data-azione="capo">Da capo</button></div>' }
+        '<div class="riga entra" style="justify-content:center"><button type="button" class="bottone" data-azione="breve">Il Riavvolto in breve</button><button type="button" class="bottone vuoto" data-azione="capo">Da capo</button></div>' }
     ];
   }
 
@@ -547,8 +545,17 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   fetch('brani/anteprime.json').then(function (r) { return r.ok ? r.json() : {}; }).then(function (j) { ANTEPRIME = j; if (ora >= 0 && !audio) { var m = momento; momento = ''; musica(m); } }).catch(function () {});
   var brano = document.getElementById('brano'), branoNome = document.getElementById('brano-nome');
   var schede = [], ora = -1, t0 = 0, fermo = false, partito = false, muto = false, audio = null, momento = '', resto = 0;
-  try { muto = localStorage.getItem('riavvolto-muto') === '1'; squadra = localStorage.getItem('riavvolto-squadra') || (JSON.parse(localStorage.getItem('fg') || '{}') || {}).team || ''; } catch (x) {}
-  var qs = new URLSearchParams(location.search).get('squadra'); if (qs) squadra = qs;
+  // Il tuo Riavvolto è quello della squadra del tuo codice (Gianluca, 4 dicembre): niente scelta, niente squadra ricordata a parte.
+  // Il codice si controlla come nella Home (hshF e lock di data.json); nel Lab vale anche ?squadra= con il codice di prova.
+  var LAB = /\/lab\//.test(location.pathname), fg = {};
+  try { muto = localStorage.getItem('riavvolto-muto') === '1'; fg = JSON.parse(localStorage.getItem('fg') || '{}') || {}; localStorage.removeItem('riavvolto-squadra'); } catch (x) {}
+  function hshF(t) { var h = 2166136261, i; for (i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+  function tuaSquadra(lock) {
+    var qs = LAB && new URLSearchParams(location.search).get('squadra'); if (qs) return qs;
+    if (!fg.team || !fg.code) return '';
+    if (LAB && fg.code === 'codice-solo-del-test') return fg.team;
+    return lock && hshF(fg.team + '|' + String(fg.code).toUpperCase()) === lock[fg.team] ? fg.team : '';
+  }
   var bSuono = document.getElementById('suono'), bFerma = document.getElementById('ferma');
   function segnaSuono() { bSuono.textContent = muto ? '✕' : '♪'; bSuono.setAttribute('aria-pressed', String(!muto)); bSuono.setAttribute('aria-label', muto ? 'Musica spenta' : 'Musica accesa'); }
   segnaSuono();
@@ -569,29 +576,43 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     if (m === momento) return;
     momento = m; suona(m, giro[m] || 0);
   }
+  // Un lettore solo per tutto il Riavvolto (4 dicembre, segnalazione di Gianluca): su iPhone Safari un audio parte senza un tocco
+  // solo se quel lettore è già partito una volta con un tocco. Con un lettore nuovo per ogni brano, le storie che vanno avanti
+  // da sole restavano mute; così il primo tocco lo sblocca e i cambi di brano dopo funzionano anche senza toccare.
+  var lettore = new Audio(), giri = 0, inCorso = null;
+  lettore.preload = 'auto';
+  lettore.addEventListener('ended', function () { var c = inCorso; if (audio === lettore && c) { giro[c.m] = (c.n + 1) % c.l.length; suona(c.m, giro[c.m]); } });
+  lettore.addEventListener('loadedmetadata', function () { var c = inCorso; try { if (c && !c.v.sp) lettore.currentTime = c.v.da || 0; } catch (x) {} });
+  lettore.addEventListener('playing', function () {
+    var c = inCorso; if (audio !== lettore || !c) return;
+    var p = c.v.nome.split(' · ');
+    branoNome.innerHTML = '<b>' + e(p[0]) + '</b>' + (p[1] ? ' · ' + e(p[1]) : ''); brano.classList.add('si');
+  });
+  lettore.addEventListener('error', function () { /* brano non ancora caricato: si va avanti in silenzio */ });
   function suona(m, n) {
-    var vecchio = audio; audio = null;
-    if (vecchio) sfuma(vecchio, 0, function () { vecchio.pause(); });
+    var g = ++giri, prima = audio; audio = null;
     brano.classList.remove('si');
     var l = lista(m), v = l[n];
     var src = v && (v.sp ? ANTEPRIME[v.sp] : fileBrano(m, n));
-    if (!partito || muto || !v || !v.nome || !src) return;
-    var a = new Audio(src); a.loop = l.length < 2; a.volume = 0; a.preload = 'auto';
-    a.addEventListener('ended', function () { if (audio === a) { giro[m] = (n + 1) % l.length; suona(m, giro[m]); } });
-    a.addEventListener('loadedmetadata', function () { try { if (!v.sp) a.currentTime = v.da || 0; } catch (x) {} });
-    a.addEventListener('playing', function () {
-      if (audio !== a) return;
-      var p = v.nome.split(' · ');
-      branoNome.innerHTML = '<b>' + e(p[0]) + '</b>' + (p[1] ? ' · ' + e(p[1]) : ''); brano.classList.add('si');
-    });
-    a.addEventListener('error', function () { /* brano non ancora caricato: si va avanti in silenzio */ });
-    audio = a;
-    var p = a.play(); if (p && p.catch) p.catch(function () {});
-    sfuma(a, 1);
+    function cambia() {
+      if (g !== giri) return;
+      if (!partito || muto || !v || !v.nome || !src) { lettore.pause(); inCorso = null; return; }
+      inCorso = { m: m, n: n, v: v, l: l }; audio = lettore;
+      lettore.loop = l.length < 2; lettore.volume = 0; lettore.src = src;
+      var p = lettore.play(); if (p && p.catch) p.catch(function () {});
+      sfuma(lettore, 1);
+    }
+    // Il primo brano parte subito, dentro il tocco; gli altri dopo la sfumatura del precedente.
+    if (prima && !lettore.paused) sfuma(lettore, 0, cambia); else cambia();
   }
+  var sfumatura = 0;
   function sfuma(a, verso, fatto) {
-    var da = a.volume, inizio = performance.now();
-    (function passo(n) { var k = Math.min(1, (n - inizio) / 600); try { a.volume = da + (verso - da) * k; } catch (x) {} if (k < 1) requestAnimationFrame(passo); else if (fatto) fatto(); })(inizio);
+    var mio = ++sfumatura, da = a.volume, inizio = performance.now();
+    (function passo(n) {
+      if (mio !== sfumatura) return;
+      var k = Math.min(1, (n - inizio) / 600); try { a.volume = da + (verso - da) * k; } catch (x) {}
+      if (k < 1) requestAnimationFrame(passo); else if (fatto) fatto();
+    })(inizio);
   }
   function vai(n) {
     n = Math.max(0, Math.min(schede.length - 1, n));
@@ -601,7 +622,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     s.style.display = 'none'; void s.offsetWidth; s.style.display = '';
     s.classList.add('su');
     palco.style.backgroundColor = s.dataset.sfondo;
-    piede.hidden = !partito || !!s.querySelector('button.bottone, [data-squadra]');
+    piede.hidden = !partito || !!s.querySelector('.bottone, [data-squadra]');
     [].forEach.call(barre.children, function (b, i) { b.firstChild.style.transform = 'scaleX(' + (i < n ? 1 : 0) + ')'; });
     [].forEach.call(s.querySelectorAll('[data-conta]'), function (c) { if (!calmo) conta(c); });
     musica(branoDi(s));
@@ -630,25 +651,20 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     bFerma.textContent = si ? '▶' : '❚❚'; bFerma.setAttribute('aria-pressed', String(si)); bFerma.setAttribute('aria-label', si ? 'Riprendi' : 'Metti in pausa');
     if (audio) { if (si) audio.pause(); else { var p = audio.play(); if (p && p.catch) p.catch(function () {}); } }
   }
-  function indiceScegli() { for (var i = 0; i < schede.length; i++) if (schede[i].dataset.scegli) return i; return 0; }
-  function costruisci() { monta(lega().concat(squadra && D.squadre[squadra] ? tue(squadra) : [])); }
-  function scegli(t) {
-    squadra = t;
-    try { localStorage.setItem('riavvolto-squadra', t); } catch (x) {}
-    var u = new URL(location.href); u.searchParams.set('squadra', t); history.replaceState(null, '', u);
-    costruisci(); partito = true; ora = -1; vai(indiceScegli() + 1);
-  }
+  var nLega = 0;   // la parte personale (o l'invito a entrare) comincia dopo le storie della lega
+  function costruisci() { var l = lega(); nLega = squadra ? l.length : l.length - 1; monta(l.concat(squadra ? tue(squadra) : [])); }
+
   function parti() { partito = true; momento = ''; vai(1); }
 
   // Tocchi: destra avanti, sinistra indietro, tenere premuto mette in pausa.
   var tenuto = false, timer = 0, giu = false;
   palco.addEventListener('pointerdown', function (ev) {
-    if (ev.target.closest('button')) return;
+    if (ev.target.closest('button, a')) return;
     giu = true; tenuto = false;
     timer = setTimeout(function () { tenuto = true; pausa(true); }, 250);
   });
   palco.addEventListener('pointerup', function (ev) {
-    if (ev.target.closest('button') || !giu) return;
+    if (ev.target.closest('button, a') || !giu) return;
     giu = false; clearTimeout(timer);
     if (tenuto) { pausa(false); return; }
     if (!D) return;
@@ -660,11 +676,9 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   palco.addEventListener('pointercancel', function () { giu = false; clearTimeout(timer); if (tenuto) pausa(false); });
   palco.addEventListener('click', function (ev) {
     var b = ev.target.closest('button'); if (!b || !D) return;
-    if (b.dataset.squadra) return scegli(b.dataset.squadra);
     var a = b.dataset.azione;
     if (a === 'parti') parti();
-    else if (a === 'mia') { partito = true; vai(indiceScegli() + 1); }
-    else if (a === 'cambia') vai(indiceScegli());
+    else if (a === 'mia') { partito = true; vai(nLega); }
     else if (a === 'capo') { momento = ''; vai(1); }
     else if (a === 'prima') vai(ora - 1);
     else if (a === 'dopo') { if (!partito) parti(); else if (!schede[ora].dataset.scegli) vai(ora + 1); }
@@ -679,10 +693,6 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   });
   document.addEventListener('visibilitychange', function () { if (document.hidden) pausa(true); });
   bFerma.addEventListener('click', function () { pausa(!fermo); });
-  // ✕: torna dove eri (Home Lega o Stadio); se la storia è stata aperta da un link, alla Home. Nell'app installata non c'è il tasto indietro.
-  document.getElementById('chiudi').addEventListener('click', function () {
-    if (document.referrer.indexOf(location.origin + '/') === 0 && history.length > 1) history.back(); else location.href = '../girrr/index.html';
-  });
   bSuono.addEventListener('click', function () {
     muto = !muto; segnaSuono();
     try { localStorage.setItem('riavvolto-muto', muto ? '1' : '0'); } catch (x) {}
@@ -690,7 +700,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   });
   var avviso = document.getElementById('avviso');
   function dici(t) { avviso.textContent = t; avviso.classList.add('si'); setTimeout(function () { avviso.classList.remove('si'); }, 2400); }
-  function link() { var u = new URL(location.href); u.hash = ''; if (squadra) u.searchParams.set('squadra', squadra); return u.href; }
+  function link() { var u = new URL(location.href); u.hash = ''; u.search = ''; return u.href; }
   function condividiLink() {
     var dati = { title: 'Girrr Riavvolto 2026', text: squadra ? 'Il Girrr di ' + squadra + ' fin qui. E il tuo?' : 'Il Girrr fin qui. Riavvolgiamolo!', url: link() };
     if (navigator.share) { navigator.share(dati).catch(function () {}); return; }
@@ -868,16 +878,18 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
 
   // ---------- Avvio ----------
   box.innerHTML = '<section class="scheda su"><p class="occhiello">Girrr Riavvolto</p><p class="testo" id="carico">Carico la stagione…</p></section>';
-  fetch('dati.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
-    D = d;
+  Promise.all([
+    fetch('dati.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+    fetch('../data.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+  ]).then(function (x) {
+    D = x[0]; squadra = tuaSquadra(x[1].lock);
     if (squadra && !D.squadre[squadra]) squadra = '';
     costruisci(); vai(0);
     // Dalla Home (copertine del Riavvolto): ?parte=tua apre la parte della squadra, ?parte=breve il suo riepilogo.
     var parte = new URLSearchParams(location.search).get('parte');
     if (parte === 'tua' || parte === 'breve') {
       partito = true;
-      if (!squadra) vai(indiceScegli());
-      else if (parte === 'tua') vai(indiceScegli() + 1);
+      if (parte === 'tua' || !squadra) vai(nLega);
       else vai(schede.length - 1);
     }
     requestAnimationFrame(ciclo);
