@@ -169,7 +169,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
 .stemma{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;font:400 15px var(--n);color:#15110a;box-shadow:inset 0 0 0 3px rgba(0,0,0,.18)}
 /* Riepilogo finale, come la scheda da condividere */
 .finale{background:#121016;color:#fff;border-radius:22px;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
-.finale .scoppio{grid-column:1/-1;width:min(40vw,150px)}
+.finale .scoppio{grid-column:1/-1;width:min(40vw,150px)}.finale .scoppio>.dentro{font-size:clamp(26px,9vw,44px)}
 .finale h4{font:800 12px var(--t);opacity:.75;margin-bottom:3px}
 .finale ol{list-style:none;padding:0;font:800 13px/1.45 var(--t)}
 .finale ol li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -191,7 +191,7 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
   .risultato{padding:7px 12px}.risultato strong{font-size:24px}
   .tre div{padding:7px 4px}.tre strong{font-size:24px}.squadre button{padding:5px 6px}.stemma{width:28px;height:28px;font-size:13px}
   .scoppio{width:min(46vw,180px)}.collage{height:min(48vh,300px)}.copertine{height:min(40vh,240px)}
-  .finale{padding:12px;gap:6px 12px}.finale .scoppio{width:96px}.finale ol{font-size:12px;line-height:1.35}.tipo{padding:14px}.tipo p:not(.titolo){font-size:14px}
+  .finale{padding:12px;gap:6px 12px}.finale .scoppio{width:96px}.finale .scoppio>.dentro{font-size:26px}.finale ol{font-size:12px;line-height:1.35}.tipo{padding:14px}.tipo p:not(.titolo){font-size:14px}
   .piede button{padding:8px 16px;font-size:13px}
 }
 @media (prefers-reduced-motion:reduce){
@@ -344,7 +344,8 @@ html,body{height:100%;background:#09080b;color:#fff;font-family:var(--t);overflo
     return '<div class="scoppio zum">' +
       '<i class="s" style="background:' + c1 + ';clip-path:' + punte(14, 34) + '"></i>' +
       '<i class="s" style="background:' + c2 + ';clip-path:' + punte(10, 30, .3) + ';inset:9%"></i>' +
-      '<i class="s" style="background:' + c3 + ';clip-path:' + punte(8, 33, .1) + ';inset:20%"></i>' + dentro + '</div>';
+      // Con il cerchio della squadra in mezzo la terza corona spuntava appena oltre il bordo, a puntine (Gianluca, 4 dicembre): solo due corone.
+      (/class="dentro"/.test(dentro) ? '' : '<i class="s" style="background:' + c3 + ';clip-path:' + punte(8, 33, .1) + ';inset:20%"></i>') + dentro + '</div>';
   }
   function post(chi, quando, testo, cls) { return '<div class="post ' + (cls || 'entra') + '"><p class="chi">' + e(chi) + (quando ? ' <time>' + e(quando) + '</time>' : '') + '</p><p>' + e(testo) + '</p></div>'; }
   function risultato(p, noi) {
