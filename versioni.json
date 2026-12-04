@@ -2,6 +2,28 @@
   "nota": "Fonte unica della pagina Versioni (girrr/versioni.html e stadio/girrr/versioni.html). A ogni rilascio si aggiunge la versione in cima con rilascio/versioni/aggiungi.py. Numeri: correzione minore = terza cifra (5.6.1), aggiornamento medio = seconda cifra (5.7.0), aggiornamento grande = prima cifra (6.0). Dove manca la storia: «Dato non conservato». Le versioni 1.0-4.5 e il Mercato Scambi vengono dai messaggi recuperati da Claude chat (9 novembre 2026), date controllate con i commit del sito. Il campo «nota» e «altre_varianti» non si mostrano nella pagina.",
   "versioni": [
     {
+      "v": "6.9.6",
+      "data": "2026-12-04",
+      "tipo": "minore",
+      "titolo": "La tua grafica nello Spogliatoio",
+      "messaggio": "🔧 **O Girrr 6.9.6 è online!**\n\nNello Spogliatoio torna il menu «Grafica». Con Lega o Stadio vedi la skin Inverno; se scegli un altro stile resta il tuo, anche durante le skin e quando riapri l'app. Nel Tabellone, in Champions Cup, Quarti, Semi e Finale si leggono di nuovo per intero.\n\nBuona giornata a tutti! ⚽",
+      "novita": [
+        {
+          "area": "Spogliatoio",
+          "voci": [
+            "Il menu «Grafica» resta sempre visibile, anche durante le skin.",
+            "Con la grafica Lega o Stadio si vede la skin del momento; uno stile diverso scelto da te resta quello, anche dopo aver riaperto la pagina."
+          ]
+        },
+        {
+          "area": "Tabellone",
+          "voci": [
+            "In Champions Cup, con la skin Inverno, Quarti, Semi e Finale sono pillole larghe quanto la scritta e non vengono più tagliati."
+          ]
+        }
+      ]
+    },
+    {
       "v": "6.9.5",
       "data": "2026-12-03",
       "tipo": "minore",

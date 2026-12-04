@@ -87,6 +87,15 @@
       if (/\/stadio\/girrr\//.test(path)) { nascondi(); location.replace(path.replace('/stadio/girrr/', '/girrr/') + location.search + location.hash); return; }
     }
     if (ev.escludi && ev.escludi.test(location.pathname)) { window.OGirrrEvento = Object.freeze({ attivo: null, modo: modo || 'auto', ora: ora.toISOString(), escluso: ev.id }); return; }
+    /* Regola fissa di Gianluca (4 dicembre 2026), per tutte le skin presenti e future: nello Spogliatoio la skin del momento
+       si vede solo con la grafica base (Lega, Stadio o nessuna scelta). Chi ha scelto un'altra grafica (FantaLab, Leghe, Serie A,
+       Figurine, Notte Tropicale e le prossime) la tiene sempre, anche durante una skin; il menu «Grafica» resta sempre visibile. */
+    if (!/\/girrr\//.test(path) && /\/(?:index\.html)?$/.test(path)) {
+      var scelta = '';
+      try { scelta = (JSON.parse(ls('fg') || '{}') || {}).skin || ''; } catch (e) {}
+      if (!scelta) { var ck = document.cookie.match(/(?:^|; )gskin=([a-z]+)/); if (ck) scelta = ck[1]; }
+      if (scelta && scelta !== 'girrr' && scelta !== 'stadio') { window.OGirrrEvento = Object.freeze({ attivo: null, modo: modo || 'auto', ora: ora.toISOString(), escluso: ev.id }); return; }
+    }
     var h = document.documentElement;
     /* 6.5: solamente la Home della Lega entra con la Nuvola. Le altre pagine non cambiano. */
     var homeB = ev.id === 'notte-tropicale' && /\/girrr\/(?:index\.html)?$/.test(path);
