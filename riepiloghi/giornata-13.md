@@ -1,6 +1,6 @@
 # Riepilogo giornata 13 di Serie A
 
-Lega O FANT A GIRRR. Dati aggiornati al 2026-12-04.
+Lega O FANT A GIRRR. Dati aggiornati al 2026-12-05.
 
 ## Partite della giornata
 
@@ -125,8 +125,8 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Schmid | Frosinone | Titolare | Parma (C) | 89 |
+| Pobega | Bologna | Titolare | Venezia (T) | 80 |
 | Romano | Cagliari | Titolare | Milan (C) | 79 |
-| Pobega | Bologna | Titolare | Venezia (T) | 77 |
 | Matic | Sassuolo | Titolare | Napoli (C) | 73 |
 | Masini | Frosinone | Titolare | Parma (C) | 70 |
 
