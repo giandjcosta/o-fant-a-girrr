@@ -107,9 +107,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Perri | Torino | Titolare | Lazio (C) | 56 |
-| Tornqvist | Monza | Riserva, ballottaggio | Roma (T) | 35 |
+| Tornqvist | Monza | Panchina | Roma (T) | 35 |
 | Daffara | Parma | Titolare | Frosinone (T) | 28 |
-| Thiam | Monza | Titolare, ballottaggio | Roma (T) | 28 |
+| Thiam | Monza | Titolare | Roma (T) | 28 |
 | Happonen | Bologna | Fuori | Venezia (T) | 15 |
 
 ### Difensori
@@ -137,7 +137,7 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Ghedjemis | Frosinone | Titolare | Parma (C) | 76 |
-| Robinson J. | Monza | Titolare | Roma (T) | 73 |
+| Robinson J. | Monza | Titolare | Roma (T) | 72 |
 | Lontani | Parma | Riserva, ballottaggio | Frosinone (T) | 50 |
 | N'Dri | Lecce | Titolare, ballottaggio | Atalanta (C) | 44 |
 | Fatah | Lecce | Riserva, ballottaggio | Atalanta (C) | 41 |
