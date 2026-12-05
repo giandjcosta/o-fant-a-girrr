@@ -1,6 +1,62 @@
 {
   "archivio": [
     {
+      "chiusa": "2026-12-05T01:49:44.834996+00:00",
+      "classifica": [
+        {
+          "away": false,
+          "gf": 3,
+          "gs": 1,
+          "humanCount": 2,
+          "op": "Apo team",
+          "opPos": 8,
+          "personaggi": 3,
+          "red": 1,
+          "score": 23.2,
+          "team": "Grodah",
+          "total": 50.90909090909091,
+          "umani": 0
+        },
+        {
+          "away": true,
+          "gf": 2,
+          "gs": 0,
+          "humanCount": 2,
+          "op": "Atletico ma non troppo",
+          "opPos": 9,
+          "personaggi": 6,
+          "red": 0,
+          "score": 24.1,
+          "team": "Mariana Coneja",
+          "total": 41.81818181818182,
+          "umani": 2
+        },
+        {
+          "away": false,
+          "gf": 2,
+          "gs": 1,
+          "humanCount": 2,
+          "op": "Real Madrink",
+          "opPos": 7,
+          "personaggi": 2,
+          "red": 0,
+          "score": 12.3,
+          "team": "The Blue brothers",
+          "total": 7.2727272727272725,
+          "umani": 0
+        }
+      ],
+      "giornata": 9,
+      "redazione": [
+        {
+          "autore": "Redazione di Girrr Sport",
+          "motivo": "Settimana senza sconfitte: 3-1 all'Apo team in campionato e 3-3 con l'Oranje VC in Champions Cup. La Grodah è seconda con 18 punti, a una lunghezza dalla vetta.",
+          "scelta": "Grodah"
+        }
+      ],
+      "stagione": "2026/27"
+    },
+    {
       "chiusa": "2026-11-26T10:56:14.297424+00:00",
       "classifica": [
         {
@@ -115,7 +171,7 @@
   ],
   "votazione": {
     "chiude": "2026-12-04T19:45:00+00:00",
-    "chiusa": null,
+    "chiusa": "2026-12-05T01:49:44.834996+00:00",
     "classifica": [
       {
         "away": false,
