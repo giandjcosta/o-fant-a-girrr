@@ -79,8 +79,10 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Kolo Muani | Juventus | Squalificato | Rientra dalla 16ª giornata | Salta |
 | Marusic | Lazio | Fastidio muscolare alla gamba | Inizio gennaio | Salta |
 | Sutalo J. | Lazio | Lesione muscolare di secondo grado al flessore | Fine dicembre | Salta |
+| Taylor K. | Lazio | Infortunio | Da valutare | Salta |
 | Tavares N. | Lazio | Infortunio | Prima metà di dicembre | Salta |
 | Tiago Gabriel | Lecce | Noie fisiche e non figura tra i | Da valutare | In dubbio |
+| Gila | Milan | Infiammazione al tendine rotuleo del ginocchio | Prossimo turno | Salta |
 | Saelemaekers | Milan | Problema alla caviglia destra e operata il | Da febbraio | Salta |
 | Chukwueze | Milan | Rottura del tendine del muscolo tensore della | Da aprile | Salta |
 | Santos A. | Napoli | Lesione distrattiva di medio grado del bicipite | Prima metà di dicembre | Salta |
@@ -93,7 +95,7 @@ Notizie pubbliche, senza indicare di chi e' ogni giocatore.
 | Adzic | Sassuolo | Fastidio al ginocchio (gli accertamenti diagnostici hanno | Da valutare | Salta |
 | Cacciamani | Torino | Infortunio | Prossimo turno | In dubbio |
 | Ismajli | Torino | Distrazione di basso grado agli adduttori della | Seconda metà di dicembre | Salta |
-| Davis K. | Udinese | Lesione al bicipite femorale destro | Inizio gennaio | Salta |
+| Davis K. | Udinese | Lesione al bicipite femorale destro | Da gennaio | Salta |
 | Gueye | Udinese | Problema alla caviglia a fine settembre | Fine gennaio | Salta |
 
 ## Migliori svincolati
@@ -105,9 +107,9 @@ Punteggio: piu' e' alto, piu' conviene. Unisce valore e probabilita' di giocare.
 | Giocatore | Squadra | Stato | Avversario | Punteggio |
 |---|---|---|---|---|
 | Perri | Torino | Titolare | Lazio (C) | 56 |
-| Tornqvist | Monza | Titolare, ballottaggio | Roma (T) | 35 |
+| Tornqvist | Monza | Riserva, ballottaggio | Roma (T) | 35 |
 | Daffara | Parma | Titolare | Frosinone (T) | 28 |
-| Thiam | Monza | Riserva, ballottaggio | Roma (T) | 28 |
+| Thiam | Monza | Titolare, ballottaggio | Roma (T) | 28 |
 | Happonen | Bologna | Fuori | Venezia (T) | 15 |
 
 ### Difensori
